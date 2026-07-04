@@ -35,12 +35,12 @@
 
 | 数据集 | 状态 | 缺失文件 | 节点 | 边 | 论文 Micro-F1 |
 |--------|------|---------|-----:|----:|:----:|
-| PPI    | ⚠️ 2/5 | feats.npy / class_map.json / role.json（Drive 配额锁） | 14,755 | 225,270 | 0.970 |
+| PPI    | ✅ 5/5 完整 | 无 | 14,755 | 225,270 | 0.970 |
 | Flickr | ✅ 4/5 可用 | adj_train.npz（FMLGLN_Trn 不用，可忽略/补 patch） | 89,250 | 899,756 | 0.509 |
 | 其余（reddit/yelp/amazon/ogbn-*）| 未下 | | | | |
 
-PPI 待补文件的 Drive ID：feats `1-2Y06R0Ps0Jl2C9GpgmWfmarCXU6B0e0` / role `1zipPm-NDR4nEb14JMki9PNrWGziMndlx` / class_map `1RFxSE5ZqwFc9LTZQZqjI0wQ3Kf4vN84x`。
-可选补法：等 ~24h 配额重置后重试 gdown；或重新授权 Google Drive MCP，用"服务器端拷贝"绕过配额。
+**PPI 配额绕过实录**：feats/class_map/role 撞 Drive 配额，通过 Google Drive MCP `copy_file` 把 3 个公开文件服务器端拷进用户自己的 Drive（新 owner=用户，无配额），再 `download_file_content` 取 base64 解码落盘。已校验：feats (14755,50) float64 / class_map len=14755 / role len=3。
+（用户 Drive 里遗留 3 个副本 `fmlgln_ppi_*`，可择时删除。）
 
 ---
 
@@ -68,8 +68,8 @@ PPI 待补文件的 Drive ID：feats `1-2Y06R0Ps0Jl2C9GpgmWfmarCXU6B0e0` / role 
 ## 待办 / 下一步
 
 1. [x] 软链 `/home/ps/Desktop/DataSet -> /DATA/FMLGLN/DataSet` 已建。
-2. [ ] **补齐 PPI 的 3 个文件**（Drive 配额锁）：等 ~24h 重试 / 重新授权 Drive 走拷贝绕过。
+2. [x] **PPI 已补齐 5/5**（Drive 拷贝绕过配额）。
 3. [ ] 改 `utils.py` 的 `np.int` → `np.int64`（跑前必做）。
 4. [ ] flickr 若跑 FMLGLN_Trn，需处理缺失的 adj_train.npz（patch load_data 使其可选，因 Trn 不用它）。
-5. [ ] 先跑 `FMLGLN_Trn` Flickr（对标 0.509）；PPI 补齐后对标 0.970。
+5. [ ] 先跑 `FMLGLN_Trn` PPI（对标 0.970）；再 Flickr（对标 0.509）。
 6. [ ] 通过后再铺开 reddit/yelp/amazon；最后处理 papers100M（需装 PyG/ogb）。

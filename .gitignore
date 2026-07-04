@@ -1,0 +1,31 @@
+# === 数据 / 权重 / 输出（放 /DATA，软链进来，勿提交）===
+/data
+/datasets
+/DataSet
+/checkpoints
+/pretrained_models
+/logs
+/output
+/outputs
+/runs
+/*_log_dir
+cache/
+processed/
+
+# === 训练产物 ===
+*.pkl
+*.pt
+*.pth
+*.ckpt
+
+# === python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# === 编辑器 / 系统 ===
+.vscode/
+.idea/
+.DS_Store

@@ -8,13 +8,20 @@ from model import GNN
 import scipy.sparse as sp
 
 
+def str2bool(v):
+    # argparse 的 type=bool 有 bug：bool("False")==True。用这个正确解析命令行布尔值。
+    if isinstance(v, bool):
+        return v
+    return str(v).lower() in ('true', '1', 'yes', 'y', 't')
+
+
 parser = argparse.ArgumentParser(description='PyTorch Training')
 parser.add_argument('--dataset', default='ppi', help='dataset setting: ppi(m)/flickr(s)/reddit(s)/yelp(m)/amazon(m)')
-parser.add_argument('--single_class', type=bool, default=False,
+parser.add_argument('--single_class', type=str2bool, default=False,
                     help='True:single label, False:multi label')
-parser.add_argument('--Adam', type=bool, default=True,
+parser.add_argument('--Adam', type=str2bool, default=True,
                     help='True:single label, False:multi label')
-parser.add_argument('--BatchNorm', type=bool, default=True,
+parser.add_argument('--BatchNorm', type=str2bool, default=True,
                     help='True:use batch normalization, False:no use')
 
 parser.add_argument('--num_workers', default=0, type=int, help='number of data loading workers')
@@ -26,7 +33,7 @@ parser.add_argument('--weight_decay', type=float, default=1e-4, help='weight dec
 parser.add_argument('--print_freq', default=10, type=int, help='print frequency (default: 10)')
 parser.add_argument('--device', default='cuda', type=str, help='use GPU.')
 parser.add_argument("--seed", type=int, default=123, help="seed for initializing training.")
-parser.add_argument("--resume", type=bool, default=False, help="resume.")
+parser.add_argument("--resume", type=str2bool, default=False, help="resume.")
 
 
 def normalize_adj(adj):

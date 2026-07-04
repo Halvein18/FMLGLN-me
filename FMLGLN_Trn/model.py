@@ -25,7 +25,7 @@ class GNN():
             self.optimizer = torch.optim.SGD(self.net.parameters(), self.lr,
                                              momentum=0.9, weight_decay=args.weight_decay)
         if args.single_class:
-            self.criterion = torch.nn.CrossEntropyLoss(reduction='none')
+            self.criterion = torch.nn.CrossEntropyLoss()
         else:
             self.criterion = torch.nn.BCELoss(reduction='sum')
 

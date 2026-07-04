@@ -36,7 +36,7 @@
 | 数据集 | 状态 | 缺失文件 | 节点 | 边 | 论文 Micro-F1 |
 |--------|------|---------|-----:|----:|:----:|
 | PPI    | ✅ 5/5 完整 | 无 | 14,755 | 225,270 | 0.970 |
-| Flickr | ✅ 4/5 可用 | adj_train.npz（FMLGLN_Trn 不用，可忽略/补 patch） | 89,250 | 899,756 | 0.509 |
+| Flickr | ✅ 5/5 完整 | 无（adj_train 后经 Drive 拷贝补齐） | 89,250 | 899,756 | 0.509 |
 | 其余（reddit/yelp/amazon/ogbn-*）| 未下 | | | | |
 
 **PPI 配额绕过实录**：feats/class_map/role 撞 Drive 配额，通过 Google Drive MCP `copy_file` 把 3 个公开文件服务器端拷进用户自己的 Drive（新 owner=用户，无配额），再 `download_file_content` 取 base64 解码落盘。已校验：feats (14755,50) float64 / class_map len=14755 / role len=3。
@@ -61,8 +61,10 @@
 | `FMLGLN_Trn/dataset.py:3` | 删除 `import torchvision` | 未使用的残留导入，环境没装 torchvision |
 | `FMLGLN_Trn/model.py:62` | `micro_score.item()` → `float(micro_score)` | sklearn 1.9 的 f1_score 返回 Python float，无 `.item()` |
 | `FMLGLN_Trn/main.py:144` | `np.array2string(test_accuracy)` → `str(test_accuracy)` | test_accuracy 是 float，array2string 需数组 |
+| `FMLGLN_Trn/main.py` argparse | 4 个 `type=bool` → `type=str2bool`（新增辅助函数） | argparse `type=bool` 有 bug：`bool("False")==True`，命令行无法把 BatchNorm 设为 False（跑 flickr 等单标签需要 BN=False）|
+| `FMLGLN_Trn/model.py:28` | 单标签 `CrossEntropyLoss(reduction='none')` → 默认 `mean` | 作者代码 bug：reduction='none' 返回向量，`loss.backward()` 需标量，报 "grad can be implicitly created only for scalar outputs" |
 
-（均为新旧库版本兼容修复，不改动算法逻辑）
+（前 4 项为库版本兼容；后 2 项为作者代码里单标签分支的 bug，多标签 PPI 不受影响）
 
 ---
 
@@ -72,6 +74,7 @@
 |-----|--------|------------|:----:|:----:|------|
 | 2026-07-04_17-09-05 | PPI | BN=T, lr=0.01, wd=1e-4, ep=200, bs=128, seed=123 | **0.971** | 0.970 / 0.97038 | ✅ 达标；每 epoch 0.3s，全程约 90s（RTX 5090）。此 run 的 result.txt 因写入 bug 为空，F1 从日志 predict 行读出 |
 | 2026-07-04_17-11-11 | PPI | 同上 | **0.97105** | 0.970 | ✅ 修 result.txt 写入后干净重跑，`log/ppi_2026-07-04_17-11-11/result.txt` = 0.9710489553363024 |
+| 2026-07-04_17-34-39 | Flickr | BN=F, lr=0.1, wd=0.01, ep=200, bs=128, single_class=T | **0.5076** | 0.509 / 0.51051 | ✅ 达标。需先修 str2bool + 单标签 CE loss 两处 bug；全程约 3 分钟 |
 
 ---
 

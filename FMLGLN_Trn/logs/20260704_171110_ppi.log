@@ -1,0 +1,1803 @@
+Logging data to log/ppi_2026-07-04_17-11-11/log.txt
+=> preparing data sets: ppi
+Epoch:[1/200], Batch:[0/76]	Batch_time:0.193, Loss:86.8367	Batch F1_micro score:0.359
+Epoch:[1/200], Batch:[10/76]	Batch_time:0.004, Loss:69.4072	Batch F1_micro score:0.446
+Epoch:[1/200], Batch:[20/76]	Batch_time:0.004, Loss:64.6640	Batch F1_micro score:0.443
+Epoch:[1/200], Batch:[30/76]	Batch_time:0.004, Loss:64.6561	Batch F1_micro score:0.458
+Epoch:[1/200], Batch:[40/76]	Batch_time:0.004, Loss:63.2943	Batch F1_micro score:0.479
+Epoch:[1/200], Batch:[50/76]	Batch_time:0.004, Loss:60.5451	Batch F1_micro score:0.479
+Epoch:[1/200], Batch:[60/76]	Batch_time:0.004, Loss:61.3363	Batch F1_micro score:0.514
+Epoch:[1/200], Batch:[70/76]	Batch_time:0.004, Loss:62.3132	Batch F1_micro score:0.507
+Epoch:[1/200], Epoch_time:0.483	Total_Loss:4835.8606	Avg F1_micro score:0.464
+Epoch:[2/200], Batch:[0/76]	Batch_time:0.004, Loss:59.8786	Batch F1_micro score:0.507
+Epoch:[2/200], Batch:[10/76]	Batch_time:0.004, Loss:63.3755	Batch F1_micro score:0.475
+Epoch:[2/200], Batch:[20/76]	Batch_time:0.004, Loss:64.1877	Batch F1_micro score:0.499
+Epoch:[2/200], Batch:[30/76]	Batch_time:0.004, Loss:59.0430	Batch F1_micro score:0.532
+Epoch:[2/200], Batch:[40/76]	Batch_time:0.004, Loss:55.9933	Batch F1_micro score:0.545
+Epoch:[2/200], Batch:[50/76]	Batch_time:0.004, Loss:59.2061	Batch F1_micro score:0.544
+Epoch:[2/200], Batch:[60/76]	Batch_time:0.004, Loss:58.9023	Batch F1_micro score:0.511
+Epoch:[2/200], Batch:[70/76]	Batch_time:0.004, Loss:59.4688	Batch F1_micro score:0.516
+Epoch:[2/200], Epoch_time:0.297	Total_Loss:4531.0845	Avg F1_micro score:0.518
+Epoch:[3/200], Batch:[0/76]	Batch_time:0.004, Loss:57.1543	Batch F1_micro score:0.526
+Epoch:[3/200], Batch:[10/76]	Batch_time:0.004, Loss:55.0970	Batch F1_micro score:0.560
+Epoch:[3/200], Batch:[20/76]	Batch_time:0.004, Loss:57.2729	Batch F1_micro score:0.571
+Epoch:[3/200], Batch:[30/76]	Batch_time:0.004, Loss:55.6345	Batch F1_micro score:0.574
+Epoch:[3/200], Batch:[40/76]	Batch_time:0.004, Loss:55.7621	Batch F1_micro score:0.556
+Epoch:[3/200], Batch:[50/76]	Batch_time:0.004, Loss:55.6149	Batch F1_micro score:0.585
+Epoch:[3/200], Batch:[60/76]	Batch_time:0.004, Loss:56.4302	Batch F1_micro score:0.561
+Epoch:[3/200], Batch:[70/76]	Batch_time:0.004, Loss:56.0797	Batch F1_micro score:0.555
+Epoch:[3/200], Epoch_time:0.298	Total_Loss:4324.3616	Avg F1_micro score:0.558
+Epoch:[4/200], Batch:[0/76]	Batch_time:0.004, Loss:52.6407	Batch F1_micro score:0.583
+Epoch:[4/200], Batch:[10/76]	Batch_time:0.004, Loss:51.3202	Batch F1_micro score:0.622
+Epoch:[4/200], Batch:[20/76]	Batch_time:0.004, Loss:52.4303	Batch F1_micro score:0.626
+Epoch:[4/200], Batch:[30/76]	Batch_time:0.004, Loss:52.8621	Batch F1_micro score:0.597
+Epoch:[4/200], Batch:[40/76]	Batch_time:0.004, Loss:53.4227	Batch F1_micro score:0.599
+Epoch:[4/200], Batch:[50/76]	Batch_time:0.004, Loss:53.2319	Batch F1_micro score:0.617
+Epoch:[4/200], Batch:[60/76]	Batch_time:0.004, Loss:53.9548	Batch F1_micro score:0.578
+Epoch:[4/200], Batch:[70/76]	Batch_time:0.004, Loss:52.6493	Batch F1_micro score:0.618
+Epoch:[4/200], Epoch_time:0.298	Total_Loss:4110.1372	Avg F1_micro score:0.594
+Epoch:[5/200], Batch:[0/76]	Batch_time:0.004, Loss:49.7931	Batch F1_micro score:0.627
+Epoch:[5/200], Batch:[10/76]	Batch_time:0.004, Loss:48.9156	Batch F1_micro score:0.609
+Epoch:[5/200], Batch:[20/76]	Batch_time:0.004, Loss:52.4197	Batch F1_micro score:0.620
+Epoch:[5/200], Batch:[30/76]	Batch_time:0.004, Loss:54.5600	Batch F1_micro score:0.612
+Epoch:[5/200], Batch:[40/76]	Batch_time:0.004, Loss:49.5630	Batch F1_micro score:0.648
+Epoch:[5/200], Batch:[50/76]	Batch_time:0.004, Loss:53.7417	Batch F1_micro score:0.625
+Epoch:[5/200], Batch:[60/76]	Batch_time:0.004, Loss:52.5369	Batch F1_micro score:0.625
+Epoch:[5/200], Batch:[70/76]	Batch_time:0.004, Loss:48.9937	Batch F1_micro score:0.615
+Epoch:[5/200], Epoch_time:0.302	Total_Loss:3854.2702	Avg F1_micro score:0.627
+Epoch:[6/200], Batch:[0/76]	Batch_time:0.004, Loss:52.2342	Batch F1_micro score:0.648
+Epoch:[6/200], Batch:[10/76]	Batch_time:0.004, Loss:43.9753	Batch F1_micro score:0.683
+Epoch:[6/200], Batch:[20/76]	Batch_time:0.004, Loss:41.5899	Batch F1_micro score:0.694
+Epoch:[6/200], Batch:[30/76]	Batch_time:0.004, Loss:44.9243	Batch F1_micro score:0.699
+Epoch:[6/200], Batch:[40/76]	Batch_time:0.005, Loss:47.2939	Batch F1_micro score:0.647
+Epoch:[6/200], Batch:[50/76]	Batch_time:0.004, Loss:48.6438	Batch F1_micro score:0.686
+Epoch:[6/200], Batch:[60/76]	Batch_time:0.004, Loss:44.5521	Batch F1_micro score:0.688
+Epoch:[6/200], Batch:[70/76]	Batch_time:0.004, Loss:45.7840	Batch F1_micro score:0.660
+Epoch:[6/200], Epoch_time:0.321	Total_Loss:3498.9230	Avg F1_micro score:0.676
+Epoch:[7/200], Batch:[0/76]	Batch_time:0.004, Loss:37.9388	Batch F1_micro score:0.742
+Epoch:[7/200], Batch:[10/76]	Batch_time:0.004, Loss:42.5784	Batch F1_micro score:0.706
+Epoch:[7/200], Batch:[20/76]	Batch_time:0.004, Loss:38.4011	Batch F1_micro score:0.733
+Epoch:[7/200], Batch:[30/76]	Batch_time:0.004, Loss:40.0223	Batch F1_micro score:0.728
+Epoch:[7/200], Batch:[40/76]	Batch_time:0.004, Loss:42.2725	Batch F1_micro score:0.735
+Epoch:[7/200], Batch:[50/76]	Batch_time:0.004, Loss:44.4358	Batch F1_micro score:0.704
+Epoch:[7/200], Batch:[60/76]	Batch_time:0.004, Loss:41.3691	Batch F1_micro score:0.724
+Epoch:[7/200], Batch:[70/76]	Batch_time:0.004, Loss:41.2762	Batch F1_micro score:0.720
+Epoch:[7/200], Epoch_time:0.315	Total_Loss:3141.8458	Avg F1_micro score:0.720
+Epoch:[8/200], Batch:[0/76]	Batch_time:0.004, Loss:35.3156	Batch F1_micro score:0.779
+Epoch:[8/200], Batch:[10/76]	Batch_time:0.004, Loss:39.3094	Batch F1_micro score:0.756
+Epoch:[8/200], Batch:[20/76]	Batch_time:0.004, Loss:37.6382	Batch F1_micro score:0.758
+Epoch:[8/200], Batch:[30/76]	Batch_time:0.004, Loss:36.6047	Batch F1_micro score:0.754
+Epoch:[8/200], Batch:[40/76]	Batch_time:0.004, Loss:37.9755	Batch F1_micro score:0.764
+Epoch:[8/200], Batch:[50/76]	Batch_time:0.004, Loss:38.6949	Batch F1_micro score:0.742
+Epoch:[8/200], Batch:[60/76]	Batch_time:0.004, Loss:40.3000	Batch F1_micro score:0.744
+Epoch:[8/200], Batch:[70/76]	Batch_time:0.004, Loss:36.6680	Batch F1_micro score:0.766
+Epoch:[8/200], Epoch_time:0.314	Total_Loss:2819.8082	Avg F1_micro score:0.758
+Epoch:[9/200], Batch:[0/76]	Batch_time:0.004, Loss:33.1035	Batch F1_micro score:0.784
+Epoch:[9/200], Batch:[10/76]	Batch_time:0.004, Loss:32.0836	Batch F1_micro score:0.785
+Epoch:[9/200], Batch:[20/76]	Batch_time:0.004, Loss:29.3943	Batch F1_micro score:0.817
+Epoch:[9/200], Batch:[30/76]	Batch_time:0.004, Loss:32.5773	Batch F1_micro score:0.791
+Epoch:[9/200], Batch:[40/76]	Batch_time:0.004, Loss:32.0778	Batch F1_micro score:0.810
+Epoch:[9/200], Batch:[50/76]	Batch_time:0.004, Loss:37.3437	Batch F1_micro score:0.756
+Epoch:[9/200], Batch:[60/76]	Batch_time:0.004, Loss:30.6459	Batch F1_micro score:0.816
+Epoch:[9/200], Batch:[70/76]	Batch_time:0.004, Loss:34.5494	Batch F1_micro score:0.792
+Epoch:[9/200], Epoch_time:0.312	Total_Loss:2510.6828	Avg F1_micro score:0.790
+Epoch:[10/200], Batch:[0/76]	Batch_time:0.004, Loss:29.1568	Batch F1_micro score:0.817
+Epoch:[10/200], Batch:[10/76]	Batch_time:0.004, Loss:27.5750	Batch F1_micro score:0.808
+Epoch:[10/200], Batch:[20/76]	Batch_time:0.004, Loss:26.7420	Batch F1_micro score:0.842
+Epoch:[10/200], Batch:[30/76]	Batch_time:0.004, Loss:31.5160	Batch F1_micro score:0.802
+Epoch:[10/200], Batch:[40/76]	Batch_time:0.004, Loss:27.2356	Batch F1_micro score:0.826
+Epoch:[10/200], Batch:[50/76]	Batch_time:0.004, Loss:28.8080	Batch F1_micro score:0.828
+Epoch:[10/200], Batch:[60/76]	Batch_time:0.004, Loss:26.6475	Batch F1_micro score:0.831
+Epoch:[10/200], Batch:[70/76]	Batch_time:0.004, Loss:31.0662	Batch F1_micro score:0.811
+Epoch:[10/200], Epoch_time:0.317	Total_Loss:2198.5430	Avg F1_micro score:0.822
+Epoch:[11/200], Batch:[0/76]	Batch_time:0.004, Loss:26.3789	Batch F1_micro score:0.840
+Epoch:[11/200], Batch:[10/76]	Batch_time:0.004, Loss:24.3271	Batch F1_micro score:0.868
+Epoch:[11/200], Batch:[20/76]	Batch_time:0.006, Loss:24.7114	Batch F1_micro score:0.860
+Epoch:[11/200], Batch:[30/76]	Batch_time:0.004, Loss:28.0229	Batch F1_micro score:0.826
+Epoch:[11/200], Batch:[40/76]	Batch_time:0.004, Loss:26.2492	Batch F1_micro score:0.843
+Epoch:[11/200], Batch:[50/76]	Batch_time:0.004, Loss:23.9086	Batch F1_micro score:0.848
+Epoch:[11/200], Batch:[60/76]	Batch_time:0.004, Loss:26.3930	Batch F1_micro score:0.846
+Epoch:[11/200], Batch:[70/76]	Batch_time:0.004, Loss:26.9843	Batch F1_micro score:0.832
+Epoch:[11/200], Epoch_time:0.311	Total_Loss:1926.0502	Avg F1_micro score:0.849
+Epoch:[12/200], Batch:[0/76]	Batch_time:0.004, Loss:21.2071	Batch F1_micro score:0.870
+Epoch:[12/200], Batch:[10/76]	Batch_time:0.004, Loss:21.0650	Batch F1_micro score:0.876
+Epoch:[12/200], Batch:[20/76]	Batch_time:0.004, Loss:22.3073	Batch F1_micro score:0.878
+Epoch:[12/200], Batch:[30/76]	Batch_time:0.004, Loss:22.7908	Batch F1_micro score:0.865
+Epoch:[12/200], Batch:[40/76]	Batch_time:0.004, Loss:20.3171	Batch F1_micro score:0.876
+Epoch:[12/200], Batch:[50/76]	Batch_time:0.005, Loss:22.0578	Batch F1_micro score:0.873
+Epoch:[12/200], Batch:[60/76]	Batch_time:0.004, Loss:22.0165	Batch F1_micro score:0.870
+Epoch:[12/200], Batch:[70/76]	Batch_time:0.004, Loss:24.1853	Batch F1_micro score:0.855
+Epoch:[12/200], Epoch_time:0.312	Total_Loss:1686.6485	Avg F1_micro score:0.872
+Epoch:[13/200], Batch:[0/76]	Batch_time:0.004, Loss:18.2896	Batch F1_micro score:0.911
+Epoch:[13/200], Batch:[10/76]	Batch_time:0.004, Loss:20.6858	Batch F1_micro score:0.889
+Epoch:[13/200], Batch:[20/76]	Batch_time:0.004, Loss:21.8757	Batch F1_micro score:0.876
+Epoch:[13/200], Batch:[30/76]	Batch_time:0.004, Loss:23.2210	Batch F1_micro score:0.871
+Epoch:[13/200], Batch:[40/76]	Batch_time:0.004, Loss:17.3496	Batch F1_micro score:0.899
+Epoch:[13/200], Batch:[50/76]	Batch_time:0.004, Loss:20.7039	Batch F1_micro score:0.867
+Epoch:[13/200], Batch:[60/76]	Batch_time:0.004, Loss:22.5787	Batch F1_micro score:0.868
+Epoch:[13/200], Batch:[70/76]	Batch_time:0.004, Loss:20.9694	Batch F1_micro score:0.870
+Epoch:[13/200], Epoch_time:0.310	Total_Loss:1517.1096	Avg F1_micro score:0.886
+Epoch:[14/200], Batch:[0/76]	Batch_time:0.004, Loss:17.5775	Batch F1_micro score:0.894
+Epoch:[14/200], Batch:[10/76]	Batch_time:0.004, Loss:14.5557	Batch F1_micro score:0.921
+Epoch:[14/200], Batch:[20/76]	Batch_time:0.004, Loss:18.7919	Batch F1_micro score:0.886
+Epoch:[14/200], Batch:[30/76]	Batch_time:0.004, Loss:17.8058	Batch F1_micro score:0.891
+Epoch:[14/200], Batch:[40/76]	Batch_time:0.004, Loss:16.7632	Batch F1_micro score:0.904
+Epoch:[14/200], Batch:[50/76]	Batch_time:0.004, Loss:16.7750	Batch F1_micro score:0.906
+Epoch:[14/200], Batch:[60/76]	Batch_time:0.004, Loss:19.8158	Batch F1_micro score:0.890
+Epoch:[14/200], Batch:[70/76]	Batch_time:0.004, Loss:19.1362	Batch F1_micro score:0.891
+Epoch:[14/200], Epoch_time:0.313	Total_Loss:1350.7712	Avg F1_micro score:0.901
+Epoch:[15/200], Batch:[0/76]	Batch_time:0.004, Loss:16.6568	Batch F1_micro score:0.918
+Epoch:[15/200], Batch:[10/76]	Batch_time:0.004, Loss:16.4946	Batch F1_micro score:0.906
+Epoch:[15/200], Batch:[20/76]	Batch_time:0.004, Loss:17.8638	Batch F1_micro score:0.909
+Epoch:[15/200], Batch:[30/76]	Batch_time:0.004, Loss:16.8442	Batch F1_micro score:0.910
+Epoch:[15/200], Batch:[40/76]	Batch_time:0.005, Loss:18.7618	Batch F1_micro score:0.902
+Epoch:[15/200], Batch:[50/76]	Batch_time:0.004, Loss:15.9959	Batch F1_micro score:0.902
+Epoch:[15/200], Batch:[60/76]	Batch_time:0.004, Loss:15.7395	Batch F1_micro score:0.918
+Epoch:[15/200], Batch:[70/76]	Batch_time:0.004, Loss:18.0062	Batch F1_micro score:0.908
+Epoch:[15/200], Epoch_time:0.324	Total_Loss:1284.2708	Avg F1_micro score:0.907
+Epoch:[16/200], Batch:[0/76]	Batch_time:0.004, Loss:12.8117	Batch F1_micro score:0.937
+Epoch:[16/200], Batch:[10/76]	Batch_time:0.004, Loss:14.4431	Batch F1_micro score:0.922
+Epoch:[16/200], Batch:[20/76]	Batch_time:0.004, Loss:12.5311	Batch F1_micro score:0.936
+Epoch:[16/200], Batch:[30/76]	Batch_time:0.004, Loss:15.2607	Batch F1_micro score:0.913
+Epoch:[16/200], Batch:[40/76]	Batch_time:0.004, Loss:15.1181	Batch F1_micro score:0.925
+Epoch:[16/200], Batch:[50/76]	Batch_time:0.004, Loss:13.3910	Batch F1_micro score:0.932
+Epoch:[16/200], Batch:[60/76]	Batch_time:0.004, Loss:14.9837	Batch F1_micro score:0.921
+Epoch:[16/200], Batch:[70/76]	Batch_time:0.004, Loss:16.3780	Batch F1_micro score:0.910
+Epoch:[16/200], Epoch_time:0.314	Total_Loss:1120.5466	Avg F1_micro score:0.920
+Epoch:[17/200], Batch:[0/76]	Batch_time:0.004, Loss:12.9737	Batch F1_micro score:0.938
+Epoch:[17/200], Batch:[10/76]	Batch_time:0.004, Loss:11.6885	Batch F1_micro score:0.936
+Epoch:[17/200], Batch:[20/76]	Batch_time:0.004, Loss:11.2789	Batch F1_micro score:0.938
+Epoch:[17/200], Batch:[30/76]	Batch_time:0.004, Loss:12.3185	Batch F1_micro score:0.929
+Epoch:[17/200], Batch:[40/76]	Batch_time:0.004, Loss:14.2433	Batch F1_micro score:0.927
+Epoch:[17/200], Batch:[50/76]	Batch_time:0.004, Loss:14.1449	Batch F1_micro score:0.921
+Epoch:[17/200], Batch:[60/76]	Batch_time:0.004, Loss:12.2903	Batch F1_micro score:0.938
+Epoch:[17/200], Batch:[70/76]	Batch_time:0.004, Loss:11.5460	Batch F1_micro score:0.938
+Epoch:[17/200], Epoch_time:0.304	Total_Loss:993.8748	Avg F1_micro score:0.930
+Epoch:[18/200], Batch:[0/76]	Batch_time:0.004, Loss:11.5966	Batch F1_micro score:0.941
+Epoch:[18/200], Batch:[10/76]	Batch_time:0.004, Loss:9.8212	Batch F1_micro score:0.948
+Epoch:[18/200], Batch:[20/76]	Batch_time:0.004, Loss:13.9074	Batch F1_micro score:0.936
+Epoch:[18/200], Batch:[30/76]	Batch_time:0.004, Loss:12.4007	Batch F1_micro score:0.937
+Epoch:[18/200], Batch:[40/76]	Batch_time:0.004, Loss:12.2840	Batch F1_micro score:0.934
+Epoch:[18/200], Batch:[50/76]	Batch_time:0.004, Loss:11.6888	Batch F1_micro score:0.938
+Epoch:[18/200], Batch:[60/76]	Batch_time:0.004, Loss:10.8682	Batch F1_micro score:0.946
+Epoch:[18/200], Batch:[70/76]	Batch_time:0.004, Loss:13.2758	Batch F1_micro score:0.928
+Epoch:[18/200], Epoch_time:0.298	Total_Loss:902.3883	Avg F1_micro score:0.937
+Epoch:[19/200], Batch:[0/76]	Batch_time:0.004, Loss:9.9372	Batch F1_micro score:0.947
+Epoch:[19/200], Batch:[10/76]	Batch_time:0.004, Loss:10.7525	Batch F1_micro score:0.943
+Epoch:[19/200], Batch:[20/76]	Batch_time:0.004, Loss:9.3031	Batch F1_micro score:0.946
+Epoch:[19/200], Batch:[30/76]	Batch_time:0.004, Loss:11.4903	Batch F1_micro score:0.941
+Epoch:[19/200], Batch:[40/76]	Batch_time:0.004, Loss:10.4829	Batch F1_micro score:0.947
+Epoch:[19/200], Batch:[50/76]	Batch_time:0.004, Loss:11.9871	Batch F1_micro score:0.937
+Epoch:[19/200], Batch:[60/76]	Batch_time:0.004, Loss:12.8765	Batch F1_micro score:0.926
+Epoch:[19/200], Batch:[70/76]	Batch_time:0.004, Loss:9.9419	Batch F1_micro score:0.944
+Epoch:[19/200], Epoch_time:0.305	Total_Loss:864.8197	Avg F1_micro score:0.940
+Epoch:[20/200], Batch:[0/76]	Batch_time:0.004, Loss:9.0437	Batch F1_micro score:0.951
+Epoch:[20/200], Batch:[10/76]	Batch_time:0.004, Loss:9.6202	Batch F1_micro score:0.950
+Epoch:[20/200], Batch:[20/76]	Batch_time:0.004, Loss:10.9648	Batch F1_micro score:0.940
+Epoch:[20/200], Batch:[30/76]	Batch_time:0.004, Loss:13.6425	Batch F1_micro score:0.924
+Epoch:[20/200], Batch:[40/76]	Batch_time:0.004, Loss:8.9276	Batch F1_micro score:0.954
+Epoch:[20/200], Batch:[50/76]	Batch_time:0.004, Loss:10.9770	Batch F1_micro score:0.936
+Epoch:[20/200], Batch:[60/76]	Batch_time:0.004, Loss:11.6014	Batch F1_micro score:0.936
+Epoch:[20/200], Batch:[70/76]	Batch_time:0.004, Loss:12.7344	Batch F1_micro score:0.943
+Epoch:[20/200], Epoch_time:0.318	Total_Loss:803.5795	Avg F1_micro score:0.945
+Epoch:[21/200], Batch:[0/76]	Batch_time:0.004, Loss:9.9533	Batch F1_micro score:0.949
+Epoch:[21/200], Batch:[10/76]	Batch_time:0.004, Loss:9.1202	Batch F1_micro score:0.956
+Epoch:[21/200], Batch:[20/76]	Batch_time:0.004, Loss:12.4345	Batch F1_micro score:0.930
+Epoch:[21/200], Batch:[30/76]	Batch_time:0.004, Loss:17.1167	Batch F1_micro score:0.934
+Epoch:[21/200], Batch:[40/76]	Batch_time:0.004, Loss:9.9690	Batch F1_micro score:0.952
+Epoch:[21/200], Batch:[50/76]	Batch_time:0.004, Loss:10.3685	Batch F1_micro score:0.945
+Epoch:[21/200], Batch:[60/76]	Batch_time:0.004, Loss:11.8654	Batch F1_micro score:0.933
+Epoch:[21/200], Batch:[70/76]	Batch_time:0.005, Loss:11.0002	Batch F1_micro score:0.949
+Epoch:[21/200], Epoch_time:0.323	Total_Loss:784.8764	Avg F1_micro score:0.947
+Epoch:[22/200], Batch:[0/76]	Batch_time:0.004, Loss:9.9630	Batch F1_micro score:0.946
+Epoch:[22/200], Batch:[10/76]	Batch_time:0.004, Loss:8.5016	Batch F1_micro score:0.957
+Epoch:[22/200], Batch:[20/76]	Batch_time:0.004, Loss:10.7892	Batch F1_micro score:0.934
+Epoch:[22/200], Batch:[30/76]	Batch_time:0.004, Loss:10.3081	Batch F1_micro score:0.954
+Epoch:[22/200], Batch:[40/76]	Batch_time:0.005, Loss:10.3168	Batch F1_micro score:0.946
+Epoch:[22/200], Batch:[50/76]	Batch_time:0.004, Loss:13.3534	Batch F1_micro score:0.930
+Epoch:[22/200], Batch:[60/76]	Batch_time:0.004, Loss:9.8057	Batch F1_micro score:0.960
+Epoch:[22/200], Batch:[70/76]	Batch_time:0.004, Loss:11.2186	Batch F1_micro score:0.945
+Epoch:[22/200], Epoch_time:0.317	Total_Loss:732.9754	Avg F1_micro score:0.950
+Epoch:[23/200], Batch:[0/76]	Batch_time:0.004, Loss:7.5739	Batch F1_micro score:0.966
+Epoch:[23/200], Batch:[10/76]	Batch_time:0.004, Loss:8.1894	Batch F1_micro score:0.955
+Epoch:[23/200], Batch:[20/76]	Batch_time:0.004, Loss:8.6686	Batch F1_micro score:0.948
+Epoch:[23/200], Batch:[30/76]	Batch_time:0.004, Loss:10.5473	Batch F1_micro score:0.948
+Epoch:[23/200], Batch:[40/76]	Batch_time:0.004, Loss:10.3856	Batch F1_micro score:0.943
+Epoch:[23/200], Batch:[50/76]	Batch_time:0.004, Loss:8.8305	Batch F1_micro score:0.954
+Epoch:[23/200], Batch:[60/76]	Batch_time:0.004, Loss:9.7004	Batch F1_micro score:0.951
+Epoch:[23/200], Batch:[70/76]	Batch_time:0.004, Loss:9.0740	Batch F1_micro score:0.953
+Epoch:[23/200], Epoch_time:0.306	Total_Loss:725.3224	Avg F1_micro score:0.951
+Epoch:[24/200], Batch:[0/76]	Batch_time:0.005, Loss:7.5434	Batch F1_micro score:0.966
+Epoch:[24/200], Batch:[10/76]	Batch_time:0.004, Loss:8.9114	Batch F1_micro score:0.951
+Epoch:[24/200], Batch:[20/76]	Batch_time:0.004, Loss:8.5819	Batch F1_micro score:0.957
+Epoch:[24/200], Batch:[30/76]	Batch_time:0.004, Loss:9.6828	Batch F1_micro score:0.957
+Epoch:[24/200], Batch:[40/76]	Batch_time:0.004, Loss:7.3724	Batch F1_micro score:0.962
+Epoch:[24/200], Batch:[50/76]	Batch_time:0.004, Loss:10.3797	Batch F1_micro score:0.946
+Epoch:[24/200], Batch:[60/76]	Batch_time:0.004, Loss:7.6347	Batch F1_micro score:0.960
+Epoch:[24/200], Batch:[70/76]	Batch_time:0.004, Loss:9.6864	Batch F1_micro score:0.950
+Epoch:[24/200], Epoch_time:0.304	Total_Loss:682.3304	Avg F1_micro score:0.954
+Epoch:[25/200], Batch:[0/76]	Batch_time:0.004, Loss:5.9653	Batch F1_micro score:0.969
+Epoch:[25/200], Batch:[10/76]	Batch_time:0.004, Loss:9.0819	Batch F1_micro score:0.953
+Epoch:[25/200], Batch:[20/76]	Batch_time:0.004, Loss:7.4137	Batch F1_micro score:0.960
+Epoch:[25/200], Batch:[30/76]	Batch_time:0.005, Loss:8.7813	Batch F1_micro score:0.954
+Epoch:[25/200], Batch:[40/76]	Batch_time:0.004, Loss:9.6910	Batch F1_micro score:0.948
+Epoch:[25/200], Batch:[50/76]	Batch_time:0.004, Loss:10.2343	Batch F1_micro score:0.947
+Epoch:[25/200], Batch:[60/76]	Batch_time:0.004, Loss:10.5192	Batch F1_micro score:0.940
+Epoch:[25/200], Batch:[70/76]	Batch_time:0.004, Loss:9.5993	Batch F1_micro score:0.946
+Epoch:[25/200], Epoch_time:0.314	Total_Loss:659.3373	Avg F1_micro score:0.955
+Epoch:[26/200], Batch:[0/76]	Batch_time:0.004, Loss:8.0845	Batch F1_micro score:0.957
+Epoch:[26/200], Batch:[10/76]	Batch_time:0.004, Loss:9.7808	Batch F1_micro score:0.947
+Epoch:[26/200], Batch:[20/76]	Batch_time:0.004, Loss:9.7463	Batch F1_micro score:0.952
+Epoch:[26/200], Batch:[30/76]	Batch_time:0.004, Loss:6.5702	Batch F1_micro score:0.968
+Epoch:[26/200], Batch:[40/76]	Batch_time:0.004, Loss:8.3758	Batch F1_micro score:0.964
+Epoch:[26/200], Batch:[50/76]	Batch_time:0.004, Loss:8.1517	Batch F1_micro score:0.957
+Epoch:[26/200], Batch:[60/76]	Batch_time:0.005, Loss:8.2669	Batch F1_micro score:0.959
+Epoch:[26/200], Batch:[70/76]	Batch_time:0.004, Loss:9.7965	Batch F1_micro score:0.943
+Epoch:[26/200], Epoch_time:0.321	Total_Loss:577.4853	Avg F1_micro score:0.961
+Epoch:[27/200], Batch:[0/76]	Batch_time:0.004, Loss:5.9267	Batch F1_micro score:0.970
+Epoch:[27/200], Batch:[10/76]	Batch_time:0.004, Loss:7.0166	Batch F1_micro score:0.962
+Epoch:[27/200], Batch:[20/76]	Batch_time:0.004, Loss:8.6478	Batch F1_micro score:0.953
+Epoch:[27/200], Batch:[30/76]	Batch_time:0.004, Loss:7.2613	Batch F1_micro score:0.962
+Epoch:[27/200], Batch:[40/76]	Batch_time:0.004, Loss:7.7780	Batch F1_micro score:0.958
+Epoch:[27/200], Batch:[50/76]	Batch_time:0.004, Loss:11.1097	Batch F1_micro score:0.937
+Epoch:[27/200], Batch:[60/76]	Batch_time:0.004, Loss:7.0707	Batch F1_micro score:0.964
+Epoch:[27/200], Batch:[70/76]	Batch_time:0.004, Loss:7.9922	Batch F1_micro score:0.959
+Epoch:[27/200], Epoch_time:0.307	Total_Loss:579.6232	Avg F1_micro score:0.961
+Epoch:[28/200], Batch:[0/76]	Batch_time:0.004, Loss:6.8796	Batch F1_micro score:0.960
+Epoch:[28/200], Batch:[10/76]	Batch_time:0.004, Loss:7.2021	Batch F1_micro score:0.962
+Epoch:[28/200], Batch:[20/76]	Batch_time:0.004, Loss:7.5188	Batch F1_micro score:0.958
+Epoch:[28/200], Batch:[30/76]	Batch_time:0.004, Loss:8.1447	Batch F1_micro score:0.956
+Epoch:[28/200], Batch:[40/76]	Batch_time:0.004, Loss:11.9759	Batch F1_micro score:0.929
+Epoch:[28/200], Batch:[50/76]	Batch_time:0.004, Loss:9.1830	Batch F1_micro score:0.956
+Epoch:[28/200], Batch:[60/76]	Batch_time:0.004, Loss:8.0218	Batch F1_micro score:0.958
+Epoch:[28/200], Batch:[70/76]	Batch_time:0.004, Loss:6.2062	Batch F1_micro score:0.970
+Epoch:[28/200], Epoch_time:0.315	Total_Loss:621.9601	Avg F1_micro score:0.958
+Epoch:[29/200], Batch:[0/76]	Batch_time:0.004, Loss:8.3968	Batch F1_micro score:0.955
+Epoch:[29/200], Batch:[10/76]	Batch_time:0.004, Loss:6.3143	Batch F1_micro score:0.970
+Epoch:[29/200], Batch:[20/76]	Batch_time:0.004, Loss:10.8639	Batch F1_micro score:0.962
+Epoch:[29/200], Batch:[30/76]	Batch_time:0.004, Loss:7.4940	Batch F1_micro score:0.960
+Epoch:[29/200], Batch:[40/76]	Batch_time:0.004, Loss:7.7195	Batch F1_micro score:0.965
+Epoch:[29/200], Batch:[50/76]	Batch_time:0.004, Loss:5.9157	Batch F1_micro score:0.972
+Epoch:[29/200], Batch:[60/76]	Batch_time:0.004, Loss:9.4465	Batch F1_micro score:0.951
+Epoch:[29/200], Batch:[70/76]	Batch_time:0.004, Loss:11.2722	Batch F1_micro score:0.936
+Epoch:[29/200], Epoch_time:0.318	Total_Loss:599.9807	Avg F1_micro score:0.960
+Epoch:[30/200], Batch:[0/76]	Batch_time:0.004, Loss:6.3150	Batch F1_micro score:0.969
+Epoch:[30/200], Batch:[10/76]	Batch_time:0.004, Loss:7.0510	Batch F1_micro score:0.963
+Epoch:[30/200], Batch:[20/76]	Batch_time:0.004, Loss:6.1467	Batch F1_micro score:0.966
+Epoch:[30/200], Batch:[30/76]	Batch_time:0.004, Loss:14.1789	Batch F1_micro score:0.955
+Epoch:[30/200], Batch:[40/76]	Batch_time:0.004, Loss:7.5595	Batch F1_micro score:0.961
+Epoch:[30/200], Batch:[50/76]	Batch_time:0.004, Loss:7.6009	Batch F1_micro score:0.960
+Epoch:[30/200], Batch:[60/76]	Batch_time:0.004, Loss:7.6233	Batch F1_micro score:0.960
+Epoch:[30/200], Batch:[70/76]	Batch_time:0.004, Loss:6.6219	Batch F1_micro score:0.969
+Epoch:[30/200], Epoch_time:0.306	Total_Loss:618.2895	Avg F1_micro score:0.958
+Epoch:[31/200], Batch:[0/76]	Batch_time:0.004, Loss:7.2791	Batch F1_micro score:0.959
+Epoch:[31/200], Batch:[10/76]	Batch_time:0.004, Loss:7.5009	Batch F1_micro score:0.961
+Epoch:[31/200], Batch:[20/76]	Batch_time:0.004, Loss:10.0090	Batch F1_micro score:0.943
+Epoch:[31/200], Batch:[30/76]	Batch_time:0.004, Loss:7.4911	Batch F1_micro score:0.964
+Epoch:[31/200], Batch:[40/76]	Batch_time:0.004, Loss:8.9187	Batch F1_micro score:0.960
+Epoch:[31/200], Batch:[50/76]	Batch_time:0.004, Loss:7.0188	Batch F1_micro score:0.965
+Epoch:[31/200], Batch:[60/76]	Batch_time:0.004, Loss:8.8965	Batch F1_micro score:0.953
+Epoch:[31/200], Batch:[70/76]	Batch_time:0.004, Loss:8.7982	Batch F1_micro score:0.957
+Epoch:[31/200], Epoch_time:0.314	Total_Loss:618.9734	Avg F1_micro score:0.958
+Epoch:[32/200], Batch:[0/76]	Batch_time:0.004, Loss:6.7590	Batch F1_micro score:0.968
+Epoch:[32/200], Batch:[10/76]	Batch_time:0.004, Loss:8.0279	Batch F1_micro score:0.954
+Epoch:[32/200], Batch:[20/76]	Batch_time:0.004, Loss:8.5399	Batch F1_micro score:0.959
+Epoch:[32/200], Batch:[30/76]	Batch_time:0.004, Loss:6.0235	Batch F1_micro score:0.969
+Epoch:[32/200], Batch:[40/76]	Batch_time:0.004, Loss:5.2113	Batch F1_micro score:0.971
+Epoch:[32/200], Batch:[50/76]	Batch_time:0.004, Loss:6.3103	Batch F1_micro score:0.967
+Epoch:[32/200], Batch:[60/76]	Batch_time:0.004, Loss:8.1312	Batch F1_micro score:0.952
+Epoch:[32/200], Batch:[70/76]	Batch_time:0.004, Loss:7.2899	Batch F1_micro score:0.963
+Epoch:[32/200], Epoch_time:0.317	Total_Loss:564.4794	Avg F1_micro score:0.962
+Epoch:[33/200], Batch:[0/76]	Batch_time:0.004, Loss:6.1215	Batch F1_micro score:0.971
+Epoch:[33/200], Batch:[10/76]	Batch_time:0.004, Loss:7.9208	Batch F1_micro score:0.973
+Epoch:[33/200], Batch:[20/76]	Batch_time:0.004, Loss:5.5524	Batch F1_micro score:0.974
+Epoch:[33/200], Batch:[30/76]	Batch_time:0.006, Loss:5.1563	Batch F1_micro score:0.972
+Epoch:[33/200], Batch:[40/76]	Batch_time:0.004, Loss:10.4964	Batch F1_micro score:0.944
+Epoch:[33/200], Batch:[50/76]	Batch_time:0.004, Loss:7.5149	Batch F1_micro score:0.961
+Epoch:[33/200], Batch:[60/76]	Batch_time:0.004, Loss:5.4058	Batch F1_micro score:0.972
+Epoch:[33/200], Batch:[70/76]	Batch_time:0.004, Loss:6.8918	Batch F1_micro score:0.963
+Epoch:[33/200], Epoch_time:0.314	Total_Loss:539.4263	Avg F1_micro score:0.963
+Epoch:[34/200], Batch:[0/76]	Batch_time:0.004, Loss:4.3321	Batch F1_micro score:0.978
+Epoch:[34/200], Batch:[10/76]	Batch_time:0.004, Loss:6.1982	Batch F1_micro score:0.965
+Epoch:[34/200], Batch:[20/76]	Batch_time:0.004, Loss:6.0772	Batch F1_micro score:0.971
+Epoch:[34/200], Batch:[30/76]	Batch_time:0.004, Loss:9.5022	Batch F1_micro score:0.948
+Epoch:[34/200], Batch:[40/76]	Batch_time:0.004, Loss:6.0948	Batch F1_micro score:0.968
+Epoch:[34/200], Batch:[50/76]	Batch_time:0.004, Loss:4.9943	Batch F1_micro score:0.973
+Epoch:[34/200], Batch:[60/76]	Batch_time:0.004, Loss:6.9950	Batch F1_micro score:0.963
+Epoch:[34/200], Batch:[70/76]	Batch_time:0.004, Loss:6.9781	Batch F1_micro score:0.960
+Epoch:[34/200], Epoch_time:0.313	Total_Loss:481.1292	Avg F1_micro score:0.968
+Epoch:[35/200], Batch:[0/76]	Batch_time:0.004, Loss:5.6153	Batch F1_micro score:0.975
+Epoch:[35/200], Batch:[10/76]	Batch_time:0.004, Loss:6.3907	Batch F1_micro score:0.971
+Epoch:[35/200], Batch:[20/76]	Batch_time:0.004, Loss:7.2279	Batch F1_micro score:0.959
+Epoch:[35/200], Batch:[30/76]	Batch_time:0.004, Loss:7.0740	Batch F1_micro score:0.965
+Epoch:[35/200], Batch:[40/76]	Batch_time:0.004, Loss:5.9373	Batch F1_micro score:0.966
+Epoch:[35/200], Batch:[50/76]	Batch_time:0.004, Loss:5.0960	Batch F1_micro score:0.972
+Epoch:[35/200], Batch:[60/76]	Batch_time:0.004, Loss:6.4247	Batch F1_micro score:0.971
+Epoch:[35/200], Batch:[70/76]	Batch_time:0.004, Loss:5.3207	Batch F1_micro score:0.970
+Epoch:[35/200], Epoch_time:0.301	Total_Loss:461.6654	Avg F1_micro score:0.969
+Epoch:[36/200], Batch:[0/76]	Batch_time:0.004, Loss:7.8108	Batch F1_micro score:0.971
+Epoch:[36/200], Batch:[10/76]	Batch_time:0.004, Loss:5.4192	Batch F1_micro score:0.970
+Epoch:[36/200], Batch:[20/76]	Batch_time:0.004, Loss:6.4802	Batch F1_micro score:0.967
+Epoch:[36/200], Batch:[30/76]	Batch_time:0.004, Loss:5.0147	Batch F1_micro score:0.975
+Epoch:[36/200], Batch:[40/76]	Batch_time:0.004, Loss:6.2912	Batch F1_micro score:0.965
+Epoch:[36/200], Batch:[50/76]	Batch_time:0.004, Loss:4.2545	Batch F1_micro score:0.979
+Epoch:[36/200], Batch:[60/76]	Batch_time:0.004, Loss:5.8276	Batch F1_micro score:0.968
+Epoch:[36/200], Batch:[70/76]	Batch_time:0.004, Loss:6.9498	Batch F1_micro score:0.966
+Epoch:[36/200], Epoch_time:0.305	Total_Loss:459.2599	Avg F1_micro score:0.969
+Epoch:[37/200], Batch:[0/76]	Batch_time:0.004, Loss:5.9961	Batch F1_micro score:0.968
+Epoch:[37/200], Batch:[10/76]	Batch_time:0.004, Loss:5.6428	Batch F1_micro score:0.974
+Epoch:[37/200], Batch:[20/76]	Batch_time:0.004, Loss:5.0921	Batch F1_micro score:0.977
+Epoch:[37/200], Batch:[30/76]	Batch_time:0.004, Loss:5.9719	Batch F1_micro score:0.969
+Epoch:[37/200], Batch:[40/76]	Batch_time:0.004, Loss:5.3395	Batch F1_micro score:0.975
+Epoch:[37/200], Batch:[50/76]	Batch_time:0.005, Loss:7.4087	Batch F1_micro score:0.963
+Epoch:[37/200], Batch:[60/76]	Batch_time:0.004, Loss:8.6940	Batch F1_micro score:0.950
+Epoch:[37/200], Batch:[70/76]	Batch_time:0.004, Loss:6.5887	Batch F1_micro score:0.964
+Epoch:[37/200], Epoch_time:0.318	Total_Loss:495.3506	Avg F1_micro score:0.967
+Epoch:[38/200], Batch:[0/76]	Batch_time:0.004, Loss:4.3735	Batch F1_micro score:0.981
+Epoch:[38/200], Batch:[10/76]	Batch_time:0.004, Loss:8.0380	Batch F1_micro score:0.957
+Epoch:[38/200], Batch:[20/76]	Batch_time:0.004, Loss:7.0570	Batch F1_micro score:0.966
+Epoch:[38/200], Batch:[30/76]	Batch_time:0.004, Loss:7.8347	Batch F1_micro score:0.958
+Epoch:[38/200], Batch:[40/76]	Batch_time:0.004, Loss:6.3070	Batch F1_micro score:0.966
+Epoch:[38/200], Batch:[50/76]	Batch_time:0.004, Loss:5.4973	Batch F1_micro score:0.967
+Epoch:[38/200], Batch:[60/76]	Batch_time:0.004, Loss:7.1373	Batch F1_micro score:0.963
+Epoch:[38/200], Batch:[70/76]	Batch_time:0.004, Loss:6.0686	Batch F1_micro score:0.969
+Epoch:[38/200], Epoch_time:0.315	Total_Loss:521.7486	Avg F1_micro score:0.965
+Epoch:[39/200], Batch:[0/76]	Batch_time:0.004, Loss:6.6860	Batch F1_micro score:0.964
+Epoch:[39/200], Batch:[10/76]	Batch_time:0.004, Loss:8.7879	Batch F1_micro score:0.954
+Epoch:[39/200], Batch:[20/76]	Batch_time:0.004, Loss:5.9932	Batch F1_micro score:0.971
+Epoch:[39/200], Batch:[30/76]	Batch_time:0.004, Loss:9.8647	Batch F1_micro score:0.953
+Epoch:[39/200], Batch:[40/76]	Batch_time:0.004, Loss:8.8717	Batch F1_micro score:0.954
+Epoch:[39/200], Batch:[50/76]	Batch_time:0.005, Loss:6.1288	Batch F1_micro score:0.969
+Epoch:[39/200], Batch:[60/76]	Batch_time:0.004, Loss:6.1029	Batch F1_micro score:0.969
+Epoch:[39/200], Batch:[70/76]	Batch_time:0.004, Loss:7.6144	Batch F1_micro score:0.960
+Epoch:[39/200], Epoch_time:0.314	Total_Loss:580.1996	Avg F1_micro score:0.961
+Epoch:[40/200], Batch:[0/76]	Batch_time:0.004, Loss:6.2201	Batch F1_micro score:0.967
+Epoch:[40/200], Batch:[10/76]	Batch_time:0.004, Loss:6.6750	Batch F1_micro score:0.969
+Epoch:[40/200], Batch:[20/76]	Batch_time:0.004, Loss:6.9252	Batch F1_micro score:0.966
+Epoch:[40/200], Batch:[30/76]	Batch_time:0.004, Loss:5.3286	Batch F1_micro score:0.971
+Epoch:[40/200], Batch:[40/76]	Batch_time:0.004, Loss:7.8737	Batch F1_micro score:0.963
+Epoch:[40/200], Batch:[50/76]	Batch_time:0.004, Loss:8.3032	Batch F1_micro score:0.954
+Epoch:[40/200], Batch:[60/76]	Batch_time:0.004, Loss:6.2636	Batch F1_micro score:0.970
+Epoch:[40/200], Batch:[70/76]	Batch_time:0.004, Loss:8.3942	Batch F1_micro score:0.959
+Epoch:[40/200], Epoch_time:0.311	Total_Loss:579.0390	Avg F1_micro score:0.961
+Epoch:[41/200], Batch:[0/76]	Batch_time:0.004, Loss:7.0249	Batch F1_micro score:0.961
+Epoch:[41/200], Batch:[10/76]	Batch_time:0.004, Loss:6.2724	Batch F1_micro score:0.972
+Epoch:[41/200], Batch:[20/76]	Batch_time:0.004, Loss:7.9672	Batch F1_micro score:0.968
+Epoch:[41/200], Batch:[30/76]	Batch_time:0.004, Loss:8.9760	Batch F1_micro score:0.954
+Epoch:[41/200], Batch:[40/76]	Batch_time:0.004, Loss:8.7837	Batch F1_micro score:0.957
+Epoch:[41/200], Batch:[50/76]	Batch_time:0.004, Loss:4.8826	Batch F1_micro score:0.974
+Epoch:[41/200], Batch:[60/76]	Batch_time:0.004, Loss:7.3486	Batch F1_micro score:0.960
+Epoch:[41/200], Batch:[70/76]	Batch_time:0.004, Loss:6.4507	Batch F1_micro score:0.968
+Epoch:[41/200], Epoch_time:0.313	Total_Loss:518.3509	Avg F1_micro score:0.965
+Epoch:[42/200], Batch:[0/76]	Batch_time:0.004, Loss:5.2814	Batch F1_micro score:0.973
+Epoch:[42/200], Batch:[10/76]	Batch_time:0.004, Loss:5.8117	Batch F1_micro score:0.971
+Epoch:[42/200], Batch:[20/76]	Batch_time:0.004, Loss:6.4081	Batch F1_micro score:0.967
+Epoch:[42/200], Batch:[30/76]	Batch_time:0.004, Loss:5.8739	Batch F1_micro score:0.973
+Epoch:[42/200], Batch:[40/76]	Batch_time:0.004, Loss:5.9928	Batch F1_micro score:0.970
+Epoch:[42/200], Batch:[50/76]	Batch_time:0.004, Loss:7.7457	Batch F1_micro score:0.963
+Epoch:[42/200], Batch:[60/76]	Batch_time:0.004, Loss:6.0928	Batch F1_micro score:0.967
+Epoch:[42/200], Batch:[70/76]	Batch_time:0.004, Loss:5.6703	Batch F1_micro score:0.972
+Epoch:[42/200], Epoch_time:0.311	Total_Loss:469.7902	Avg F1_micro score:0.968
+Epoch:[43/200], Batch:[0/76]	Batch_time:0.004, Loss:4.3520	Batch F1_micro score:0.977
+Epoch:[43/200], Batch:[10/76]	Batch_time:0.004, Loss:4.3399	Batch F1_micro score:0.977
+Epoch:[43/200], Batch:[20/76]	Batch_time:0.004, Loss:3.5926	Batch F1_micro score:0.984
+Epoch:[43/200], Batch:[30/76]	Batch_time:0.004, Loss:4.7189	Batch F1_micro score:0.976
+Epoch:[43/200], Batch:[40/76]	Batch_time:0.004, Loss:5.0333	Batch F1_micro score:0.977
+Epoch:[43/200], Batch:[50/76]	Batch_time:0.004, Loss:6.7547	Batch F1_micro score:0.965
+Epoch:[43/200], Batch:[60/76]	Batch_time:0.004, Loss:5.4443	Batch F1_micro score:0.972
+Epoch:[43/200], Batch:[70/76]	Batch_time:0.004, Loss:3.5982	Batch F1_micro score:0.980
+Epoch:[43/200], Epoch_time:0.313	Total_Loss:396.3087	Avg F1_micro score:0.974
+Epoch:[44/200], Batch:[0/76]	Batch_time:0.004, Loss:3.8056	Batch F1_micro score:0.981
+Epoch:[44/200], Batch:[10/76]	Batch_time:0.004, Loss:3.2642	Batch F1_micro score:0.985
+Epoch:[44/200], Batch:[20/76]	Batch_time:0.004, Loss:3.3686	Batch F1_micro score:0.983
+Epoch:[44/200], Batch:[30/76]	Batch_time:0.004, Loss:5.1650	Batch F1_micro score:0.972
+Epoch:[44/200], Batch:[40/76]	Batch_time:0.004, Loss:8.0542	Batch F1_micro score:0.970
+Epoch:[44/200], Batch:[50/76]	Batch_time:0.004, Loss:3.8657	Batch F1_micro score:0.981
+Epoch:[44/200], Batch:[60/76]	Batch_time:0.004, Loss:6.1577	Batch F1_micro score:0.966
+Epoch:[44/200], Batch:[70/76]	Batch_time:0.004, Loss:4.0890	Batch F1_micro score:0.977
+Epoch:[44/200], Epoch_time:0.312	Total_Loss:383.9643	Avg F1_micro score:0.974
+Epoch:[45/200], Batch:[0/76]	Batch_time:0.004, Loss:4.1430	Batch F1_micro score:0.979
+Epoch:[45/200], Batch:[10/76]	Batch_time:0.004, Loss:3.8834	Batch F1_micro score:0.984
+Epoch:[45/200], Batch:[20/76]	Batch_time:0.004, Loss:5.2775	Batch F1_micro score:0.970
+Epoch:[45/200], Batch:[30/76]	Batch_time:0.004, Loss:6.9677	Batch F1_micro score:0.966
+Epoch:[45/200], Batch:[40/76]	Batch_time:0.004, Loss:6.6125	Batch F1_micro score:0.958
+Epoch:[45/200], Batch:[50/76]	Batch_time:0.004, Loss:5.5691	Batch F1_micro score:0.973
+Epoch:[45/200], Batch:[60/76]	Batch_time:0.004, Loss:6.5123	Batch F1_micro score:0.971
+Epoch:[45/200], Batch:[70/76]	Batch_time:0.004, Loss:7.4818	Batch F1_micro score:0.955
+Epoch:[45/200], Epoch_time:0.312	Total_Loss:394.4247	Avg F1_micro score:0.974
+Epoch:[46/200], Batch:[0/76]	Batch_time:0.004, Loss:3.1318	Batch F1_micro score:0.985
+Epoch:[46/200], Batch:[10/76]	Batch_time:0.004, Loss:4.6247	Batch F1_micro score:0.976
+Epoch:[46/200], Batch:[20/76]	Batch_time:0.004, Loss:5.5475	Batch F1_micro score:0.973
+Epoch:[46/200], Batch:[30/76]	Batch_time:0.004, Loss:5.4950	Batch F1_micro score:0.973
+Epoch:[46/200], Batch:[40/76]	Batch_time:0.004, Loss:4.2213	Batch F1_micro score:0.980
+Epoch:[46/200], Batch:[50/76]	Batch_time:0.005, Loss:5.9739	Batch F1_micro score:0.970
+Epoch:[46/200], Batch:[60/76]	Batch_time:0.004, Loss:6.2098	Batch F1_micro score:0.968
+Epoch:[46/200], Batch:[70/76]	Batch_time:0.004, Loss:6.0386	Batch F1_micro score:0.967
+Epoch:[46/200], Epoch_time:0.317	Total_Loss:439.8857	Avg F1_micro score:0.970
+Epoch:[47/200], Batch:[0/76]	Batch_time:0.004, Loss:5.7464	Batch F1_micro score:0.968
+Epoch:[47/200], Batch:[10/76]	Batch_time:0.005, Loss:4.8412	Batch F1_micro score:0.970
+Epoch:[47/200], Batch:[20/76]	Batch_time:0.004, Loss:7.2196	Batch F1_micro score:0.958
+Epoch:[47/200], Batch:[30/76]	Batch_time:0.004, Loss:7.1020	Batch F1_micro score:0.970
+Epoch:[47/200], Batch:[40/76]	Batch_time:0.004, Loss:7.5416	Batch F1_micro score:0.957
+Epoch:[47/200], Batch:[50/76]	Batch_time:0.004, Loss:5.3092	Batch F1_micro score:0.973
+Epoch:[47/200], Batch:[60/76]	Batch_time:0.004, Loss:5.3974	Batch F1_micro score:0.970
+Epoch:[47/200], Batch:[70/76]	Batch_time:0.004, Loss:5.5612	Batch F1_micro score:0.968
+Epoch:[47/200], Epoch_time:0.315	Total_Loss:485.1983	Avg F1_micro score:0.968
+Epoch:[48/200], Batch:[0/76]	Batch_time:0.004, Loss:5.9967	Batch F1_micro score:0.964
+Epoch:[48/200], Batch:[10/76]	Batch_time:0.004, Loss:7.7100	Batch F1_micro score:0.961
+Epoch:[48/200], Batch:[20/76]	Batch_time:0.004, Loss:10.9491	Batch F1_micro score:0.949
+Epoch:[48/200], Batch:[30/76]	Batch_time:0.004, Loss:6.6774	Batch F1_micro score:0.970
+Epoch:[48/200], Batch:[40/76]	Batch_time:0.004, Loss:7.9578	Batch F1_micro score:0.959
+Epoch:[48/200], Batch:[50/76]	Batch_time:0.004, Loss:8.4532	Batch F1_micro score:0.957
+Epoch:[48/200], Batch:[60/76]	Batch_time:0.004, Loss:8.1509	Batch F1_micro score:0.947
+Epoch:[48/200], Batch:[70/76]	Batch_time:0.004, Loss:8.8355	Batch F1_micro score:0.948
+Epoch:[48/200], Epoch_time:0.319	Total_Loss:545.4566	Avg F1_micro score:0.963
+Epoch:[49/200], Batch:[0/76]	Batch_time:0.004, Loss:7.4535	Batch F1_micro score:0.965
+Epoch:[49/200], Batch:[10/76]	Batch_time:0.004, Loss:8.9280	Batch F1_micro score:0.958
+Epoch:[49/200], Batch:[20/76]	Batch_time:0.004, Loss:7.9302	Batch F1_micro score:0.960
+Epoch:[49/200], Batch:[30/76]	Batch_time:0.004, Loss:5.6105	Batch F1_micro score:0.972
+Epoch:[49/200], Batch:[40/76]	Batch_time:0.004, Loss:8.7864	Batch F1_micro score:0.957
+Epoch:[49/200], Batch:[50/76]	Batch_time:0.004, Loss:7.8553	Batch F1_micro score:0.962
+Epoch:[49/200], Batch:[60/76]	Batch_time:0.004, Loss:10.3525	Batch F1_micro score:0.942
+Epoch:[49/200], Batch:[70/76]	Batch_time:0.004, Loss:5.4405	Batch F1_micro score:0.974
+Epoch:[49/200], Epoch_time:0.311	Total_Loss:571.4388	Avg F1_micro score:0.961
+Epoch:[50/200], Batch:[0/76]	Batch_time:0.004, Loss:5.1276	Batch F1_micro score:0.974
+Epoch:[50/200], Batch:[10/76]	Batch_time:0.005, Loss:6.2102	Batch F1_micro score:0.966
+Epoch:[50/200], Batch:[20/76]	Batch_time:0.004, Loss:6.9107	Batch F1_micro score:0.966
+Epoch:[50/200], Batch:[30/76]	Batch_time:0.004, Loss:6.4049	Batch F1_micro score:0.965
+Epoch:[50/200], Batch:[40/76]	Batch_time:0.004, Loss:6.7442	Batch F1_micro score:0.971
+Epoch:[50/200], Batch:[50/76]	Batch_time:0.004, Loss:6.5210	Batch F1_micro score:0.968
+Epoch:[50/200], Batch:[60/76]	Batch_time:0.005, Loss:5.8607	Batch F1_micro score:0.968
+Epoch:[50/200], Batch:[70/76]	Batch_time:0.004, Loss:7.0289	Batch F1_micro score:0.962
+Epoch:[50/200], Epoch_time:0.325	Total_Loss:460.8128	Avg F1_micro score:0.969
+Epoch:[51/200], Batch:[0/76]	Batch_time:0.004, Loss:5.0759	Batch F1_micro score:0.976
+Epoch:[51/200], Batch:[10/76]	Batch_time:0.004, Loss:4.5111	Batch F1_micro score:0.979
+Epoch:[51/200], Batch:[20/76]	Batch_time:0.004, Loss:5.3652	Batch F1_micro score:0.973
+Epoch:[51/200], Batch:[30/76]	Batch_time:0.004, Loss:6.4673	Batch F1_micro score:0.968
+Epoch:[51/200], Batch:[40/76]	Batch_time:0.004, Loss:4.4380	Batch F1_micro score:0.977
+Epoch:[51/200], Batch:[50/76]	Batch_time:0.004, Loss:4.3898	Batch F1_micro score:0.978
+Epoch:[51/200], Batch:[60/76]	Batch_time:0.004, Loss:4.9384	Batch F1_micro score:0.972
+Epoch:[51/200], Batch:[70/76]	Batch_time:0.004, Loss:5.9178	Batch F1_micro score:0.973
+Epoch:[51/200], Epoch_time:0.307	Total_Loss:427.6075	Avg F1_micro score:0.971
+Epoch:[52/200], Batch:[0/76]	Batch_time:0.004, Loss:4.2058	Batch F1_micro score:0.981
+Epoch:[52/200], Batch:[10/76]	Batch_time:0.005, Loss:6.7925	Batch F1_micro score:0.966
+Epoch:[52/200], Batch:[20/76]	Batch_time:0.004, Loss:4.2760	Batch F1_micro score:0.978
+Epoch:[52/200], Batch:[30/76]	Batch_time:0.004, Loss:5.0582	Batch F1_micro score:0.974
+Epoch:[52/200], Batch:[40/76]	Batch_time:0.004, Loss:4.7454	Batch F1_micro score:0.976
+Epoch:[52/200], Batch:[50/76]	Batch_time:0.004, Loss:7.2755	Batch F1_micro score:0.965
+Epoch:[52/200], Batch:[60/76]	Batch_time:0.004, Loss:4.9901	Batch F1_micro score:0.973
+Epoch:[52/200], Batch:[70/76]	Batch_time:0.004, Loss:6.2925	Batch F1_micro score:0.976
+Epoch:[52/200], Epoch_time:0.315	Total_Loss:433.6272	Avg F1_micro score:0.971
+Epoch:[53/200], Batch:[0/76]	Batch_time:0.004, Loss:7.7322	Batch F1_micro score:0.957
+Epoch:[53/200], Batch:[10/76]	Batch_time:0.004, Loss:5.1163	Batch F1_micro score:0.974
+Epoch:[53/200], Batch:[20/76]	Batch_time:0.004, Loss:6.1454	Batch F1_micro score:0.965
+Epoch:[53/200], Batch:[30/76]	Batch_time:0.004, Loss:7.1002	Batch F1_micro score:0.963
+Epoch:[53/200], Batch:[40/76]	Batch_time:0.004, Loss:3.7420	Batch F1_micro score:0.982
+Epoch:[53/200], Batch:[50/76]	Batch_time:0.004, Loss:3.6804	Batch F1_micro score:0.982
+Epoch:[53/200], Batch:[60/76]	Batch_time:0.004, Loss:6.3526	Batch F1_micro score:0.964
+Epoch:[53/200], Batch:[70/76]	Batch_time:0.004, Loss:6.1955	Batch F1_micro score:0.968
+Epoch:[53/200], Epoch_time:0.319	Total_Loss:400.4666	Avg F1_micro score:0.973
+Epoch:[54/200], Batch:[0/76]	Batch_time:0.004, Loss:3.9887	Batch F1_micro score:0.979
+Epoch:[54/200], Batch:[10/76]	Batch_time:0.004, Loss:5.4074	Batch F1_micro score:0.971
+Epoch:[54/200], Batch:[20/76]	Batch_time:0.004, Loss:5.6075	Batch F1_micro score:0.970
+Epoch:[54/200], Batch:[30/76]	Batch_time:0.004, Loss:4.7982	Batch F1_micro score:0.975
+Epoch:[54/200], Batch:[40/76]	Batch_time:0.004, Loss:4.4017	Batch F1_micro score:0.980
+Epoch:[54/200], Batch:[50/76]	Batch_time:0.004, Loss:4.6419	Batch F1_micro score:0.974
+Epoch:[54/200], Batch:[60/76]	Batch_time:0.004, Loss:5.6162	Batch F1_micro score:0.972
+Epoch:[54/200], Batch:[70/76]	Batch_time:0.004, Loss:4.8374	Batch F1_micro score:0.977
+Epoch:[54/200], Epoch_time:0.310	Total_Loss:399.4535	Avg F1_micro score:0.974
+Epoch:[55/200], Batch:[0/76]	Batch_time:0.004, Loss:4.6076	Batch F1_micro score:0.982
+Epoch:[55/200], Batch:[10/76]	Batch_time:0.004, Loss:5.3610	Batch F1_micro score:0.977
+Epoch:[55/200], Batch:[20/76]	Batch_time:0.004, Loss:4.6724	Batch F1_micro score:0.972
+Epoch:[55/200], Batch:[30/76]	Batch_time:0.004, Loss:4.6823	Batch F1_micro score:0.978
+Epoch:[55/200], Batch:[40/76]	Batch_time:0.004, Loss:5.1790	Batch F1_micro score:0.980
+Epoch:[55/200], Batch:[50/76]	Batch_time:0.004, Loss:4.0187	Batch F1_micro score:0.979
+Epoch:[55/200], Batch:[60/76]	Batch_time:0.004, Loss:4.6849	Batch F1_micro score:0.974
+Epoch:[55/200], Batch:[70/76]	Batch_time:0.004, Loss:6.6699	Batch F1_micro score:0.963
+Epoch:[55/200], Epoch_time:0.314	Total_Loss:406.4713	Avg F1_micro score:0.973
+Epoch:[56/200], Batch:[0/76]	Batch_time:0.004, Loss:5.6587	Batch F1_micro score:0.973
+Epoch:[56/200], Batch:[10/76]	Batch_time:0.004, Loss:7.1690	Batch F1_micro score:0.960
+Epoch:[56/200], Batch:[20/76]	Batch_time:0.004, Loss:5.0422	Batch F1_micro score:0.974
+Epoch:[56/200], Batch:[30/76]	Batch_time:0.004, Loss:4.1724	Batch F1_micro score:0.982
+Epoch:[56/200], Batch:[40/76]	Batch_time:0.004, Loss:5.1993	Batch F1_micro score:0.972
+Epoch:[56/200], Batch:[50/76]	Batch_time:0.004, Loss:8.1261	Batch F1_micro score:0.956
+Epoch:[56/200], Batch:[60/76]	Batch_time:0.004, Loss:5.1990	Batch F1_micro score:0.975
+Epoch:[56/200], Batch:[70/76]	Batch_time:0.004, Loss:5.5726	Batch F1_micro score:0.971
+Epoch:[56/200], Epoch_time:0.315	Total_Loss:399.9194	Avg F1_micro score:0.973
+Epoch:[57/200], Batch:[0/76]	Batch_time:0.004, Loss:4.2919	Batch F1_micro score:0.978
+Epoch:[57/200], Batch:[10/76]	Batch_time:0.004, Loss:4.8357	Batch F1_micro score:0.979
+Epoch:[57/200], Batch:[20/76]	Batch_time:0.004, Loss:4.6757	Batch F1_micro score:0.974
+Epoch:[57/200], Batch:[30/76]	Batch_time:0.004, Loss:5.4998	Batch F1_micro score:0.970
+Epoch:[57/200], Batch:[40/76]	Batch_time:0.004, Loss:4.5612	Batch F1_micro score:0.975
+Epoch:[57/200], Batch:[50/76]	Batch_time:0.004, Loss:3.5259	Batch F1_micro score:0.985
+Epoch:[57/200], Batch:[60/76]	Batch_time:0.004, Loss:4.8864	Batch F1_micro score:0.980
+Epoch:[57/200], Batch:[70/76]	Batch_time:0.004, Loss:6.2473	Batch F1_micro score:0.969
+Epoch:[57/200], Epoch_time:0.311	Total_Loss:397.6604	Avg F1_micro score:0.973
+Epoch:[58/200], Batch:[0/76]	Batch_time:0.004, Loss:4.1735	Batch F1_micro score:0.982
+Epoch:[58/200], Batch:[10/76]	Batch_time:0.004, Loss:8.3755	Batch F1_micro score:0.962
+Epoch:[58/200], Batch:[20/76]	Batch_time:0.004, Loss:4.5165	Batch F1_micro score:0.977
+Epoch:[58/200], Batch:[30/76]	Batch_time:0.004, Loss:4.5974	Batch F1_micro score:0.977
+Epoch:[58/200], Batch:[40/76]	Batch_time:0.004, Loss:5.8934	Batch F1_micro score:0.971
+Epoch:[58/200], Batch:[50/76]	Batch_time:0.004, Loss:6.6247	Batch F1_micro score:0.965
+Epoch:[58/200], Batch:[60/76]	Batch_time:0.004, Loss:5.1520	Batch F1_micro score:0.974
+Epoch:[58/200], Batch:[70/76]	Batch_time:0.004, Loss:9.0517	Batch F1_micro score:0.950
+Epoch:[58/200], Epoch_time:0.312	Total_Loss:421.7233	Avg F1_micro score:0.972
+Epoch:[59/200], Batch:[0/76]	Batch_time:0.004, Loss:4.0765	Batch F1_micro score:0.980
+Epoch:[59/200], Batch:[10/76]	Batch_time:0.004, Loss:3.0306	Batch F1_micro score:0.987
+Epoch:[59/200], Batch:[20/76]	Batch_time:0.004, Loss:5.8356	Batch F1_micro score:0.970
+Epoch:[59/200], Batch:[30/76]	Batch_time:0.004, Loss:6.0255	Batch F1_micro score:0.969
+Epoch:[59/200], Batch:[40/76]	Batch_time:0.004, Loss:5.8794	Batch F1_micro score:0.971
+Epoch:[59/200], Batch:[50/76]	Batch_time:0.004, Loss:5.7029	Batch F1_micro score:0.970
+Epoch:[59/200], Batch:[60/76]	Batch_time:0.004, Loss:7.2832	Batch F1_micro score:0.960
+Epoch:[59/200], Batch:[70/76]	Batch_time:0.004, Loss:7.4889	Batch F1_micro score:0.966
+Epoch:[59/200], Epoch_time:0.308	Total_Loss:440.8868	Avg F1_micro score:0.971
+Epoch:[60/200], Batch:[0/76]	Batch_time:0.004, Loss:6.5245	Batch F1_micro score:0.964
+Epoch:[60/200], Batch:[10/76]	Batch_time:0.004, Loss:8.4808	Batch F1_micro score:0.963
+Epoch:[60/200], Batch:[20/76]	Batch_time:0.004, Loss:4.8964	Batch F1_micro score:0.973
+Epoch:[60/200], Batch:[30/76]	Batch_time:0.004, Loss:5.8315	Batch F1_micro score:0.971
+Epoch:[60/200], Batch:[40/76]	Batch_time:0.004, Loss:5.6253	Batch F1_micro score:0.970
+Epoch:[60/200], Batch:[50/76]	Batch_time:0.004, Loss:5.9081	Batch F1_micro score:0.969
+Epoch:[60/200], Batch:[60/76]	Batch_time:0.004, Loss:6.2968	Batch F1_micro score:0.967
+Epoch:[60/200], Batch:[70/76]	Batch_time:0.004, Loss:6.6880	Batch F1_micro score:0.963
+Epoch:[60/200], Epoch_time:0.312	Total_Loss:433.3389	Avg F1_micro score:0.971
+Epoch:[61/200], Batch:[0/76]	Batch_time:0.004, Loss:2.9518	Batch F1_micro score:0.985
+Epoch:[61/200], Batch:[10/76]	Batch_time:0.004, Loss:3.9360	Batch F1_micro score:0.978
+Epoch:[61/200], Batch:[20/76]	Batch_time:0.004, Loss:4.5081	Batch F1_micro score:0.975
+Epoch:[61/200], Batch:[30/76]	Batch_time:0.004, Loss:3.4288	Batch F1_micro score:0.983
+Epoch:[61/200], Batch:[40/76]	Batch_time:0.004, Loss:4.1166	Batch F1_micro score:0.978
+Epoch:[61/200], Batch:[50/76]	Batch_time:0.004, Loss:5.7988	Batch F1_micro score:0.969
+Epoch:[61/200], Batch:[60/76]	Batch_time:0.004, Loss:4.5315	Batch F1_micro score:0.976
+Epoch:[61/200], Batch:[70/76]	Batch_time:0.004, Loss:5.9457	Batch F1_micro score:0.968
+Epoch:[61/200], Epoch_time:0.309	Total_Loss:394.0501	Avg F1_micro score:0.973
+Epoch:[62/200], Batch:[0/76]	Batch_time:0.004, Loss:2.6552	Batch F1_micro score:0.987
+Epoch:[62/200], Batch:[10/76]	Batch_time:0.004, Loss:4.1661	Batch F1_micro score:0.978
+Epoch:[62/200], Batch:[20/76]	Batch_time:0.004, Loss:4.0568	Batch F1_micro score:0.979
+Epoch:[62/200], Batch:[30/76]	Batch_time:0.004, Loss:4.1430	Batch F1_micro score:0.979
+Epoch:[62/200], Batch:[40/76]	Batch_time:0.004, Loss:5.8236	Batch F1_micro score:0.969
+Epoch:[62/200], Batch:[50/76]	Batch_time:0.004, Loss:5.9507	Batch F1_micro score:0.966
+Epoch:[62/200], Batch:[60/76]	Batch_time:0.004, Loss:3.8231	Batch F1_micro score:0.979
+Epoch:[62/200], Batch:[70/76]	Batch_time:0.004, Loss:4.8530	Batch F1_micro score:0.972
+Epoch:[62/200], Epoch_time:0.315	Total_Loss:398.1543	Avg F1_micro score:0.973
+Epoch:[63/200], Batch:[0/76]	Batch_time:0.004, Loss:4.3020	Batch F1_micro score:0.977
+Epoch:[63/200], Batch:[10/76]	Batch_time:0.004, Loss:4.6402	Batch F1_micro score:0.977
+Epoch:[63/200], Batch:[20/76]	Batch_time:0.004, Loss:4.0303	Batch F1_micro score:0.977
+Epoch:[63/200], Batch:[30/76]	Batch_time:0.004, Loss:4.5430	Batch F1_micro score:0.978
+Epoch:[63/200], Batch:[40/76]	Batch_time:0.004, Loss:5.1255	Batch F1_micro score:0.975
+Epoch:[63/200], Batch:[50/76]	Batch_time:0.004, Loss:6.8933	Batch F1_micro score:0.962
+Epoch:[63/200], Batch:[60/76]	Batch_time:0.005, Loss:6.0507	Batch F1_micro score:0.971
+Epoch:[63/200], Batch:[70/76]	Batch_time:0.004, Loss:5.3943	Batch F1_micro score:0.974
+Epoch:[63/200], Epoch_time:0.311	Total_Loss:455.8993	Avg F1_micro score:0.972
+Epoch:[64/200], Batch:[0/76]	Batch_time:0.004, Loss:6.8414	Batch F1_micro score:0.972
+Epoch:[64/200], Batch:[10/76]	Batch_time:0.004, Loss:5.0951	Batch F1_micro score:0.973
+Epoch:[64/200], Batch:[20/76]	Batch_time:0.004, Loss:6.7314	Batch F1_micro score:0.969
+Epoch:[64/200], Batch:[30/76]	Batch_time:0.004, Loss:5.5935	Batch F1_micro score:0.969
+Epoch:[64/200], Batch:[40/76]	Batch_time:0.004, Loss:5.2134	Batch F1_micro score:0.972
+Epoch:[64/200], Batch:[50/76]	Batch_time:0.004, Loss:5.1213	Batch F1_micro score:0.970
+Epoch:[64/200], Batch:[60/76]	Batch_time:0.004, Loss:5.2776	Batch F1_micro score:0.973
+Epoch:[64/200], Batch:[70/76]	Batch_time:0.004, Loss:13.3725	Batch F1_micro score:0.948
+Epoch:[64/200], Epoch_time:0.311	Total_Loss:450.3778	Avg F1_micro score:0.970
+Epoch:[65/200], Batch:[0/76]	Batch_time:0.004, Loss:5.4214	Batch F1_micro score:0.972
+Epoch:[65/200], Batch:[10/76]	Batch_time:0.004, Loss:3.6044	Batch F1_micro score:0.983
+Epoch:[65/200], Batch:[20/76]	Batch_time:0.004, Loss:5.6180	Batch F1_micro score:0.970
+Epoch:[65/200], Batch:[30/76]	Batch_time:0.004, Loss:4.7173	Batch F1_micro score:0.979
+Epoch:[65/200], Batch:[40/76]	Batch_time:0.004, Loss:5.4749	Batch F1_micro score:0.973
+Epoch:[65/200], Batch:[50/76]	Batch_time:0.004, Loss:6.1592	Batch F1_micro score:0.967
+Epoch:[65/200], Batch:[60/76]	Batch_time:0.004, Loss:6.2983	Batch F1_micro score:0.974
+Epoch:[65/200], Batch:[70/76]	Batch_time:0.004, Loss:6.3764	Batch F1_micro score:0.969
+Epoch:[65/200], Epoch_time:0.316	Total_Loss:488.2556	Avg F1_micro score:0.970
+Epoch:[66/200], Batch:[0/76]	Batch_time:0.004, Loss:3.8318	Batch F1_micro score:0.981
+Epoch:[66/200], Batch:[10/76]	Batch_time:0.004, Loss:5.7201	Batch F1_micro score:0.968
+Epoch:[66/200], Batch:[20/76]	Batch_time:0.004, Loss:4.2032	Batch F1_micro score:0.980
+Epoch:[66/200], Batch:[30/76]	Batch_time:0.004, Loss:7.0635	Batch F1_micro score:0.961
+Epoch:[66/200], Batch:[40/76]	Batch_time:0.004, Loss:7.5185	Batch F1_micro score:0.966
+Epoch:[66/200], Batch:[50/76]	Batch_time:0.004, Loss:5.2916	Batch F1_micro score:0.972
+Epoch:[66/200], Batch:[60/76]	Batch_time:0.004, Loss:6.7218	Batch F1_micro score:0.965
+Epoch:[66/200], Batch:[70/76]	Batch_time:0.004, Loss:6.8006	Batch F1_micro score:0.965
+Epoch:[66/200], Epoch_time:0.298	Total_Loss:437.7024	Avg F1_micro score:0.971
+Epoch:[67/200], Batch:[0/76]	Batch_time:0.004, Loss:5.5250	Batch F1_micro score:0.975
+Epoch:[67/200], Batch:[10/76]	Batch_time:0.004, Loss:5.2031	Batch F1_micro score:0.973
+Epoch:[67/200], Batch:[20/76]	Batch_time:0.004, Loss:4.1719	Batch F1_micro score:0.979
+Epoch:[67/200], Batch:[30/76]	Batch_time:0.004, Loss:3.4452	Batch F1_micro score:0.984
+Epoch:[67/200], Batch:[40/76]	Batch_time:0.004, Loss:6.1308	Batch F1_micro score:0.970
+Epoch:[67/200], Batch:[50/76]	Batch_time:0.004, Loss:5.1233	Batch F1_micro score:0.974
+Epoch:[67/200], Batch:[60/76]	Batch_time:0.004, Loss:5.8205	Batch F1_micro score:0.974
+Epoch:[67/200], Batch:[70/76]	Batch_time:0.004, Loss:4.6668	Batch F1_micro score:0.977
+Epoch:[67/200], Epoch_time:0.308	Total_Loss:414.3166	Avg F1_micro score:0.973
+Epoch:[68/200], Batch:[0/76]	Batch_time:0.004, Loss:5.3666	Batch F1_micro score:0.975
+Epoch:[68/200], Batch:[10/76]	Batch_time:0.004, Loss:4.7756	Batch F1_micro score:0.978
+Epoch:[68/200], Batch:[20/76]	Batch_time:0.004, Loss:4.8694	Batch F1_micro score:0.975
+Epoch:[68/200], Batch:[30/76]	Batch_time:0.004, Loss:5.6808	Batch F1_micro score:0.971
+Epoch:[68/200], Batch:[40/76]	Batch_time:0.004, Loss:5.8617	Batch F1_micro score:0.973
+Epoch:[68/200], Batch:[50/76]	Batch_time:0.004, Loss:3.9505	Batch F1_micro score:0.982
+Epoch:[68/200], Batch:[60/76]	Batch_time:0.004, Loss:7.9278	Batch F1_micro score:0.969
+Epoch:[68/200], Batch:[70/76]	Batch_time:0.004, Loss:5.8424	Batch F1_micro score:0.972
+Epoch:[68/200], Epoch_time:0.316	Total_Loss:374.1379	Avg F1_micro score:0.976
+Epoch:[69/200], Batch:[0/76]	Batch_time:0.004, Loss:4.1458	Batch F1_micro score:0.978
+Epoch:[69/200], Batch:[10/76]	Batch_time:0.004, Loss:3.8849	Batch F1_micro score:0.983
+Epoch:[69/200], Batch:[20/76]	Batch_time:0.004, Loss:6.7655	Batch F1_micro score:0.966
+Epoch:[69/200], Batch:[30/76]	Batch_time:0.004, Loss:4.8044	Batch F1_micro score:0.973
+Epoch:[69/200], Batch:[40/76]	Batch_time:0.004, Loss:6.0426	Batch F1_micro score:0.969
+Epoch:[69/200], Batch:[50/76]	Batch_time:0.004, Loss:3.7825	Batch F1_micro score:0.981
+Epoch:[69/200], Batch:[60/76]	Batch_time:0.004, Loss:5.1937	Batch F1_micro score:0.975
+Epoch:[69/200], Batch:[70/76]	Batch_time:0.004, Loss:4.3652	Batch F1_micro score:0.980
+Epoch:[69/200], Epoch_time:0.314	Total_Loss:342.3977	Avg F1_micro score:0.978
+Epoch:[70/200], Batch:[0/76]	Batch_time:0.004, Loss:4.1708	Batch F1_micro score:0.976
+Epoch:[70/200], Batch:[10/76]	Batch_time:0.004, Loss:6.1190	Batch F1_micro score:0.976
+Epoch:[70/200], Batch:[20/76]	Batch_time:0.005, Loss:4.5234	Batch F1_micro score:0.975
+Epoch:[70/200], Batch:[30/76]	Batch_time:0.004, Loss:2.9908	Batch F1_micro score:0.986
+Epoch:[70/200], Batch:[40/76]	Batch_time:0.004, Loss:4.1265	Batch F1_micro score:0.980
+Epoch:[70/200], Batch:[50/76]	Batch_time:0.004, Loss:2.8889	Batch F1_micro score:0.985
+Epoch:[70/200], Batch:[60/76]	Batch_time:0.004, Loss:6.2756	Batch F1_micro score:0.966
+Epoch:[70/200], Batch:[70/76]	Batch_time:0.004, Loss:3.4063	Batch F1_micro score:0.986
+Epoch:[70/200], Epoch_time:0.310	Total_Loss:333.3049	Avg F1_micro score:0.978
+Epoch:[71/200], Batch:[0/76]	Batch_time:0.004, Loss:3.0491	Batch F1_micro score:0.984
+Epoch:[71/200], Batch:[10/76]	Batch_time:0.004, Loss:4.3810	Batch F1_micro score:0.977
+Epoch:[71/200], Batch:[20/76]	Batch_time:0.004, Loss:4.9189	Batch F1_micro score:0.975
+Epoch:[71/200], Batch:[30/76]	Batch_time:0.004, Loss:3.6060	Batch F1_micro score:0.983
+Epoch:[71/200], Batch:[40/76]	Batch_time:0.004, Loss:3.9378	Batch F1_micro score:0.980
+Epoch:[71/200], Batch:[50/76]	Batch_time:0.004, Loss:4.2202	Batch F1_micro score:0.979
+Epoch:[71/200], Batch:[60/76]	Batch_time:0.004, Loss:5.8211	Batch F1_micro score:0.973
+Epoch:[71/200], Batch:[70/76]	Batch_time:0.004, Loss:4.1022	Batch F1_micro score:0.978
+Epoch:[71/200], Epoch_time:0.323	Total_Loss:354.4539	Avg F1_micro score:0.976
+Epoch:[72/200], Batch:[0/76]	Batch_time:0.004, Loss:3.0599	Batch F1_micro score:0.986
+Epoch:[72/200], Batch:[10/76]	Batch_time:0.004, Loss:7.5005	Batch F1_micro score:0.958
+Epoch:[72/200], Batch:[20/76]	Batch_time:0.004, Loss:6.4744	Batch F1_micro score:0.967
+Epoch:[72/200], Batch:[30/76]	Batch_time:0.004, Loss:7.3397	Batch F1_micro score:0.970
+Epoch:[72/200], Batch:[40/76]	Batch_time:0.004, Loss:4.6918	Batch F1_micro score:0.979
+Epoch:[72/200], Batch:[50/76]	Batch_time:0.004, Loss:6.5232	Batch F1_micro score:0.964
+Epoch:[72/200], Batch:[60/76]	Batch_time:0.004, Loss:6.4473	Batch F1_micro score:0.965
+Epoch:[72/200], Batch:[70/76]	Batch_time:0.004, Loss:5.8728	Batch F1_micro score:0.971
+Epoch:[72/200], Epoch_time:0.314	Total_Loss:417.3258	Avg F1_micro score:0.972
+Epoch:[73/200], Batch:[0/76]	Batch_time:0.004, Loss:4.1131	Batch F1_micro score:0.981
+Epoch:[73/200], Batch:[10/76]	Batch_time:0.004, Loss:7.2399	Batch F1_micro score:0.963
+Epoch:[73/200], Batch:[20/76]	Batch_time:0.004, Loss:5.2937	Batch F1_micro score:0.971
+Epoch:[73/200], Batch:[30/76]	Batch_time:0.004, Loss:5.9276	Batch F1_micro score:0.970
+Epoch:[73/200], Batch:[40/76]	Batch_time:0.004, Loss:6.3111	Batch F1_micro score:0.966
+Epoch:[73/200], Batch:[50/76]	Batch_time:0.004, Loss:5.0414	Batch F1_micro score:0.977
+Epoch:[73/200], Batch:[60/76]	Batch_time:0.004, Loss:7.4703	Batch F1_micro score:0.963
+Epoch:[73/200], Batch:[70/76]	Batch_time:0.004, Loss:4.9470	Batch F1_micro score:0.979
+Epoch:[73/200], Epoch_time:0.314	Total_Loss:461.7826	Avg F1_micro score:0.969
+Epoch:[74/200], Batch:[0/76]	Batch_time:0.004, Loss:5.5773	Batch F1_micro score:0.972
+Epoch:[74/200], Batch:[10/76]	Batch_time:0.004, Loss:4.7788	Batch F1_micro score:0.976
+Epoch:[74/200], Batch:[20/76]	Batch_time:0.004, Loss:4.4659	Batch F1_micro score:0.979
+Epoch:[74/200], Batch:[30/76]	Batch_time:0.004, Loss:5.5146	Batch F1_micro score:0.975
+Epoch:[74/200], Batch:[40/76]	Batch_time:0.004, Loss:5.1348	Batch F1_micro score:0.974
+Epoch:[74/200], Batch:[50/76]	Batch_time:0.005, Loss:5.2293	Batch F1_micro score:0.976
+Epoch:[74/200], Batch:[60/76]	Batch_time:0.004, Loss:4.8791	Batch F1_micro score:0.977
+Epoch:[74/200], Batch:[70/76]	Batch_time:0.004, Loss:4.8045	Batch F1_micro score:0.975
+Epoch:[74/200], Epoch_time:0.315	Total_Loss:446.6156	Avg F1_micro score:0.970
+Epoch:[75/200], Batch:[0/76]	Batch_time:0.004, Loss:3.6531	Batch F1_micro score:0.982
+Epoch:[75/200], Batch:[10/76]	Batch_time:0.004, Loss:3.8267	Batch F1_micro score:0.980
+Epoch:[75/200], Batch:[20/76]	Batch_time:0.004, Loss:6.7664	Batch F1_micro score:0.968
+Epoch:[75/200], Batch:[30/76]	Batch_time:0.004, Loss:4.7799	Batch F1_micro score:0.975
+Epoch:[75/200], Batch:[40/76]	Batch_time:0.004, Loss:5.3517	Batch F1_micro score:0.974
+Epoch:[75/200], Batch:[50/76]	Batch_time:0.004, Loss:6.0335	Batch F1_micro score:0.966
+Epoch:[75/200], Batch:[60/76]	Batch_time:0.004, Loss:3.8145	Batch F1_micro score:0.980
+Epoch:[75/200], Batch:[70/76]	Batch_time:0.004, Loss:4.7104	Batch F1_micro score:0.976
+Epoch:[75/200], Epoch_time:0.310	Total_Loss:391.5419	Avg F1_micro score:0.973
+Epoch:[76/200], Batch:[0/76]	Batch_time:0.004, Loss:4.3696	Batch F1_micro score:0.978
+Epoch:[76/200], Batch:[10/76]	Batch_time:0.004, Loss:4.6081	Batch F1_micro score:0.973
+Epoch:[76/200], Batch:[20/76]	Batch_time:0.004, Loss:4.4520	Batch F1_micro score:0.981
+Epoch:[76/200], Batch:[30/76]	Batch_time:0.004, Loss:4.7345	Batch F1_micro score:0.972
+Epoch:[76/200], Batch:[40/76]	Batch_time:0.004, Loss:4.9238	Batch F1_micro score:0.973
+Epoch:[76/200], Batch:[50/76]	Batch_time:0.004, Loss:4.2883	Batch F1_micro score:0.980
+Epoch:[76/200], Batch:[60/76]	Batch_time:0.004, Loss:3.4248	Batch F1_micro score:0.985
+Epoch:[76/200], Batch:[70/76]	Batch_time:0.004, Loss:4.2908	Batch F1_micro score:0.980
+Epoch:[76/200], Epoch_time:0.321	Total_Loss:343.7603	Avg F1_micro score:0.977
+Epoch:[77/200], Batch:[0/76]	Batch_time:0.004, Loss:3.7496	Batch F1_micro score:0.983
+Epoch:[77/200], Batch:[10/76]	Batch_time:0.004, Loss:3.5353	Batch F1_micro score:0.986
+Epoch:[77/200], Batch:[20/76]	Batch_time:0.004, Loss:6.0701	Batch F1_micro score:0.970
+Epoch:[77/200], Batch:[30/76]	Batch_time:0.004, Loss:4.2524	Batch F1_micro score:0.976
+Epoch:[77/200], Batch:[40/76]	Batch_time:0.004, Loss:4.2936	Batch F1_micro score:0.978
+Epoch:[77/200], Batch:[50/76]	Batch_time:0.004, Loss:4.2050	Batch F1_micro score:0.976
+Epoch:[77/200], Batch:[60/76]	Batch_time:0.004, Loss:4.3821	Batch F1_micro score:0.977
+Epoch:[77/200], Batch:[70/76]	Batch_time:0.004, Loss:5.7312	Batch F1_micro score:0.968
+Epoch:[77/200], Epoch_time:0.310	Total_Loss:348.9030	Avg F1_micro score:0.977
+Epoch:[78/200], Batch:[0/76]	Batch_time:0.004, Loss:4.1626	Batch F1_micro score:0.982
+Epoch:[78/200], Batch:[10/76]	Batch_time:0.004, Loss:4.2803	Batch F1_micro score:0.979
+Epoch:[78/200], Batch:[20/76]	Batch_time:0.004, Loss:3.4366	Batch F1_micro score:0.981
+Epoch:[78/200], Batch:[30/76]	Batch_time:0.004, Loss:4.2324	Batch F1_micro score:0.980
+Epoch:[78/200], Batch:[40/76]	Batch_time:0.004, Loss:4.3492	Batch F1_micro score:0.978
+Epoch:[78/200], Batch:[50/76]	Batch_time:0.004, Loss:4.2269	Batch F1_micro score:0.978
+Epoch:[78/200], Batch:[60/76]	Batch_time:0.004, Loss:3.1288	Batch F1_micro score:0.985
+Epoch:[78/200], Batch:[70/76]	Batch_time:0.004, Loss:4.3280	Batch F1_micro score:0.978
+Epoch:[78/200], Epoch_time:0.312	Total_Loss:321.9352	Avg F1_micro score:0.979
+Epoch:[79/200], Batch:[0/76]	Batch_time:0.004, Loss:4.6365	Batch F1_micro score:0.974
+Epoch:[79/200], Batch:[10/76]	Batch_time:0.004, Loss:3.9846	Batch F1_micro score:0.980
+Epoch:[79/200], Batch:[20/76]	Batch_time:0.004, Loss:3.0464	Batch F1_micro score:0.985
+Epoch:[79/200], Batch:[30/76]	Batch_time:0.004, Loss:3.5964	Batch F1_micro score:0.986
+Epoch:[79/200], Batch:[40/76]	Batch_time:0.004, Loss:3.6302	Batch F1_micro score:0.985
+Epoch:[79/200], Batch:[50/76]	Batch_time:0.004, Loss:6.8555	Batch F1_micro score:0.965
+Epoch:[79/200], Batch:[60/76]	Batch_time:0.004, Loss:10.3443	Batch F1_micro score:0.973
+Epoch:[79/200], Batch:[70/76]	Batch_time:0.004, Loss:3.1975	Batch F1_micro score:0.986
+Epoch:[79/200], Epoch_time:0.311	Total_Loss:334.5739	Avg F1_micro score:0.978
+Epoch:[80/200], Batch:[0/76]	Batch_time:0.004, Loss:4.6282	Batch F1_micro score:0.975
+Epoch:[80/200], Batch:[10/76]	Batch_time:0.004, Loss:5.0894	Batch F1_micro score:0.977
+Epoch:[80/200], Batch:[20/76]	Batch_time:0.004, Loss:5.3925	Batch F1_micro score:0.973
+Epoch:[80/200], Batch:[30/76]	Batch_time:0.004, Loss:4.5916	Batch F1_micro score:0.975
+Epoch:[80/200], Batch:[40/76]	Batch_time:0.004, Loss:3.6749	Batch F1_micro score:0.982
+Epoch:[80/200], Batch:[50/76]	Batch_time:0.004, Loss:3.4733	Batch F1_micro score:0.984
+Epoch:[80/200], Batch:[60/76]	Batch_time:0.004, Loss:5.3320	Batch F1_micro score:0.969
+Epoch:[80/200], Batch:[70/76]	Batch_time:0.004, Loss:4.3724	Batch F1_micro score:0.979
+Epoch:[80/200], Epoch_time:0.311	Total_Loss:369.9587	Avg F1_micro score:0.975
+Epoch:[81/200], Batch:[0/76]	Batch_time:0.004, Loss:3.0857	Batch F1_micro score:0.985
+Epoch:[81/200], Batch:[10/76]	Batch_time:0.004, Loss:5.1005	Batch F1_micro score:0.969
+Epoch:[81/200], Batch:[20/76]	Batch_time:0.004, Loss:4.5801	Batch F1_micro score:0.981
+Epoch:[81/200], Batch:[30/76]	Batch_time:0.004, Loss:5.4395	Batch F1_micro score:0.974
+Epoch:[81/200], Batch:[40/76]	Batch_time:0.004, Loss:4.3983	Batch F1_micro score:0.979
+Epoch:[81/200], Batch:[50/76]	Batch_time:0.004, Loss:7.2173	Batch F1_micro score:0.965
+Epoch:[81/200], Batch:[60/76]	Batch_time:0.004, Loss:4.8498	Batch F1_micro score:0.971
+Epoch:[81/200], Batch:[70/76]	Batch_time:0.004, Loss:5.8047	Batch F1_micro score:0.969
+Epoch:[81/200], Epoch_time:0.311	Total_Loss:444.6893	Avg F1_micro score:0.971
+Epoch:[82/200], Batch:[0/76]	Batch_time:0.004, Loss:4.6784	Batch F1_micro score:0.975
+Epoch:[82/200], Batch:[10/76]	Batch_time:0.004, Loss:5.2395	Batch F1_micro score:0.975
+Epoch:[82/200], Batch:[20/76]	Batch_time:0.004, Loss:6.0737	Batch F1_micro score:0.971
+Epoch:[82/200], Batch:[30/76]	Batch_time:0.004, Loss:6.5980	Batch F1_micro score:0.963
+Epoch:[82/200], Batch:[40/76]	Batch_time:0.004, Loss:6.9842	Batch F1_micro score:0.965
+Epoch:[82/200], Batch:[50/76]	Batch_time:0.004, Loss:4.9906	Batch F1_micro score:0.976
+Epoch:[82/200], Batch:[60/76]	Batch_time:0.004, Loss:7.1323	Batch F1_micro score:0.966
+Epoch:[82/200], Batch:[70/76]	Batch_time:0.004, Loss:6.0897	Batch F1_micro score:0.967
+Epoch:[82/200], Epoch_time:0.315	Total_Loss:500.9890	Avg F1_micro score:0.966
+Epoch:[83/200], Batch:[0/76]	Batch_time:0.004, Loss:6.6283	Batch F1_micro score:0.966
+Epoch:[83/200], Batch:[10/76]	Batch_time:0.004, Loss:6.8844	Batch F1_micro score:0.962
+Epoch:[83/200], Batch:[20/76]	Batch_time:0.004, Loss:9.1449	Batch F1_micro score:0.957
+Epoch:[83/200], Batch:[30/76]	Batch_time:0.004, Loss:5.2459	Batch F1_micro score:0.973
+Epoch:[83/200], Batch:[40/76]	Batch_time:0.004, Loss:6.2013	Batch F1_micro score:0.965
+Epoch:[83/200], Batch:[50/76]	Batch_time:0.004, Loss:4.8721	Batch F1_micro score:0.976
+Epoch:[83/200], Batch:[60/76]	Batch_time:0.004, Loss:7.1458	Batch F1_micro score:0.967
+Epoch:[83/200], Batch:[70/76]	Batch_time:0.004, Loss:5.4461	Batch F1_micro score:0.975
+Epoch:[83/200], Epoch_time:0.314	Total_Loss:497.5233	Avg F1_micro score:0.967
+Epoch:[84/200], Batch:[0/76]	Batch_time:0.004, Loss:4.4027	Batch F1_micro score:0.976
+Epoch:[84/200], Batch:[10/76]	Batch_time:0.004, Loss:6.6631	Batch F1_micro score:0.967
+Epoch:[84/200], Batch:[20/76]	Batch_time:0.004, Loss:5.6841	Batch F1_micro score:0.972
+Epoch:[84/200], Batch:[30/76]	Batch_time:0.004, Loss:5.1731	Batch F1_micro score:0.972
+Epoch:[84/200], Batch:[40/76]	Batch_time:0.005, Loss:5.1069	Batch F1_micro score:0.974
+Epoch:[84/200], Batch:[50/76]	Batch_time:0.004, Loss:5.9383	Batch F1_micro score:0.973
+Epoch:[84/200], Batch:[60/76]	Batch_time:0.004, Loss:5.6102	Batch F1_micro score:0.972
+Epoch:[84/200], Batch:[70/76]	Batch_time:0.004, Loss:6.9993	Batch F1_micro score:0.963
+Epoch:[84/200], Epoch_time:0.317	Total_Loss:470.2944	Avg F1_micro score:0.969
+Epoch:[85/200], Batch:[0/76]	Batch_time:0.004, Loss:5.5237	Batch F1_micro score:0.973
+Epoch:[85/200], Batch:[10/76]	Batch_time:0.004, Loss:4.4252	Batch F1_micro score:0.978
+Epoch:[85/200], Batch:[20/76]	Batch_time:0.004, Loss:5.7536	Batch F1_micro score:0.966
+Epoch:[85/200], Batch:[30/76]	Batch_time:0.004, Loss:4.3047	Batch F1_micro score:0.978
+Epoch:[85/200], Batch:[40/76]	Batch_time:0.004, Loss:5.4168	Batch F1_micro score:0.973
+Epoch:[85/200], Batch:[50/76]	Batch_time:0.004, Loss:3.9075	Batch F1_micro score:0.981
+Epoch:[85/200], Batch:[60/76]	Batch_time:0.004, Loss:4.1705	Batch F1_micro score:0.979
+Epoch:[85/200], Batch:[70/76]	Batch_time:0.004, Loss:7.1034	Batch F1_micro score:0.960
+Epoch:[85/200], Epoch_time:0.315	Total_Loss:367.3070	Avg F1_micro score:0.976
+Epoch:[86/200], Batch:[0/76]	Batch_time:0.004, Loss:4.6238	Batch F1_micro score:0.976
+Epoch:[86/200], Batch:[10/76]	Batch_time:0.004, Loss:4.1893	Batch F1_micro score:0.978
+Epoch:[86/200], Batch:[20/76]	Batch_time:0.004, Loss:5.6024	Batch F1_micro score:0.966
+Epoch:[86/200], Batch:[30/76]	Batch_time:0.004, Loss:3.5845	Batch F1_micro score:0.984
+Epoch:[86/200], Batch:[40/76]	Batch_time:0.004, Loss:3.5200	Batch F1_micro score:0.981
+Epoch:[86/200], Batch:[50/76]	Batch_time:0.004, Loss:5.4230	Batch F1_micro score:0.978
+Epoch:[86/200], Batch:[60/76]	Batch_time:0.004, Loss:3.3686	Batch F1_micro score:0.984
+Epoch:[86/200], Batch:[70/76]	Batch_time:0.004, Loss:4.5159	Batch F1_micro score:0.976
+Epoch:[86/200], Epoch_time:0.309	Total_Loss:312.7225	Avg F1_micro score:0.980
+Epoch:[87/200], Batch:[0/76]	Batch_time:0.004, Loss:3.4045	Batch F1_micro score:0.984
+Epoch:[87/200], Batch:[10/76]	Batch_time:0.004, Loss:3.2741	Batch F1_micro score:0.983
+Epoch:[87/200], Batch:[20/76]	Batch_time:0.004, Loss:4.6566	Batch F1_micro score:0.982
+Epoch:[87/200], Batch:[30/76]	Batch_time:0.004, Loss:4.4802	Batch F1_micro score:0.975
+Epoch:[87/200], Batch:[40/76]	Batch_time:0.004, Loss:2.7176	Batch F1_micro score:0.989
+Epoch:[87/200], Batch:[50/76]	Batch_time:0.004, Loss:3.0635	Batch F1_micro score:0.985
+Epoch:[87/200], Batch:[60/76]	Batch_time:0.004, Loss:2.7869	Batch F1_micro score:0.987
+Epoch:[87/200], Batch:[70/76]	Batch_time:0.004, Loss:4.7023	Batch F1_micro score:0.977
+Epoch:[87/200], Epoch_time:0.298	Total_Loss:289.4982	Avg F1_micro score:0.982
+Epoch:[88/200], Batch:[0/76]	Batch_time:0.004, Loss:2.4523	Batch F1_micro score:0.989
+Epoch:[88/200], Batch:[10/76]	Batch_time:0.004, Loss:3.1893	Batch F1_micro score:0.985
+Epoch:[88/200], Batch:[20/76]	Batch_time:0.004, Loss:2.9050	Batch F1_micro score:0.986
+Epoch:[88/200], Batch:[30/76]	Batch_time:0.004, Loss:5.0587	Batch F1_micro score:0.973
+Epoch:[88/200], Batch:[40/76]	Batch_time:0.005, Loss:3.8579	Batch F1_micro score:0.981
+Epoch:[88/200], Batch:[50/76]	Batch_time:0.004, Loss:2.3177	Batch F1_micro score:0.989
+Epoch:[88/200], Batch:[60/76]	Batch_time:0.004, Loss:3.3829	Batch F1_micro score:0.984
+Epoch:[88/200], Batch:[70/76]	Batch_time:0.004, Loss:5.9539	Batch F1_micro score:0.967
+Epoch:[88/200], Epoch_time:0.311	Total_Loss:274.4959	Avg F1_micro score:0.982
+Epoch:[89/200], Batch:[0/76]	Batch_time:0.004, Loss:3.1974	Batch F1_micro score:0.984
+Epoch:[89/200], Batch:[10/76]	Batch_time:0.004, Loss:4.4249	Batch F1_micro score:0.975
+Epoch:[89/200], Batch:[20/76]	Batch_time:0.004, Loss:3.8639	Batch F1_micro score:0.979
+Epoch:[89/200], Batch:[30/76]	Batch_time:0.004, Loss:4.4865	Batch F1_micro score:0.977
+Epoch:[89/200], Batch:[40/76]	Batch_time:0.004, Loss:3.8503	Batch F1_micro score:0.982
+Epoch:[89/200], Batch:[50/76]	Batch_time:0.004, Loss:4.3034	Batch F1_micro score:0.979
+Epoch:[89/200], Batch:[60/76]	Batch_time:0.004, Loss:2.8768	Batch F1_micro score:0.987
+Epoch:[89/200], Batch:[70/76]	Batch_time:0.004, Loss:5.4175	Batch F1_micro score:0.976
+Epoch:[89/200], Epoch_time:0.313	Total_Loss:295.7478	Avg F1_micro score:0.980
+Epoch:[90/200], Batch:[0/76]	Batch_time:0.004, Loss:3.3299	Batch F1_micro score:0.981
+Epoch:[90/200], Batch:[10/76]	Batch_time:0.004, Loss:5.0405	Batch F1_micro score:0.975
+Epoch:[90/200], Batch:[20/76]	Batch_time:0.004, Loss:4.3234	Batch F1_micro score:0.980
+Epoch:[90/200], Batch:[30/76]	Batch_time:0.005, Loss:3.8340	Batch F1_micro score:0.980
+Epoch:[90/200], Batch:[40/76]	Batch_time:0.004, Loss:3.1920	Batch F1_micro score:0.983
+Epoch:[90/200], Batch:[50/76]	Batch_time:0.004, Loss:4.1123	Batch F1_micro score:0.979
+Epoch:[90/200], Batch:[60/76]	Batch_time:0.004, Loss:4.1047	Batch F1_micro score:0.979
+Epoch:[90/200], Batch:[70/76]	Batch_time:0.004, Loss:6.1001	Batch F1_micro score:0.964
+Epoch:[90/200], Epoch_time:0.311	Total_Loss:315.9291	Avg F1_micro score:0.979
+Epoch:[91/200], Batch:[0/76]	Batch_time:0.004, Loss:3.5520	Batch F1_micro score:0.982
+Epoch:[91/200], Batch:[10/76]	Batch_time:0.004, Loss:3.9967	Batch F1_micro score:0.979
+Epoch:[91/200], Batch:[20/76]	Batch_time:0.004, Loss:3.2374	Batch F1_micro score:0.984
+Epoch:[91/200], Batch:[30/76]	Batch_time:0.004, Loss:3.0285	Batch F1_micro score:0.986
+Epoch:[91/200], Batch:[40/76]	Batch_time:0.004, Loss:4.6403	Batch F1_micro score:0.976
+Epoch:[91/200], Batch:[50/76]	Batch_time:0.005, Loss:4.3648	Batch F1_micro score:0.981
+Epoch:[91/200], Batch:[60/76]	Batch_time:0.004, Loss:5.1911	Batch F1_micro score:0.975
+Epoch:[91/200], Batch:[70/76]	Batch_time:0.004, Loss:5.9642	Batch F1_micro score:0.969
+Epoch:[91/200], Epoch_time:0.306	Total_Loss:394.6006	Avg F1_micro score:0.974
+Epoch:[92/200], Batch:[0/76]	Batch_time:0.004, Loss:5.6550	Batch F1_micro score:0.974
+Epoch:[92/200], Batch:[10/76]	Batch_time:0.004, Loss:5.5571	Batch F1_micro score:0.973
+Epoch:[92/200], Batch:[20/76]	Batch_time:0.004, Loss:7.4331	Batch F1_micro score:0.966
+Epoch:[92/200], Batch:[30/76]	Batch_time:0.004, Loss:5.8570	Batch F1_micro score:0.970
+Epoch:[92/200], Batch:[40/76]	Batch_time:0.004, Loss:5.0280	Batch F1_micro score:0.975
+Epoch:[92/200], Batch:[50/76]	Batch_time:0.004, Loss:8.1457	Batch F1_micro score:0.956
+Epoch:[92/200], Batch:[60/76]	Batch_time:0.004, Loss:7.4168	Batch F1_micro score:0.964
+Epoch:[92/200], Batch:[70/76]	Batch_time:0.004, Loss:7.5430	Batch F1_micro score:0.964
+Epoch:[92/200], Epoch_time:0.315	Total_Loss:530.9507	Avg F1_micro score:0.965
+Epoch:[93/200], Batch:[0/76]	Batch_time:0.004, Loss:5.0287	Batch F1_micro score:0.978
+Epoch:[93/200], Batch:[10/76]	Batch_time:0.004, Loss:4.8143	Batch F1_micro score:0.976
+Epoch:[93/200], Batch:[20/76]	Batch_time:0.004, Loss:7.3330	Batch F1_micro score:0.958
+Epoch:[93/200], Batch:[30/76]	Batch_time:0.004, Loss:7.6470	Batch F1_micro score:0.961
+Epoch:[93/200], Batch:[40/76]	Batch_time:0.004, Loss:5.6880	Batch F1_micro score:0.970
+Epoch:[93/200], Batch:[50/76]	Batch_time:0.004, Loss:7.0218	Batch F1_micro score:0.959
+Epoch:[93/200], Batch:[60/76]	Batch_time:0.004, Loss:6.6807	Batch F1_micro score:0.964
+Epoch:[93/200], Batch:[70/76]	Batch_time:0.004, Loss:7.2824	Batch F1_micro score:0.964
+Epoch:[93/200], Epoch_time:0.313	Total_Loss:553.7711	Avg F1_micro score:0.963
+Epoch:[94/200], Batch:[0/76]	Batch_time:0.004, Loss:5.3631	Batch F1_micro score:0.976
+Epoch:[94/200], Batch:[10/76]	Batch_time:0.005, Loss:6.8918	Batch F1_micro score:0.959
+Epoch:[94/200], Batch:[20/76]	Batch_time:0.004, Loss:4.9296	Batch F1_micro score:0.977
+Epoch:[94/200], Batch:[30/76]	Batch_time:0.004, Loss:5.5960	Batch F1_micro score:0.973
+Epoch:[94/200], Batch:[40/76]	Batch_time:0.004, Loss:5.8500	Batch F1_micro score:0.971
+Epoch:[94/200], Batch:[50/76]	Batch_time:0.004, Loss:4.2369	Batch F1_micro score:0.979
+Epoch:[94/200], Batch:[60/76]	Batch_time:0.004, Loss:5.0772	Batch F1_micro score:0.972
+Epoch:[94/200], Batch:[70/76]	Batch_time:0.004, Loss:3.9567	Batch F1_micro score:0.982
+Epoch:[94/200], Epoch_time:0.320	Total_Loss:417.4451	Avg F1_micro score:0.972
+Epoch:[95/200], Batch:[0/76]	Batch_time:0.005, Loss:4.5576	Batch F1_micro score:0.974
+Epoch:[95/200], Batch:[10/76]	Batch_time:0.004, Loss:3.3261	Batch F1_micro score:0.985
+Epoch:[95/200], Batch:[20/76]	Batch_time:0.004, Loss:4.6361	Batch F1_micro score:0.975
+Epoch:[95/200], Batch:[30/76]	Batch_time:0.004, Loss:3.7567	Batch F1_micro score:0.980
+Epoch:[95/200], Batch:[40/76]	Batch_time:0.004, Loss:5.8537	Batch F1_micro score:0.972
+Epoch:[95/200], Batch:[50/76]	Batch_time:0.004, Loss:3.6252	Batch F1_micro score:0.981
+Epoch:[95/200], Batch:[60/76]	Batch_time:0.004, Loss:4.6616	Batch F1_micro score:0.976
+Epoch:[95/200], Batch:[70/76]	Batch_time:0.004, Loss:4.7600	Batch F1_micro score:0.976
+Epoch:[95/200], Epoch_time:0.330	Total_Loss:333.2784	Avg F1_micro score:0.978
+Epoch:[96/200], Batch:[0/76]	Batch_time:0.004, Loss:2.3138	Batch F1_micro score:0.989
+Epoch:[96/200], Batch:[10/76]	Batch_time:0.004, Loss:3.9555	Batch F1_micro score:0.979
+Epoch:[96/200], Batch:[20/76]	Batch_time:0.004, Loss:3.6396	Batch F1_micro score:0.984
+Epoch:[96/200], Batch:[30/76]	Batch_time:0.004, Loss:2.9469	Batch F1_micro score:0.986
+Epoch:[96/200], Batch:[40/76]	Batch_time:0.004, Loss:5.0844	Batch F1_micro score:0.976
+Epoch:[96/200], Batch:[50/76]	Batch_time:0.006, Loss:3.5876	Batch F1_micro score:0.979
+Epoch:[96/200], Batch:[60/76]	Batch_time:0.004, Loss:4.4700	Batch F1_micro score:0.978
+Epoch:[96/200], Batch:[70/76]	Batch_time:0.004, Loss:2.6845	Batch F1_micro score:0.986
+Epoch:[96/200], Epoch_time:0.317	Total_Loss:305.8209	Avg F1_micro score:0.980
+Epoch:[97/200], Batch:[0/76]	Batch_time:0.004, Loss:6.3146	Batch F1_micro score:0.977
+Epoch:[97/200], Batch:[10/76]	Batch_time:0.004, Loss:2.9052	Batch F1_micro score:0.986
+Epoch:[97/200], Batch:[20/76]	Batch_time:0.004, Loss:4.5018	Batch F1_micro score:0.980
+Epoch:[97/200], Batch:[30/76]	Batch_time:0.004, Loss:5.4091	Batch F1_micro score:0.966
+Epoch:[97/200], Batch:[40/76]	Batch_time:0.004, Loss:4.9197	Batch F1_micro score:0.971
+Epoch:[97/200], Batch:[50/76]	Batch_time:0.004, Loss:3.6139	Batch F1_micro score:0.983
+Epoch:[97/200], Batch:[60/76]	Batch_time:0.004, Loss:3.6632	Batch F1_micro score:0.981
+Epoch:[97/200], Batch:[70/76]	Batch_time:0.004, Loss:4.0813	Batch F1_micro score:0.979
+Epoch:[97/200], Epoch_time:0.320	Total_Loss:300.8226	Avg F1_micro score:0.980
+Epoch:[98/200], Batch:[0/76]	Batch_time:0.004, Loss:3.0498	Batch F1_micro score:0.982
+Epoch:[98/200], Batch:[10/76]	Batch_time:0.004, Loss:2.5351	Batch F1_micro score:0.989
+Epoch:[98/200], Batch:[20/76]	Batch_time:0.004, Loss:3.3541	Batch F1_micro score:0.985
+Epoch:[98/200], Batch:[30/76]	Batch_time:0.004, Loss:4.4728	Batch F1_micro score:0.976
+Epoch:[98/200], Batch:[40/76]	Batch_time:0.004, Loss:3.6122	Batch F1_micro score:0.981
+Epoch:[98/200], Batch:[50/76]	Batch_time:0.004, Loss:4.2171	Batch F1_micro score:0.978
+Epoch:[98/200], Batch:[60/76]	Batch_time:0.004, Loss:4.8334	Batch F1_micro score:0.976
+Epoch:[98/200], Batch:[70/76]	Batch_time:0.004, Loss:5.5822	Batch F1_micro score:0.974
+Epoch:[98/200], Epoch_time:0.309	Total_Loss:270.8370	Avg F1_micro score:0.982
+Epoch:[99/200], Batch:[0/76]	Batch_time:0.004, Loss:3.6890	Batch F1_micro score:0.987
+Epoch:[99/200], Batch:[10/76]	Batch_time:0.004, Loss:2.7132	Batch F1_micro score:0.987
+Epoch:[99/200], Batch:[20/76]	Batch_time:0.004, Loss:2.6271	Batch F1_micro score:0.988
+Epoch:[99/200], Batch:[30/76]	Batch_time:0.004, Loss:2.9161	Batch F1_micro score:0.985
+Epoch:[99/200], Batch:[40/76]	Batch_time:0.004, Loss:3.4256	Batch F1_micro score:0.983
+Epoch:[99/200], Batch:[50/76]	Batch_time:0.004, Loss:3.8660	Batch F1_micro score:0.979
+Epoch:[99/200], Batch:[60/76]	Batch_time:0.004, Loss:3.6230	Batch F1_micro score:0.983
+Epoch:[99/200], Batch:[70/76]	Batch_time:0.004, Loss:2.9530	Batch F1_micro score:0.985
+Epoch:[99/200], Epoch_time:0.310	Total_Loss:296.2260	Avg F1_micro score:0.980
+Epoch:[100/200], Batch:[0/76]	Batch_time:0.004, Loss:2.9056	Batch F1_micro score:0.988
+Epoch:[100/200], Batch:[10/76]	Batch_time:0.004, Loss:3.5231	Batch F1_micro score:0.985
+Epoch:[100/200], Batch:[20/76]	Batch_time:0.004, Loss:4.7324	Batch F1_micro score:0.977
+Epoch:[100/200], Batch:[30/76]	Batch_time:0.004, Loss:4.1215	Batch F1_micro score:0.979
+Epoch:[100/200], Batch:[40/76]	Batch_time:0.004, Loss:4.9627	Batch F1_micro score:0.974
+Epoch:[100/200], Batch:[50/76]	Batch_time:0.004, Loss:4.0750	Batch F1_micro score:0.979
+Epoch:[100/200], Batch:[60/76]	Batch_time:0.004, Loss:3.5341	Batch F1_micro score:0.981
+Epoch:[100/200], Batch:[70/76]	Batch_time:0.004, Loss:3.1657	Batch F1_micro score:0.985
+Epoch:[100/200], Epoch_time:0.317	Total_Loss:328.3491	Avg F1_micro score:0.978
+Epoch:[101/200], Batch:[0/76]	Batch_time:0.004, Loss:3.1951	Batch F1_micro score:0.985
+Epoch:[101/200], Batch:[10/76]	Batch_time:0.004, Loss:4.1386	Batch F1_micro score:0.982
+Epoch:[101/200], Batch:[20/76]	Batch_time:0.004, Loss:4.6687	Batch F1_micro score:0.976
+Epoch:[101/200], Batch:[30/76]	Batch_time:0.004, Loss:3.6000	Batch F1_micro score:0.981
+Epoch:[101/200], Batch:[40/76]	Batch_time:0.004, Loss:3.0511	Batch F1_micro score:0.987
+Epoch:[101/200], Batch:[50/76]	Batch_time:0.004, Loss:2.2064	Batch F1_micro score:0.990
+Epoch:[101/200], Batch:[60/76]	Batch_time:0.004, Loss:1.9230	Batch F1_micro score:0.991
+Epoch:[101/200], Batch:[70/76]	Batch_time:0.004, Loss:1.7537	Batch F1_micro score:0.993
+Epoch:[101/200], Epoch_time:0.317	Total_Loss:217.1010	Avg F1_micro score:0.986
+Epoch:[102/200], Batch:[0/76]	Batch_time:0.004, Loss:1.4207	Batch F1_micro score:0.994
+Epoch:[102/200], Batch:[10/76]	Batch_time:0.004, Loss:1.4817	Batch F1_micro score:0.994
+Epoch:[102/200], Batch:[20/76]	Batch_time:0.004, Loss:2.1176	Batch F1_micro score:0.989
+Epoch:[102/200], Batch:[30/76]	Batch_time:0.004, Loss:2.1585	Batch F1_micro score:0.992
+Epoch:[102/200], Batch:[40/76]	Batch_time:0.004, Loss:2.6653	Batch F1_micro score:0.987
+Epoch:[102/200], Batch:[50/76]	Batch_time:0.004, Loss:1.9493	Batch F1_micro score:0.990
+Epoch:[102/200], Batch:[60/76]	Batch_time:0.004, Loss:1.6410	Batch F1_micro score:0.992
+Epoch:[102/200], Batch:[70/76]	Batch_time:0.004, Loss:2.1698	Batch F1_micro score:0.988
+Epoch:[102/200], Epoch_time:0.307	Total_Loss:150.7110	Avg F1_micro score:0.991
+Epoch:[103/200], Batch:[0/76]	Batch_time:0.004, Loss:1.5177	Batch F1_micro score:0.994
+Epoch:[103/200], Batch:[10/76]	Batch_time:0.004, Loss:1.8069	Batch F1_micro score:0.993
+Epoch:[103/200], Batch:[20/76]	Batch_time:0.004, Loss:1.2113	Batch F1_micro score:0.996
+Epoch:[103/200], Batch:[30/76]	Batch_time:0.004, Loss:1.8485	Batch F1_micro score:0.993
+Epoch:[103/200], Batch:[40/76]	Batch_time:0.004, Loss:1.0760	Batch F1_micro score:0.996
+Epoch:[103/200], Batch:[50/76]	Batch_time:0.004, Loss:1.8624	Batch F1_micro score:0.990
+Epoch:[103/200], Batch:[60/76]	Batch_time:0.004, Loss:2.6372	Batch F1_micro score:0.988
+Epoch:[103/200], Batch:[70/76]	Batch_time:0.004, Loss:1.5295	Batch F1_micro score:0.993
+Epoch:[103/200], Epoch_time:0.297	Total_Loss:130.7503	Avg F1_micro score:0.992
+Epoch:[104/200], Batch:[0/76]	Batch_time:0.004, Loss:1.1562	Batch F1_micro score:0.996
+Epoch:[104/200], Batch:[10/76]	Batch_time:0.004, Loss:1.8469	Batch F1_micro score:0.992
+Epoch:[104/200], Batch:[20/76]	Batch_time:0.004, Loss:1.0972	Batch F1_micro score:0.995
+Epoch:[104/200], Batch:[30/76]	Batch_time:0.004, Loss:1.5917	Batch F1_micro score:0.991
+Epoch:[104/200], Batch:[40/76]	Batch_time:0.004, Loss:2.3187	Batch F1_micro score:0.987
+Epoch:[104/200], Batch:[50/76]	Batch_time:0.004, Loss:1.0451	Batch F1_micro score:0.995
+Epoch:[104/200], Batch:[60/76]	Batch_time:0.004, Loss:0.7337	Batch F1_micro score:0.998
+Epoch:[104/200], Batch:[70/76]	Batch_time:0.004, Loss:1.2112	Batch F1_micro score:0.993
+Epoch:[104/200], Epoch_time:0.305	Total_Loss:119.0982	Avg F1_micro score:0.993
+Epoch:[105/200], Batch:[0/76]	Batch_time:0.004, Loss:1.8125	Batch F1_micro score:0.991
+Epoch:[105/200], Batch:[10/76]	Batch_time:0.004, Loss:1.3202	Batch F1_micro score:0.995
+Epoch:[105/200], Batch:[20/76]	Batch_time:0.004, Loss:1.5731	Batch F1_micro score:0.993
+Epoch:[105/200], Batch:[30/76]	Batch_time:0.004, Loss:1.8718	Batch F1_micro score:0.990
+Epoch:[105/200], Batch:[40/76]	Batch_time:0.004, Loss:1.4447	Batch F1_micro score:0.995
+Epoch:[105/200], Batch:[50/76]	Batch_time:0.004, Loss:0.8953	Batch F1_micro score:0.996
+Epoch:[105/200], Batch:[60/76]	Batch_time:0.004, Loss:1.0798	Batch F1_micro score:0.996
+Epoch:[105/200], Batch:[70/76]	Batch_time:0.004, Loss:0.8332	Batch F1_micro score:0.996
+Epoch:[105/200], Epoch_time:0.313	Total_Loss:115.1718	Avg F1_micro score:0.993
+Epoch:[106/200], Batch:[0/76]	Batch_time:0.004, Loss:0.7099	Batch F1_micro score:0.998
+Epoch:[106/200], Batch:[10/76]	Batch_time:0.004, Loss:0.9272	Batch F1_micro score:0.996
+Epoch:[106/200], Batch:[20/76]	Batch_time:0.004, Loss:1.6735	Batch F1_micro score:0.991
+Epoch:[106/200], Batch:[30/76]	Batch_time:0.004, Loss:1.5563	Batch F1_micro score:0.994
+Epoch:[106/200], Batch:[40/76]	Batch_time:0.004, Loss:1.0380	Batch F1_micro score:0.996
+Epoch:[106/200], Batch:[50/76]	Batch_time:0.004, Loss:1.3795	Batch F1_micro score:0.994
+Epoch:[106/200], Batch:[60/76]	Batch_time:0.004, Loss:1.7526	Batch F1_micro score:0.991
+Epoch:[106/200], Batch:[70/76]	Batch_time:0.004, Loss:1.1335	Batch F1_micro score:0.996
+Epoch:[106/200], Epoch_time:0.310	Total_Loss:109.5198	Avg F1_micro score:0.994
+Epoch:[107/200], Batch:[0/76]	Batch_time:0.004, Loss:1.2160	Batch F1_micro score:0.995
+Epoch:[107/200], Batch:[10/76]	Batch_time:0.004, Loss:2.1152	Batch F1_micro score:0.989
+Epoch:[107/200], Batch:[20/76]	Batch_time:0.004, Loss:1.2858	Batch F1_micro score:0.995
+Epoch:[107/200], Batch:[30/76]	Batch_time:0.004, Loss:1.1025	Batch F1_micro score:0.998
+Epoch:[107/200], Batch:[40/76]	Batch_time:0.004, Loss:1.3460	Batch F1_micro score:0.995
+Epoch:[107/200], Batch:[50/76]	Batch_time:0.006, Loss:1.7024	Batch F1_micro score:0.991
+Epoch:[107/200], Batch:[60/76]	Batch_time:0.004, Loss:0.3430	Batch F1_micro score:1.000
+Epoch:[107/200], Batch:[70/76]	Batch_time:0.004, Loss:1.2109	Batch F1_micro score:0.994
+Epoch:[107/200], Epoch_time:0.308	Total_Loss:104.6570	Avg F1_micro score:0.994
+Epoch:[108/200], Batch:[0/76]	Batch_time:0.004, Loss:0.9696	Batch F1_micro score:0.996
+Epoch:[108/200], Batch:[10/76]	Batch_time:0.004, Loss:1.5654	Batch F1_micro score:0.992
+Epoch:[108/200], Batch:[20/76]	Batch_time:0.004, Loss:0.9210	Batch F1_micro score:0.997
+Epoch:[108/200], Batch:[30/76]	Batch_time:0.004, Loss:1.0895	Batch F1_micro score:0.996
+Epoch:[108/200], Batch:[40/76]	Batch_time:0.004, Loss:1.4009	Batch F1_micro score:0.993
+Epoch:[108/200], Batch:[50/76]	Batch_time:0.004, Loss:1.5413	Batch F1_micro score:0.993
+Epoch:[108/200], Batch:[60/76]	Batch_time:0.004, Loss:1.0383	Batch F1_micro score:0.995
+Epoch:[108/200], Batch:[70/76]	Batch_time:0.004, Loss:0.7625	Batch F1_micro score:0.996
+Epoch:[108/200], Epoch_time:0.312	Total_Loss:103.1380	Avg F1_micro score:0.994
+Epoch:[109/200], Batch:[0/76]	Batch_time:0.004, Loss:1.3812	Batch F1_micro score:0.994
+Epoch:[109/200], Batch:[10/76]	Batch_time:0.004, Loss:2.1578	Batch F1_micro score:0.992
+Epoch:[109/200], Batch:[20/76]	Batch_time:0.004, Loss:0.7297	Batch F1_micro score:0.997
+Epoch:[109/200], Batch:[30/76]	Batch_time:0.004, Loss:1.0725	Batch F1_micro score:0.995
+Epoch:[109/200], Batch:[40/76]	Batch_time:0.004, Loss:1.0660	Batch F1_micro score:0.997
+Epoch:[109/200], Batch:[50/76]	Batch_time:0.004, Loss:1.1092	Batch F1_micro score:0.994
+Epoch:[109/200], Batch:[60/76]	Batch_time:0.004, Loss:1.9540	Batch F1_micro score:0.989
+Epoch:[109/200], Batch:[70/76]	Batch_time:0.004, Loss:1.8512	Batch F1_micro score:0.990
+Epoch:[109/200], Epoch_time:0.298	Total_Loss:98.6108	Avg F1_micro score:0.994
+Epoch:[110/200], Batch:[0/76]	Batch_time:0.004, Loss:0.8761	Batch F1_micro score:0.996
+Epoch:[110/200], Batch:[10/76]	Batch_time:0.004, Loss:1.1717	Batch F1_micro score:0.995
+Epoch:[110/200], Batch:[20/76]	Batch_time:0.004, Loss:1.5330	Batch F1_micro score:0.992
+Epoch:[110/200], Batch:[30/76]	Batch_time:0.004, Loss:1.5437	Batch F1_micro score:0.993
+Epoch:[110/200], Batch:[40/76]	Batch_time:0.004, Loss:1.4951	Batch F1_micro score:0.994
+Epoch:[110/200], Batch:[50/76]	Batch_time:0.004, Loss:1.5118	Batch F1_micro score:0.993
+Epoch:[110/200], Batch:[60/76]	Batch_time:0.004, Loss:0.8800	Batch F1_micro score:0.996
+Epoch:[110/200], Batch:[70/76]	Batch_time:0.004, Loss:2.3442	Batch F1_micro score:0.987
+Epoch:[110/200], Epoch_time:0.311	Total_Loss:96.6107	Avg F1_micro score:0.994
+Epoch:[111/200], Batch:[0/76]	Batch_time:0.004, Loss:1.2681	Batch F1_micro score:0.995
+Epoch:[111/200], Batch:[10/76]	Batch_time:0.004, Loss:1.3682	Batch F1_micro score:0.993
+Epoch:[111/200], Batch:[20/76]	Batch_time:0.004, Loss:0.8481	Batch F1_micro score:0.997
+Epoch:[111/200], Batch:[30/76]	Batch_time:0.004, Loss:1.2766	Batch F1_micro score:0.994
+Epoch:[111/200], Batch:[40/76]	Batch_time:0.004, Loss:1.2881	Batch F1_micro score:0.994
+Epoch:[111/200], Batch:[50/76]	Batch_time:0.004, Loss:0.6801	Batch F1_micro score:0.998
+Epoch:[111/200], Batch:[60/76]	Batch_time:0.004, Loss:1.1873	Batch F1_micro score:0.995
+Epoch:[111/200], Batch:[70/76]	Batch_time:0.004, Loss:1.8918	Batch F1_micro score:0.992
+Epoch:[111/200], Epoch_time:0.313	Total_Loss:95.0410	Avg F1_micro score:0.994
+Epoch:[112/200], Batch:[0/76]	Batch_time:0.004, Loss:0.7111	Batch F1_micro score:0.999
+Epoch:[112/200], Batch:[10/76]	Batch_time:0.004, Loss:0.4050	Batch F1_micro score:0.999
+Epoch:[112/200], Batch:[20/76]	Batch_time:0.005, Loss:0.8909	Batch F1_micro score:0.996
+Epoch:[112/200], Batch:[30/76]	Batch_time:0.004, Loss:2.6114	Batch F1_micro score:0.984
+Epoch:[112/200], Batch:[40/76]	Batch_time:0.004, Loss:1.0465	Batch F1_micro score:0.996
+Epoch:[112/200], Batch:[50/76]	Batch_time:0.004, Loss:2.0740	Batch F1_micro score:0.987
+Epoch:[112/200], Batch:[60/76]	Batch_time:0.004, Loss:1.6554	Batch F1_micro score:0.992
+Epoch:[112/200], Batch:[70/76]	Batch_time:0.004, Loss:1.1824	Batch F1_micro score:0.996
+Epoch:[112/200], Epoch_time:0.315	Total_Loss:93.1068	Avg F1_micro score:0.994
+Epoch:[113/200], Batch:[0/76]	Batch_time:0.004, Loss:1.0397	Batch F1_micro score:0.995
+Epoch:[113/200], Batch:[10/76]	Batch_time:0.004, Loss:1.1215	Batch F1_micro score:0.995
+Epoch:[113/200], Batch:[20/76]	Batch_time:0.004, Loss:1.6357	Batch F1_micro score:0.993
+Epoch:[113/200], Batch:[30/76]	Batch_time:0.004, Loss:0.8763	Batch F1_micro score:0.996
+Epoch:[113/200], Batch:[40/76]	Batch_time:0.004, Loss:1.5461	Batch F1_micro score:0.993
+Epoch:[113/200], Batch:[50/76]	Batch_time:0.005, Loss:0.5052	Batch F1_micro score:0.999
+Epoch:[113/200], Batch:[60/76]	Batch_time:0.004, Loss:1.1316	Batch F1_micro score:0.994
+Epoch:[113/200], Batch:[70/76]	Batch_time:0.004, Loss:1.0956	Batch F1_micro score:0.995
+Epoch:[113/200], Epoch_time:0.311	Total_Loss:90.1696	Avg F1_micro score:0.995
+Epoch:[114/200], Batch:[0/76]	Batch_time:0.005, Loss:0.8974	Batch F1_micro score:0.996
+Epoch:[114/200], Batch:[10/76]	Batch_time:0.004, Loss:1.3354	Batch F1_micro score:0.995
+Epoch:[114/200], Batch:[20/76]	Batch_time:0.004, Loss:1.1129	Batch F1_micro score:0.995
+Epoch:[114/200], Batch:[30/76]	Batch_time:0.004, Loss:1.4506	Batch F1_micro score:0.993
+Epoch:[114/200], Batch:[40/76]	Batch_time:0.004, Loss:0.8552	Batch F1_micro score:0.996
+Epoch:[114/200], Batch:[50/76]	Batch_time:0.005, Loss:1.3108	Batch F1_micro score:0.995
+Epoch:[114/200], Batch:[60/76]	Batch_time:0.004, Loss:2.6435	Batch F1_micro score:0.987
+Epoch:[114/200], Batch:[70/76]	Batch_time:0.004, Loss:1.0028	Batch F1_micro score:0.995
+Epoch:[114/200], Epoch_time:0.314	Total_Loss:90.1325	Avg F1_micro score:0.994
+Epoch:[115/200], Batch:[0/76]	Batch_time:0.004, Loss:2.4905	Batch F1_micro score:0.984
+Epoch:[115/200], Batch:[10/76]	Batch_time:0.004, Loss:1.6146	Batch F1_micro score:0.992
+Epoch:[115/200], Batch:[20/76]	Batch_time:0.004, Loss:0.4944	Batch F1_micro score:0.999
+Epoch:[115/200], Batch:[30/76]	Batch_time:0.004, Loss:0.7703	Batch F1_micro score:0.995
+Epoch:[115/200], Batch:[40/76]	Batch_time:0.004, Loss:0.8717	Batch F1_micro score:0.994
+Epoch:[115/200], Batch:[50/76]	Batch_time:0.004, Loss:1.2103	Batch F1_micro score:0.994
+Epoch:[115/200], Batch:[60/76]	Batch_time:0.005, Loss:1.1526	Batch F1_micro score:0.996
+Epoch:[115/200], Batch:[70/76]	Batch_time:0.004, Loss:2.5581	Batch F1_micro score:0.985
+Epoch:[115/200], Epoch_time:0.316	Total_Loss:89.5691	Avg F1_micro score:0.994
+Epoch:[116/200], Batch:[0/76]	Batch_time:0.004, Loss:1.2900	Batch F1_micro score:0.995
+Epoch:[116/200], Batch:[10/76]	Batch_time:0.004, Loss:1.7466	Batch F1_micro score:0.991
+Epoch:[116/200], Batch:[20/76]	Batch_time:0.004, Loss:1.0900	Batch F1_micro score:0.993
+Epoch:[116/200], Batch:[30/76]	Batch_time:0.004, Loss:1.3549	Batch F1_micro score:0.994
+Epoch:[116/200], Batch:[40/76]	Batch_time:0.004, Loss:0.9181	Batch F1_micro score:0.996
+Epoch:[116/200], Batch:[50/76]	Batch_time:0.004, Loss:1.1407	Batch F1_micro score:0.995
+Epoch:[116/200], Batch:[60/76]	Batch_time:0.004, Loss:0.8400	Batch F1_micro score:0.995
+Epoch:[116/200], Batch:[70/76]	Batch_time:0.004, Loss:0.8925	Batch F1_micro score:0.995
+Epoch:[116/200], Epoch_time:0.314	Total_Loss:86.6038	Avg F1_micro score:0.995
+Epoch:[117/200], Batch:[0/76]	Batch_time:0.004, Loss:0.6489	Batch F1_micro score:0.998
+Epoch:[117/200], Batch:[10/76]	Batch_time:0.005, Loss:1.2917	Batch F1_micro score:0.991
+Epoch:[117/200], Batch:[20/76]	Batch_time:0.004, Loss:1.2241	Batch F1_micro score:0.992
+Epoch:[117/200], Batch:[30/76]	Batch_time:0.004, Loss:1.0173	Batch F1_micro score:0.995
+Epoch:[117/200], Batch:[40/76]	Batch_time:0.004, Loss:1.0110	Batch F1_micro score:0.996
+Epoch:[117/200], Batch:[50/76]	Batch_time:0.004, Loss:0.8482	Batch F1_micro score:0.996
+Epoch:[117/200], Batch:[60/76]	Batch_time:0.004, Loss:1.5017	Batch F1_micro score:0.993
+Epoch:[117/200], Batch:[70/76]	Batch_time:0.004, Loss:0.5583	Batch F1_micro score:0.997
+Epoch:[117/200], Epoch_time:0.315	Total_Loss:84.5976	Avg F1_micro score:0.995
+Epoch:[118/200], Batch:[0/76]	Batch_time:0.004, Loss:0.9381	Batch F1_micro score:0.996
+Epoch:[118/200], Batch:[10/76]	Batch_time:0.004, Loss:0.5620	Batch F1_micro score:0.999
+Epoch:[118/200], Batch:[20/76]	Batch_time:0.004, Loss:1.1236	Batch F1_micro score:0.994
+Epoch:[118/200], Batch:[30/76]	Batch_time:0.004, Loss:0.9859	Batch F1_micro score:0.996
+Epoch:[118/200], Batch:[40/76]	Batch_time:0.004, Loss:1.2703	Batch F1_micro score:0.992
+Epoch:[118/200], Batch:[50/76]	Batch_time:0.004, Loss:0.6313	Batch F1_micro score:0.998
+Epoch:[118/200], Batch:[60/76]	Batch_time:0.004, Loss:1.0401	Batch F1_micro score:0.995
+Epoch:[118/200], Batch:[70/76]	Batch_time:0.004, Loss:1.5250	Batch F1_micro score:0.991
+Epoch:[118/200], Epoch_time:0.320	Total_Loss:84.4986	Avg F1_micro score:0.995
+Epoch:[119/200], Batch:[0/76]	Batch_time:0.004, Loss:0.4687	Batch F1_micro score:0.998
+Epoch:[119/200], Batch:[10/76]	Batch_time:0.004, Loss:1.4858	Batch F1_micro score:0.992
+Epoch:[119/200], Batch:[20/76]	Batch_time:0.005, Loss:0.8719	Batch F1_micro score:0.997
+Epoch:[119/200], Batch:[30/76]	Batch_time:0.004, Loss:0.5879	Batch F1_micro score:0.998
+Epoch:[119/200], Batch:[40/76]	Batch_time:0.004, Loss:1.2494	Batch F1_micro score:0.994
+Epoch:[119/200], Batch:[50/76]	Batch_time:0.004, Loss:1.1416	Batch F1_micro score:0.994
+Epoch:[119/200], Batch:[60/76]	Batch_time:0.004, Loss:0.4843	Batch F1_micro score:0.998
+Epoch:[119/200], Batch:[70/76]	Batch_time:0.005, Loss:0.6288	Batch F1_micro score:0.998
+Epoch:[119/200], Epoch_time:0.313	Total_Loss:82.6364	Avg F1_micro score:0.995
+Epoch:[120/200], Batch:[0/76]	Batch_time:0.004, Loss:0.4833	Batch F1_micro score:0.999
+Epoch:[120/200], Batch:[10/76]	Batch_time:0.004, Loss:1.0746	Batch F1_micro score:0.995
+Epoch:[120/200], Batch:[20/76]	Batch_time:0.004, Loss:1.1433	Batch F1_micro score:0.995
+Epoch:[120/200], Batch:[30/76]	Batch_time:0.004, Loss:1.0729	Batch F1_micro score:0.995
+Epoch:[120/200], Batch:[40/76]	Batch_time:0.004, Loss:0.7407	Batch F1_micro score:0.997
+Epoch:[120/200], Batch:[50/76]	Batch_time:0.005, Loss:1.1944	Batch F1_micro score:0.994
+Epoch:[120/200], Batch:[60/76]	Batch_time:0.004, Loss:1.0992	Batch F1_micro score:0.994
+Epoch:[120/200], Batch:[70/76]	Batch_time:0.004, Loss:0.8739	Batch F1_micro score:0.996
+Epoch:[120/200], Epoch_time:0.318	Total_Loss:83.3554	Avg F1_micro score:0.995
+Epoch:[121/200], Batch:[0/76]	Batch_time:0.005, Loss:0.7603	Batch F1_micro score:0.997
+Epoch:[121/200], Batch:[10/76]	Batch_time:0.004, Loss:0.7399	Batch F1_micro score:0.998
+Epoch:[121/200], Batch:[20/76]	Batch_time:0.004, Loss:0.6596	Batch F1_micro score:0.997
+Epoch:[121/200], Batch:[30/76]	Batch_time:0.004, Loss:0.6448	Batch F1_micro score:0.998
+Epoch:[121/200], Batch:[40/76]	Batch_time:0.004, Loss:2.0997	Batch F1_micro score:0.989
+Epoch:[121/200], Batch:[50/76]	Batch_time:0.005, Loss:1.0239	Batch F1_micro score:0.996
+Epoch:[121/200], Batch:[60/76]	Batch_time:0.004, Loss:0.9143	Batch F1_micro score:0.996
+Epoch:[121/200], Batch:[70/76]	Batch_time:0.004, Loss:0.7959	Batch F1_micro score:0.997
+Epoch:[121/200], Epoch_time:0.315	Total_Loss:81.9851	Avg F1_micro score:0.995
+Epoch:[122/200], Batch:[0/76]	Batch_time:0.004, Loss:0.7333	Batch F1_micro score:0.997
+Epoch:[122/200], Batch:[10/76]	Batch_time:0.004, Loss:0.8184	Batch F1_micro score:0.997
+Epoch:[122/200], Batch:[20/76]	Batch_time:0.004, Loss:1.1407	Batch F1_micro score:0.995
+Epoch:[122/200], Batch:[30/76]	Batch_time:0.004, Loss:1.6835	Batch F1_micro score:0.991
+Epoch:[122/200], Batch:[40/76]	Batch_time:0.005, Loss:1.2537	Batch F1_micro score:0.994
+Epoch:[122/200], Batch:[50/76]	Batch_time:0.004, Loss:1.6934	Batch F1_micro score:0.993
+Epoch:[122/200], Batch:[60/76]	Batch_time:0.004, Loss:1.2162	Batch F1_micro score:0.996
+Epoch:[122/200], Batch:[70/76]	Batch_time:0.004, Loss:0.5699	Batch F1_micro score:0.997
+Epoch:[122/200], Epoch_time:0.314	Total_Loss:81.0470	Avg F1_micro score:0.995
+Epoch:[123/200], Batch:[0/76]	Batch_time:0.004, Loss:0.9966	Batch F1_micro score:0.994
+Epoch:[123/200], Batch:[10/76]	Batch_time:0.004, Loss:1.1031	Batch F1_micro score:0.995
+Epoch:[123/200], Batch:[20/76]	Batch_time:0.004, Loss:0.4869	Batch F1_micro score:0.999
+Epoch:[123/200], Batch:[30/76]	Batch_time:0.004, Loss:0.3920	Batch F1_micro score:0.999
+Epoch:[123/200], Batch:[40/76]	Batch_time:0.005, Loss:1.0537	Batch F1_micro score:0.995
+Epoch:[123/200], Batch:[50/76]	Batch_time:0.004, Loss:1.6372	Batch F1_micro score:0.989
+Epoch:[123/200], Batch:[60/76]	Batch_time:0.004, Loss:1.2140	Batch F1_micro score:0.995
+Epoch:[123/200], Batch:[70/76]	Batch_time:0.004, Loss:1.5778	Batch F1_micro score:0.991
+Epoch:[123/200], Epoch_time:0.313	Total_Loss:80.9747	Avg F1_micro score:0.995
+Epoch:[124/200], Batch:[0/76]	Batch_time:0.004, Loss:1.0999	Batch F1_micro score:0.995
+Epoch:[124/200], Batch:[10/76]	Batch_time:0.004, Loss:0.8728	Batch F1_micro score:0.996
+Epoch:[124/200], Batch:[20/76]	Batch_time:0.004, Loss:0.5878	Batch F1_micro score:0.998
+Epoch:[124/200], Batch:[30/76]	Batch_time:0.004, Loss:1.3075	Batch F1_micro score:0.990
+Epoch:[124/200], Batch:[40/76]	Batch_time:0.004, Loss:0.6497	Batch F1_micro score:0.998
+Epoch:[124/200], Batch:[50/76]	Batch_time:0.004, Loss:1.5238	Batch F1_micro score:0.993
+Epoch:[124/200], Batch:[60/76]	Batch_time:0.004, Loss:2.4728	Batch F1_micro score:0.986
+Epoch:[124/200], Batch:[70/76]	Batch_time:0.004, Loss:1.0932	Batch F1_micro score:0.994
+Epoch:[124/200], Epoch_time:0.314	Total_Loss:79.0291	Avg F1_micro score:0.995
+Epoch:[125/200], Batch:[0/76]	Batch_time:0.004, Loss:0.9075	Batch F1_micro score:0.996
+Epoch:[125/200], Batch:[10/76]	Batch_time:0.004, Loss:0.7844	Batch F1_micro score:0.997
+Epoch:[125/200], Batch:[20/76]	Batch_time:0.004, Loss:0.8903	Batch F1_micro score:0.996
+Epoch:[125/200], Batch:[30/76]	Batch_time:0.004, Loss:1.0889	Batch F1_micro score:0.994
+Epoch:[125/200], Batch:[40/76]	Batch_time:0.004, Loss:1.3092	Batch F1_micro score:0.992
+Epoch:[125/200], Batch:[50/76]	Batch_time:0.004, Loss:0.7197	Batch F1_micro score:0.997
+Epoch:[125/200], Batch:[60/76]	Batch_time:0.004, Loss:1.7216	Batch F1_micro score:0.991
+Epoch:[125/200], Batch:[70/76]	Batch_time:0.004, Loss:0.2832	Batch F1_micro score:1.000
+Epoch:[125/200], Epoch_time:0.304	Total_Loss:76.6917	Avg F1_micro score:0.995
+Epoch:[126/200], Batch:[0/76]	Batch_time:0.004, Loss:0.6588	Batch F1_micro score:0.998
+Epoch:[126/200], Batch:[10/76]	Batch_time:0.004, Loss:0.5648	Batch F1_micro score:0.998
+Epoch:[126/200], Batch:[20/76]	Batch_time:0.004, Loss:0.3612	Batch F1_micro score:0.999
+Epoch:[126/200], Batch:[30/76]	Batch_time:0.004, Loss:1.4514	Batch F1_micro score:0.992
+Epoch:[126/200], Batch:[40/76]	Batch_time:0.004, Loss:0.6091	Batch F1_micro score:0.998
+Epoch:[126/200], Batch:[50/76]	Batch_time:0.004, Loss:1.2892	Batch F1_micro score:0.994
+Epoch:[126/200], Batch:[60/76]	Batch_time:0.004, Loss:0.6726	Batch F1_micro score:0.997
+Epoch:[126/200], Batch:[70/76]	Batch_time:0.004, Loss:1.2092	Batch F1_micro score:0.994
+Epoch:[126/200], Epoch_time:0.314	Total_Loss:78.2381	Avg F1_micro score:0.995
+Epoch:[127/200], Batch:[0/76]	Batch_time:0.004, Loss:1.0760	Batch F1_micro score:0.995
+Epoch:[127/200], Batch:[10/76]	Batch_time:0.004, Loss:1.3757	Batch F1_micro score:0.994
+Epoch:[127/200], Batch:[20/76]	Batch_time:0.004, Loss:0.5416	Batch F1_micro score:0.997
+Epoch:[127/200], Batch:[30/76]	Batch_time:0.004, Loss:0.6260	Batch F1_micro score:0.997
+Epoch:[127/200], Batch:[40/76]	Batch_time:0.004, Loss:1.2254	Batch F1_micro score:0.993
+Epoch:[127/200], Batch:[50/76]	Batch_time:0.004, Loss:1.5341	Batch F1_micro score:0.992
+Epoch:[127/200], Batch:[60/76]	Batch_time:0.004, Loss:0.7582	Batch F1_micro score:0.997
+Epoch:[127/200], Batch:[70/76]	Batch_time:0.004, Loss:0.6301	Batch F1_micro score:0.998
+Epoch:[127/200], Epoch_time:0.313	Total_Loss:77.1139	Avg F1_micro score:0.995
+Epoch:[128/200], Batch:[0/76]	Batch_time:0.004, Loss:1.2205	Batch F1_micro score:0.995
+Epoch:[128/200], Batch:[10/76]	Batch_time:0.004, Loss:1.2923	Batch F1_micro score:0.994
+Epoch:[128/200], Batch:[20/76]	Batch_time:0.004, Loss:1.2251	Batch F1_micro score:0.995
+Epoch:[128/200], Batch:[30/76]	Batch_time:0.004, Loss:0.2456	Batch F1_micro score:1.000
+Epoch:[128/200], Batch:[40/76]	Batch_time:0.004, Loss:0.7518	Batch F1_micro score:0.998
+Epoch:[128/200], Batch:[50/76]	Batch_time:0.004, Loss:0.4494	Batch F1_micro score:0.999
+Epoch:[128/200], Batch:[60/76]	Batch_time:0.004, Loss:1.1363	Batch F1_micro score:0.994
+Epoch:[128/200], Batch:[70/76]	Batch_time:0.004, Loss:1.6645	Batch F1_micro score:0.992
+Epoch:[128/200], Epoch_time:0.311	Total_Loss:77.6140	Avg F1_micro score:0.995
+Epoch:[129/200], Batch:[0/76]	Batch_time:0.004, Loss:0.4066	Batch F1_micro score:0.999
+Epoch:[129/200], Batch:[10/76]	Batch_time:0.004, Loss:0.9010	Batch F1_micro score:0.996
+Epoch:[129/200], Batch:[20/76]	Batch_time:0.004, Loss:1.3428	Batch F1_micro score:0.995
+Epoch:[129/200], Batch:[30/76]	Batch_time:0.004, Loss:0.4766	Batch F1_micro score:0.998
+Epoch:[129/200], Batch:[40/76]	Batch_time:0.005, Loss:1.3694	Batch F1_micro score:0.991
+Epoch:[129/200], Batch:[50/76]	Batch_time:0.004, Loss:0.4098	Batch F1_micro score:1.000
+Epoch:[129/200], Batch:[60/76]	Batch_time:0.004, Loss:1.1552	Batch F1_micro score:0.995
+Epoch:[129/200], Batch:[70/76]	Batch_time:0.004, Loss:0.9823	Batch F1_micro score:0.995
+Epoch:[129/200], Epoch_time:0.314	Total_Loss:77.5764	Avg F1_micro score:0.995
+Epoch:[130/200], Batch:[0/76]	Batch_time:0.004, Loss:0.2559	Batch F1_micro score:1.000
+Epoch:[130/200], Batch:[10/76]	Batch_time:0.004, Loss:0.4897	Batch F1_micro score:0.998
+Epoch:[130/200], Batch:[20/76]	Batch_time:0.004, Loss:0.8846	Batch F1_micro score:0.996
+Epoch:[130/200], Batch:[30/76]	Batch_time:0.004, Loss:1.1173	Batch F1_micro score:0.995
+Epoch:[130/200], Batch:[40/76]	Batch_time:0.004, Loss:1.3201	Batch F1_micro score:0.993
+Epoch:[130/200], Batch:[50/76]	Batch_time:0.004, Loss:1.4859	Batch F1_micro score:0.992
+Epoch:[130/200], Batch:[60/76]	Batch_time:0.004, Loss:0.8790	Batch F1_micro score:0.997
+Epoch:[130/200], Batch:[70/76]	Batch_time:0.004, Loss:1.2155	Batch F1_micro score:0.992
+Epoch:[130/200], Epoch_time:0.314	Total_Loss:75.4313	Avg F1_micro score:0.995
+Epoch:[131/200], Batch:[0/76]	Batch_time:0.004, Loss:1.0246	Batch F1_micro score:0.995
+Epoch:[131/200], Batch:[10/76]	Batch_time:0.004, Loss:0.6621	Batch F1_micro score:0.997
+Epoch:[131/200], Batch:[20/76]	Batch_time:0.004, Loss:0.9618	Batch F1_micro score:0.997
+Epoch:[131/200], Batch:[30/76]	Batch_time:0.004, Loss:0.8745	Batch F1_micro score:0.996
+Epoch:[131/200], Batch:[40/76]	Batch_time:0.004, Loss:0.9061	Batch F1_micro score:0.998
+Epoch:[131/200], Batch:[50/76]	Batch_time:0.004, Loss:0.4219	Batch F1_micro score:0.999
+Epoch:[131/200], Batch:[60/76]	Batch_time:0.004, Loss:0.5354	Batch F1_micro score:0.998
+Epoch:[131/200], Batch:[70/76]	Batch_time:0.004, Loss:1.1895	Batch F1_micro score:0.994
+Epoch:[131/200], Epoch_time:0.314	Total_Loss:74.1666	Avg F1_micro score:0.995
+Epoch:[132/200], Batch:[0/76]	Batch_time:0.004, Loss:0.4965	Batch F1_micro score:0.999
+Epoch:[132/200], Batch:[10/76]	Batch_time:0.004, Loss:0.9327	Batch F1_micro score:0.996
+Epoch:[132/200], Batch:[20/76]	Batch_time:0.004, Loss:0.3401	Batch F1_micro score:0.999
+Epoch:[132/200], Batch:[30/76]	Batch_time:0.004, Loss:1.4744	Batch F1_micro score:0.992
+Epoch:[132/200], Batch:[40/76]	Batch_time:0.004, Loss:1.6801	Batch F1_micro score:0.991
+Epoch:[132/200], Batch:[50/76]	Batch_time:0.004, Loss:0.7200	Batch F1_micro score:0.998
+Epoch:[132/200], Batch:[60/76]	Batch_time:0.004, Loss:0.3825	Batch F1_micro score:0.999
+Epoch:[132/200], Batch:[70/76]	Batch_time:0.004, Loss:1.3581	Batch F1_micro score:0.993
+Epoch:[132/200], Epoch_time:0.318	Total_Loss:75.2412	Avg F1_micro score:0.995
+Epoch:[133/200], Batch:[0/76]	Batch_time:0.004, Loss:0.8413	Batch F1_micro score:0.994
+Epoch:[133/200], Batch:[10/76]	Batch_time:0.004, Loss:1.9383	Batch F1_micro score:0.992
+Epoch:[133/200], Batch:[20/76]	Batch_time:0.004, Loss:1.6161	Batch F1_micro score:0.990
+Epoch:[133/200], Batch:[30/76]	Batch_time:0.004, Loss:0.6529	Batch F1_micro score:0.998
+Epoch:[133/200], Batch:[40/76]	Batch_time:0.004, Loss:1.1451	Batch F1_micro score:0.995
+Epoch:[133/200], Batch:[50/76]	Batch_time:0.004, Loss:0.9054	Batch F1_micro score:0.996
+Epoch:[133/200], Batch:[60/76]	Batch_time:0.005, Loss:0.8979	Batch F1_micro score:0.995
+Epoch:[133/200], Batch:[70/76]	Batch_time:0.004, Loss:1.2162	Batch F1_micro score:0.994
+Epoch:[133/200], Epoch_time:0.316	Total_Loss:74.9997	Avg F1_micro score:0.995
+Epoch:[134/200], Batch:[0/76]	Batch_time:0.006, Loss:1.1676	Batch F1_micro score:0.995
+Epoch:[134/200], Batch:[10/76]	Batch_time:0.004, Loss:0.8310	Batch F1_micro score:0.997
+Epoch:[134/200], Batch:[20/76]	Batch_time:0.004, Loss:0.4399	Batch F1_micro score:0.999
+Epoch:[134/200], Batch:[30/76]	Batch_time:0.004, Loss:0.7021	Batch F1_micro score:0.997
+Epoch:[134/200], Batch:[40/76]	Batch_time:0.004, Loss:0.8468	Batch F1_micro score:0.996
+Epoch:[134/200], Batch:[50/76]	Batch_time:0.004, Loss:0.9532	Batch F1_micro score:0.995
+Epoch:[134/200], Batch:[60/76]	Batch_time:0.004, Loss:1.6187	Batch F1_micro score:0.991
+Epoch:[134/200], Batch:[70/76]	Batch_time:0.004, Loss:1.9593	Batch F1_micro score:0.987
+Epoch:[134/200], Epoch_time:0.312	Total_Loss:75.2779	Avg F1_micro score:0.995
+Epoch:[135/200], Batch:[0/76]	Batch_time:0.004, Loss:0.6643	Batch F1_micro score:0.998
+Epoch:[135/200], Batch:[10/76]	Batch_time:0.004, Loss:0.5973	Batch F1_micro score:0.999
+Epoch:[135/200], Batch:[20/76]	Batch_time:0.004, Loss:1.4270	Batch F1_micro score:0.994
+Epoch:[135/200], Batch:[30/76]	Batch_time:0.005, Loss:1.1567	Batch F1_micro score:0.994
+Epoch:[135/200], Batch:[40/76]	Batch_time:0.005, Loss:1.9886	Batch F1_micro score:0.989
+Epoch:[135/200], Batch:[50/76]	Batch_time:0.004, Loss:0.9432	Batch F1_micro score:0.995
+Epoch:[135/200], Batch:[60/76]	Batch_time:0.004, Loss:1.1504	Batch F1_micro score:0.994
+Epoch:[135/200], Batch:[70/76]	Batch_time:0.005, Loss:1.1718	Batch F1_micro score:0.995
+Epoch:[135/200], Epoch_time:0.319	Total_Loss:73.6370	Avg F1_micro score:0.995
+Epoch:[136/200], Batch:[0/76]	Batch_time:0.004, Loss:1.1047	Batch F1_micro score:0.995
+Epoch:[136/200], Batch:[10/76]	Batch_time:0.004, Loss:1.0431	Batch F1_micro score:0.995
+Epoch:[136/200], Batch:[20/76]	Batch_time:0.004, Loss:0.3360	Batch F1_micro score:0.999
+Epoch:[136/200], Batch:[30/76]	Batch_time:0.004, Loss:1.9552	Batch F1_micro score:0.988
+Epoch:[136/200], Batch:[40/76]	Batch_time:0.004, Loss:0.5861	Batch F1_micro score:0.997
+Epoch:[136/200], Batch:[50/76]	Batch_time:0.004, Loss:1.4530	Batch F1_micro score:0.994
+Epoch:[136/200], Batch:[60/76]	Batch_time:0.004, Loss:0.8693	Batch F1_micro score:0.996
+Epoch:[136/200], Batch:[70/76]	Batch_time:0.004, Loss:1.0068	Batch F1_micro score:0.995
+Epoch:[136/200], Epoch_time:0.302	Total_Loss:73.8741	Avg F1_micro score:0.995
+Epoch:[137/200], Batch:[0/76]	Batch_time:0.004, Loss:0.4630	Batch F1_micro score:0.998
+Epoch:[137/200], Batch:[10/76]	Batch_time:0.004, Loss:0.9297	Batch F1_micro score:0.994
+Epoch:[137/200], Batch:[20/76]	Batch_time:0.004, Loss:1.5311	Batch F1_micro score:0.992
+Epoch:[137/200], Batch:[30/76]	Batch_time:0.004, Loss:0.6692	Batch F1_micro score:0.997
+Epoch:[137/200], Batch:[40/76]	Batch_time:0.004, Loss:1.0550	Batch F1_micro score:0.995
+Epoch:[137/200], Batch:[50/76]	Batch_time:0.004, Loss:0.8112	Batch F1_micro score:0.996
+Epoch:[137/200], Batch:[60/76]	Batch_time:0.004, Loss:1.5253	Batch F1_micro score:0.991
+Epoch:[137/200], Batch:[70/76]	Batch_time:0.004, Loss:0.8781	Batch F1_micro score:0.996
+Epoch:[137/200], Epoch_time:0.310	Total_Loss:74.3542	Avg F1_micro score:0.995
+Epoch:[138/200], Batch:[0/76]	Batch_time:0.004, Loss:0.5367	Batch F1_micro score:0.998
+Epoch:[138/200], Batch:[10/76]	Batch_time:0.004, Loss:0.9573	Batch F1_micro score:0.995
+Epoch:[138/200], Batch:[20/76]	Batch_time:0.004, Loss:0.4397	Batch F1_micro score:0.999
+Epoch:[138/200], Batch:[30/76]	Batch_time:0.004, Loss:0.8289	Batch F1_micro score:0.997
+Epoch:[138/200], Batch:[40/76]	Batch_time:0.004, Loss:0.5246	Batch F1_micro score:0.998
+Epoch:[138/200], Batch:[50/76]	Batch_time:0.004, Loss:0.5553	Batch F1_micro score:0.998
+Epoch:[138/200], Batch:[60/76]	Batch_time:0.004, Loss:1.0718	Batch F1_micro score:0.995
+Epoch:[138/200], Batch:[70/76]	Batch_time:0.004, Loss:1.3245	Batch F1_micro score:0.993
+Epoch:[138/200], Epoch_time:0.313	Total_Loss:73.7253	Avg F1_micro score:0.995
+Epoch:[139/200], Batch:[0/76]	Batch_time:0.004, Loss:1.0332	Batch F1_micro score:0.996
+Epoch:[139/200], Batch:[10/76]	Batch_time:0.004, Loss:0.9958	Batch F1_micro score:0.994
+Epoch:[139/200], Batch:[20/76]	Batch_time:0.004, Loss:0.6120	Batch F1_micro score:0.998
+Epoch:[139/200], Batch:[30/76]	Batch_time:0.004, Loss:0.6315	Batch F1_micro score:0.997
+Epoch:[139/200], Batch:[40/76]	Batch_time:0.004, Loss:1.1477	Batch F1_micro score:0.995
+Epoch:[139/200], Batch:[50/76]	Batch_time:0.004, Loss:2.8275	Batch F1_micro score:0.980
+Epoch:[139/200], Batch:[60/76]	Batch_time:0.005, Loss:0.6125	Batch F1_micro score:0.998
+Epoch:[139/200], Batch:[70/76]	Batch_time:0.004, Loss:0.6643	Batch F1_micro score:0.996
+Epoch:[139/200], Epoch_time:0.316	Total_Loss:73.2827	Avg F1_micro score:0.995
+Epoch:[140/200], Batch:[0/76]	Batch_time:0.004, Loss:0.6122	Batch F1_micro score:0.998
+Epoch:[140/200], Batch:[10/76]	Batch_time:0.004, Loss:0.9972	Batch F1_micro score:0.997
+Epoch:[140/200], Batch:[20/76]	Batch_time:0.004, Loss:1.0210	Batch F1_micro score:0.994
+Epoch:[140/200], Batch:[30/76]	Batch_time:0.004, Loss:1.6902	Batch F1_micro score:0.993
+Epoch:[140/200], Batch:[40/76]	Batch_time:0.005, Loss:1.3181	Batch F1_micro score:0.991
+Epoch:[140/200], Batch:[50/76]	Batch_time:0.004, Loss:0.8104	Batch F1_micro score:0.995
+Epoch:[140/200], Batch:[60/76]	Batch_time:0.004, Loss:0.5218	Batch F1_micro score:0.999
+Epoch:[140/200], Batch:[70/76]	Batch_time:0.004, Loss:0.5175	Batch F1_micro score:0.997
+Epoch:[140/200], Epoch_time:0.321	Total_Loss:72.5397	Avg F1_micro score:0.995
+Epoch:[141/200], Batch:[0/76]	Batch_time:0.004, Loss:0.6062	Batch F1_micro score:0.997
+Epoch:[141/200], Batch:[10/76]	Batch_time:0.004, Loss:0.4528	Batch F1_micro score:0.999
+Epoch:[141/200], Batch:[20/76]	Batch_time:0.004, Loss:0.6731	Batch F1_micro score:0.998
+Epoch:[141/200], Batch:[30/76]	Batch_time:0.004, Loss:0.5785	Batch F1_micro score:0.998
+Epoch:[141/200], Batch:[40/76]	Batch_time:0.004, Loss:0.4196	Batch F1_micro score:1.000
+Epoch:[141/200], Batch:[50/76]	Batch_time:0.004, Loss:0.7145	Batch F1_micro score:0.997
+Epoch:[141/200], Batch:[60/76]	Batch_time:0.004, Loss:2.6075	Batch F1_micro score:0.983
+Epoch:[141/200], Batch:[70/76]	Batch_time:0.004, Loss:1.1290	Batch F1_micro score:0.995
+Epoch:[141/200], Epoch_time:0.313	Total_Loss:68.0860	Avg F1_micro score:0.996
+Epoch:[142/200], Batch:[0/76]	Batch_time:0.004, Loss:1.1265	Batch F1_micro score:0.994
+Epoch:[142/200], Batch:[10/76]	Batch_time:0.004, Loss:0.5653	Batch F1_micro score:0.998
+Epoch:[142/200], Batch:[20/76]	Batch_time:0.004, Loss:0.2635	Batch F1_micro score:1.000
+Epoch:[142/200], Batch:[30/76]	Batch_time:0.004, Loss:1.0844	Batch F1_micro score:0.994
+Epoch:[142/200], Batch:[40/76]	Batch_time:0.004, Loss:0.4978	Batch F1_micro score:0.999
+Epoch:[142/200], Batch:[50/76]	Batch_time:0.004, Loss:1.0186	Batch F1_micro score:0.996
+Epoch:[142/200], Batch:[60/76]	Batch_time:0.004, Loss:1.0717	Batch F1_micro score:0.995
+Epoch:[142/200], Batch:[70/76]	Batch_time:0.004, Loss:0.8150	Batch F1_micro score:0.996
+Epoch:[142/200], Epoch_time:0.316	Total_Loss:67.0573	Avg F1_micro score:0.996
+Epoch:[143/200], Batch:[0/76]	Batch_time:0.004, Loss:1.0561	Batch F1_micro score:0.995
+Epoch:[143/200], Batch:[10/76]	Batch_time:0.004, Loss:1.4690	Batch F1_micro score:0.993
+Epoch:[143/200], Batch:[20/76]	Batch_time:0.004, Loss:0.5238	Batch F1_micro score:0.998
+Epoch:[143/200], Batch:[30/76]	Batch_time:0.004, Loss:0.4028	Batch F1_micro score:0.999
+Epoch:[143/200], Batch:[40/76]	Batch_time:0.004, Loss:0.8532	Batch F1_micro score:0.997
+Epoch:[143/200], Batch:[50/76]	Batch_time:0.004, Loss:1.2678	Batch F1_micro score:0.995
+Epoch:[143/200], Batch:[60/76]	Batch_time:0.004, Loss:0.6568	Batch F1_micro score:0.998
+Epoch:[143/200], Batch:[70/76]	Batch_time:0.004, Loss:1.2025	Batch F1_micro score:0.993
+Epoch:[143/200], Epoch_time:0.316	Total_Loss:64.8171	Avg F1_micro score:0.996
+Epoch:[144/200], Batch:[0/76]	Batch_time:0.004, Loss:0.5433	Batch F1_micro score:0.998
+Epoch:[144/200], Batch:[10/76]	Batch_time:0.004, Loss:0.6780	Batch F1_micro score:0.999
+Epoch:[144/200], Batch:[20/76]	Batch_time:0.004, Loss:0.6460	Batch F1_micro score:0.997
+Epoch:[144/200], Batch:[30/76]	Batch_time:0.004, Loss:0.4258	Batch F1_micro score:0.998
+Epoch:[144/200], Batch:[40/76]	Batch_time:0.004, Loss:0.9754	Batch F1_micro score:0.996
+Epoch:[144/200], Batch:[50/76]	Batch_time:0.004, Loss:1.0421	Batch F1_micro score:0.994
+Epoch:[144/200], Batch:[60/76]	Batch_time:0.004, Loss:0.4671	Batch F1_micro score:0.999
+Epoch:[144/200], Batch:[70/76]	Batch_time:0.004, Loss:0.6364	Batch F1_micro score:0.998
+Epoch:[144/200], Epoch_time:0.314	Total_Loss:63.9709	Avg F1_micro score:0.996
+Epoch:[145/200], Batch:[0/76]	Batch_time:0.004, Loss:0.7886	Batch F1_micro score:0.996
+Epoch:[145/200], Batch:[10/76]	Batch_time:0.004, Loss:1.0941	Batch F1_micro score:0.996
+Epoch:[145/200], Batch:[20/76]	Batch_time:0.004, Loss:1.0761	Batch F1_micro score:0.995
+Epoch:[145/200], Batch:[30/76]	Batch_time:0.004, Loss:0.4803	Batch F1_micro score:0.999
+Epoch:[145/200], Batch:[40/76]	Batch_time:0.004, Loss:1.0270	Batch F1_micro score:0.997
+Epoch:[145/200], Batch:[50/76]	Batch_time:0.004, Loss:0.5952	Batch F1_micro score:0.998
+Epoch:[145/200], Batch:[60/76]	Batch_time:0.004, Loss:0.5959	Batch F1_micro score:0.998
+Epoch:[145/200], Batch:[70/76]	Batch_time:0.004, Loss:0.4377	Batch F1_micro score:0.999
+Epoch:[145/200], Epoch_time:0.314	Total_Loss:63.6287	Avg F1_micro score:0.996
+Epoch:[146/200], Batch:[0/76]	Batch_time:0.005, Loss:0.5945	Batch F1_micro score:0.998
+Epoch:[146/200], Batch:[10/76]	Batch_time:0.004, Loss:0.8819	Batch F1_micro score:0.994
+Epoch:[146/200], Batch:[20/76]	Batch_time:0.004, Loss:0.2643	Batch F1_micro score:0.999
+Epoch:[146/200], Batch:[30/76]	Batch_time:0.004, Loss:0.8726	Batch F1_micro score:0.996
+Epoch:[146/200], Batch:[40/76]	Batch_time:0.004, Loss:0.5446	Batch F1_micro score:0.998
+Epoch:[146/200], Batch:[50/76]	Batch_time:0.004, Loss:1.0020	Batch F1_micro score:0.995
+Epoch:[146/200], Batch:[60/76]	Batch_time:0.004, Loss:1.2150	Batch F1_micro score:0.995
+Epoch:[146/200], Batch:[70/76]	Batch_time:0.004, Loss:1.1438	Batch F1_micro score:0.994
+Epoch:[146/200], Epoch_time:0.308	Total_Loss:64.3197	Avg F1_micro score:0.996
+Epoch:[147/200], Batch:[0/76]	Batch_time:0.004, Loss:0.8611	Batch F1_micro score:0.997
+Epoch:[147/200], Batch:[10/76]	Batch_time:0.004, Loss:0.3343	Batch F1_micro score:0.999
+Epoch:[147/200], Batch:[20/76]	Batch_time:0.004, Loss:0.5658	Batch F1_micro score:0.998
+Epoch:[147/200], Batch:[30/76]	Batch_time:0.004, Loss:0.8565	Batch F1_micro score:0.994
+Epoch:[147/200], Batch:[40/76]	Batch_time:0.004, Loss:0.5824	Batch F1_micro score:0.997
+Epoch:[147/200], Batch:[50/76]	Batch_time:0.004, Loss:1.9081	Batch F1_micro score:0.989
+Epoch:[147/200], Batch:[60/76]	Batch_time:0.004, Loss:0.4260	Batch F1_micro score:0.998
+Epoch:[147/200], Batch:[70/76]	Batch_time:0.004, Loss:0.3560	Batch F1_micro score:0.999
+Epoch:[147/200], Epoch_time:0.314	Total_Loss:63.6051	Avg F1_micro score:0.996
+Epoch:[148/200], Batch:[0/76]	Batch_time:0.004, Loss:0.6296	Batch F1_micro score:0.998
+Epoch:[148/200], Batch:[10/76]	Batch_time:0.004, Loss:0.4251	Batch F1_micro score:0.999
+Epoch:[148/200], Batch:[20/76]	Batch_time:0.004, Loss:0.4853	Batch F1_micro score:0.999
+Epoch:[148/200], Batch:[30/76]	Batch_time:0.004, Loss:0.2048	Batch F1_micro score:1.000
+Epoch:[148/200], Batch:[40/76]	Batch_time:0.004, Loss:0.4897	Batch F1_micro score:0.998
+Epoch:[148/200], Batch:[50/76]	Batch_time:0.004, Loss:1.6634	Batch F1_micro score:0.991
+Epoch:[148/200], Batch:[60/76]	Batch_time:0.004, Loss:0.3680	Batch F1_micro score:0.999
+Epoch:[148/200], Batch:[70/76]	Batch_time:0.004, Loss:0.3435	Batch F1_micro score:0.999
+Epoch:[148/200], Epoch_time:0.315	Total_Loss:63.5813	Avg F1_micro score:0.996
+Epoch:[149/200], Batch:[0/76]	Batch_time:0.004, Loss:0.4961	Batch F1_micro score:0.999
+Epoch:[149/200], Batch:[10/76]	Batch_time:0.004, Loss:1.0284	Batch F1_micro score:0.995
+Epoch:[149/200], Batch:[20/76]	Batch_time:0.004, Loss:0.7259	Batch F1_micro score:0.997
+Epoch:[149/200], Batch:[30/76]	Batch_time:0.004, Loss:1.7519	Batch F1_micro score:0.990
+Epoch:[149/200], Batch:[40/76]	Batch_time:0.004, Loss:0.2901	Batch F1_micro score:0.999
+Epoch:[149/200], Batch:[50/76]	Batch_time:0.004, Loss:1.5398	Batch F1_micro score:0.992
+Epoch:[149/200], Batch:[60/76]	Batch_time:0.004, Loss:1.2815	Batch F1_micro score:0.993
+Epoch:[149/200], Batch:[70/76]	Batch_time:0.004, Loss:0.4345	Batch F1_micro score:0.999
+Epoch:[149/200], Epoch_time:0.318	Total_Loss:63.8874	Avg F1_micro score:0.996
+Epoch:[150/200], Batch:[0/76]	Batch_time:0.004, Loss:0.3366	Batch F1_micro score:0.999
+Epoch:[150/200], Batch:[10/76]	Batch_time:0.004, Loss:0.2546	Batch F1_micro score:1.000
+Epoch:[150/200], Batch:[20/76]	Batch_time:0.004, Loss:0.4794	Batch F1_micro score:0.998
+Epoch:[150/200], Batch:[30/76]	Batch_time:0.006, Loss:0.4030	Batch F1_micro score:1.000
+Epoch:[150/200], Batch:[40/76]	Batch_time:0.004, Loss:0.6132	Batch F1_micro score:0.998
+Epoch:[150/200], Batch:[50/76]	Batch_time:0.004, Loss:0.7416	Batch F1_micro score:0.998
+Epoch:[150/200], Batch:[60/76]	Batch_time:0.004, Loss:0.3737	Batch F1_micro score:0.999
+Epoch:[150/200], Batch:[70/76]	Batch_time:0.004, Loss:0.5582	Batch F1_micro score:0.999
+Epoch:[150/200], Epoch_time:0.307	Total_Loss:63.3058	Avg F1_micro score:0.996
+Epoch:[151/200], Batch:[0/76]	Batch_time:0.004, Loss:0.8374	Batch F1_micro score:0.996
+Epoch:[151/200], Batch:[10/76]	Batch_time:0.004, Loss:0.4048	Batch F1_micro score:0.999
+Epoch:[151/200], Batch:[20/76]	Batch_time:0.004, Loss:0.4715	Batch F1_micro score:0.999
+Epoch:[151/200], Batch:[30/76]	Batch_time:0.004, Loss:0.5753	Batch F1_micro score:0.997
+Epoch:[151/200], Batch:[40/76]	Batch_time:0.004, Loss:0.3151	Batch F1_micro score:1.000
+Epoch:[151/200], Batch:[50/76]	Batch_time:0.004, Loss:0.3229	Batch F1_micro score:1.000
+Epoch:[151/200], Batch:[60/76]	Batch_time:0.004, Loss:0.9078	Batch F1_micro score:0.995
+Epoch:[151/200], Batch:[70/76]	Batch_time:0.004, Loss:1.4162	Batch F1_micro score:0.992
+Epoch:[151/200], Epoch_time:0.308	Total_Loss:62.2712	Avg F1_micro score:0.996
+Epoch:[152/200], Batch:[0/76]	Batch_time:0.004, Loss:0.5869	Batch F1_micro score:0.998
+Epoch:[152/200], Batch:[10/76]	Batch_time:0.004, Loss:0.7613	Batch F1_micro score:0.996
+Epoch:[152/200], Batch:[20/76]	Batch_time:0.004, Loss:0.7500	Batch F1_micro score:0.997
+Epoch:[152/200], Batch:[30/76]	Batch_time:0.004, Loss:0.6229	Batch F1_micro score:0.998
+Epoch:[152/200], Batch:[40/76]	Batch_time:0.004, Loss:1.1614	Batch F1_micro score:0.994
+Epoch:[152/200], Batch:[50/76]	Batch_time:0.004, Loss:0.3759	Batch F1_micro score:0.999
+Epoch:[152/200], Batch:[60/76]	Batch_time:0.004, Loss:1.1953	Batch F1_micro score:0.993
+Epoch:[152/200], Batch:[70/76]	Batch_time:0.004, Loss:0.8453	Batch F1_micro score:0.996
+Epoch:[152/200], Epoch_time:0.315	Total_Loss:64.1198	Avg F1_micro score:0.996
+Epoch:[153/200], Batch:[0/76]	Batch_time:0.004, Loss:0.5329	Batch F1_micro score:0.998
+Epoch:[153/200], Batch:[10/76]	Batch_time:0.004, Loss:0.9112	Batch F1_micro score:0.997
+Epoch:[153/200], Batch:[20/76]	Batch_time:0.004, Loss:0.5379	Batch F1_micro score:0.998
+Epoch:[153/200], Batch:[30/76]	Batch_time:0.006, Loss:0.8898	Batch F1_micro score:0.996
+Epoch:[153/200], Batch:[40/76]	Batch_time:0.004, Loss:0.2898	Batch F1_micro score:1.000
+Epoch:[153/200], Batch:[50/76]	Batch_time:0.004, Loss:0.8584	Batch F1_micro score:0.994
+Epoch:[153/200], Batch:[60/76]	Batch_time:0.004, Loss:0.4699	Batch F1_micro score:0.999
+Epoch:[153/200], Batch:[70/76]	Batch_time:0.004, Loss:1.0377	Batch F1_micro score:0.995
+Epoch:[153/200], Epoch_time:0.317	Total_Loss:62.7280	Avg F1_micro score:0.996
+Epoch:[154/200], Batch:[0/76]	Batch_time:0.004, Loss:1.1521	Batch F1_micro score:0.993
+Epoch:[154/200], Batch:[10/76]	Batch_time:0.004, Loss:0.9574	Batch F1_micro score:0.996
+Epoch:[154/200], Batch:[20/76]	Batch_time:0.004, Loss:0.7657	Batch F1_micro score:0.998
+Epoch:[154/200], Batch:[30/76]	Batch_time:0.004, Loss:1.2200	Batch F1_micro score:0.994
+Epoch:[154/200], Batch:[40/76]	Batch_time:0.004, Loss:1.0055	Batch F1_micro score:0.996
+Epoch:[154/200], Batch:[50/76]	Batch_time:0.004, Loss:0.4954	Batch F1_micro score:0.997
+Epoch:[154/200], Batch:[60/76]	Batch_time:0.004, Loss:0.4278	Batch F1_micro score:0.999
+Epoch:[154/200], Batch:[70/76]	Batch_time:0.004, Loss:0.6605	Batch F1_micro score:0.997
+Epoch:[154/200], Epoch_time:0.313	Total_Loss:60.3897	Avg F1_micro score:0.996
+Epoch:[155/200], Batch:[0/76]	Batch_time:0.004, Loss:0.6502	Batch F1_micro score:0.996
+Epoch:[155/200], Batch:[10/76]	Batch_time:0.004, Loss:0.7137	Batch F1_micro score:0.997
+Epoch:[155/200], Batch:[20/76]	Batch_time:0.004, Loss:0.7423	Batch F1_micro score:0.997
+Epoch:[155/200], Batch:[30/76]	Batch_time:0.004, Loss:0.3637	Batch F1_micro score:0.999
+Epoch:[155/200], Batch:[40/76]	Batch_time:0.004, Loss:0.3648	Batch F1_micro score:0.999
+Epoch:[155/200], Batch:[50/76]	Batch_time:0.004, Loss:0.9331	Batch F1_micro score:0.996
+Epoch:[155/200], Batch:[60/76]	Batch_time:0.004, Loss:0.5082	Batch F1_micro score:0.998
+Epoch:[155/200], Batch:[70/76]	Batch_time:0.004, Loss:0.8419	Batch F1_micro score:0.997
+Epoch:[155/200], Epoch_time:0.315	Total_Loss:61.5040	Avg F1_micro score:0.996
+Epoch:[156/200], Batch:[0/76]	Batch_time:0.004, Loss:1.8474	Batch F1_micro score:0.989
+Epoch:[156/200], Batch:[10/76]	Batch_time:0.004, Loss:0.3045	Batch F1_micro score:0.999
+Epoch:[156/200], Batch:[20/76]	Batch_time:0.004, Loss:0.8027	Batch F1_micro score:0.996
+Epoch:[156/200], Batch:[30/76]	Batch_time:0.004, Loss:0.9941	Batch F1_micro score:0.993
+Epoch:[156/200], Batch:[40/76]	Batch_time:0.004, Loss:0.3740	Batch F1_micro score:0.998
+Epoch:[156/200], Batch:[50/76]	Batch_time:0.004, Loss:1.3058	Batch F1_micro score:0.993
+Epoch:[156/200], Batch:[60/76]	Batch_time:0.004, Loss:1.3885	Batch F1_micro score:0.992
+Epoch:[156/200], Batch:[70/76]	Batch_time:0.004, Loss:0.9857	Batch F1_micro score:0.995
+Epoch:[156/200], Epoch_time:0.313	Total_Loss:62.3357	Avg F1_micro score:0.996
+Epoch:[157/200], Batch:[0/76]	Batch_time:0.004, Loss:0.9482	Batch F1_micro score:0.997
+Epoch:[157/200], Batch:[10/76]	Batch_time:0.004, Loss:0.3428	Batch F1_micro score:1.000
+Epoch:[157/200], Batch:[20/76]	Batch_time:0.004, Loss:1.0727	Batch F1_micro score:0.994
+Epoch:[157/200], Batch:[30/76]	Batch_time:0.004, Loss:1.1425	Batch F1_micro score:0.994
+Epoch:[157/200], Batch:[40/76]	Batch_time:0.004, Loss:1.7687	Batch F1_micro score:0.990
+Epoch:[157/200], Batch:[50/76]	Batch_time:0.004, Loss:0.7402	Batch F1_micro score:0.997
+Epoch:[157/200], Batch:[60/76]	Batch_time:0.004, Loss:0.4791	Batch F1_micro score:0.999
+Epoch:[157/200], Batch:[70/76]	Batch_time:0.004, Loss:0.7538	Batch F1_micro score:0.997
+Epoch:[157/200], Epoch_time:0.313	Total_Loss:62.3391	Avg F1_micro score:0.996
+Epoch:[158/200], Batch:[0/76]	Batch_time:0.004, Loss:0.3712	Batch F1_micro score:0.999
+Epoch:[158/200], Batch:[10/76]	Batch_time:0.004, Loss:0.6279	Batch F1_micro score:0.997
+Epoch:[158/200], Batch:[20/76]	Batch_time:0.004, Loss:0.7312	Batch F1_micro score:0.996
+Epoch:[158/200], Batch:[30/76]	Batch_time:0.004, Loss:0.5096	Batch F1_micro score:0.998
+Epoch:[158/200], Batch:[40/76]	Batch_time:0.004, Loss:0.5513	Batch F1_micro score:0.998
+Epoch:[158/200], Batch:[50/76]	Batch_time:0.004, Loss:0.8394	Batch F1_micro score:0.997
+Epoch:[158/200], Batch:[60/76]	Batch_time:0.004, Loss:1.7953	Batch F1_micro score:0.992
+Epoch:[158/200], Batch:[70/76]	Batch_time:0.004, Loss:0.6618	Batch F1_micro score:0.997
+Epoch:[158/200], Epoch_time:0.315	Total_Loss:61.1314	Avg F1_micro score:0.996
+Epoch:[159/200], Batch:[0/76]	Batch_time:0.004, Loss:1.3557	Batch F1_micro score:0.992
+Epoch:[159/200], Batch:[10/76]	Batch_time:0.004, Loss:0.9156	Batch F1_micro score:0.997
+Epoch:[159/200], Batch:[20/76]	Batch_time:0.004, Loss:0.4398	Batch F1_micro score:0.999
+Epoch:[159/200], Batch:[30/76]	Batch_time:0.004, Loss:0.9333	Batch F1_micro score:0.996
+Epoch:[159/200], Batch:[40/76]	Batch_time:0.004, Loss:0.6450	Batch F1_micro score:0.997
+Epoch:[159/200], Batch:[50/76]	Batch_time:0.004, Loss:0.4419	Batch F1_micro score:0.999
+Epoch:[159/200], Batch:[60/76]	Batch_time:0.004, Loss:0.9332	Batch F1_micro score:0.995
+Epoch:[159/200], Batch:[70/76]	Batch_time:0.004, Loss:0.1829	Batch F1_micro score:1.000
+Epoch:[159/200], Epoch_time:0.316	Total_Loss:60.0516	Avg F1_micro score:0.996
+Epoch:[160/200], Batch:[0/76]	Batch_time:0.004, Loss:2.1545	Batch F1_micro score:0.988
+Epoch:[160/200], Batch:[10/76]	Batch_time:0.004, Loss:1.1009	Batch F1_micro score:0.993
+Epoch:[160/200], Batch:[20/76]	Batch_time:0.004, Loss:2.0727	Batch F1_micro score:0.987
+Epoch:[160/200], Batch:[30/76]	Batch_time:0.004, Loss:0.8204	Batch F1_micro score:0.997
+Epoch:[160/200], Batch:[40/76]	Batch_time:0.004, Loss:0.6767	Batch F1_micro score:0.997
+Epoch:[160/200], Batch:[50/76]	Batch_time:0.004, Loss:0.7886	Batch F1_micro score:0.996
+Epoch:[160/200], Batch:[60/76]	Batch_time:0.004, Loss:1.0089	Batch F1_micro score:0.995
+Epoch:[160/200], Batch:[70/76]	Batch_time:0.004, Loss:0.1826	Batch F1_micro score:1.000
+Epoch:[160/200], Epoch_time:0.317	Total_Loss:60.5135	Avg F1_micro score:0.996
+Epoch:[161/200], Batch:[0/76]	Batch_time:0.004, Loss:0.4922	Batch F1_micro score:0.997
+Epoch:[161/200], Batch:[10/76]	Batch_time:0.004, Loss:0.8052	Batch F1_micro score:0.996
+Epoch:[161/200], Batch:[20/76]	Batch_time:0.004, Loss:0.8955	Batch F1_micro score:0.996
+Epoch:[161/200], Batch:[30/76]	Batch_time:0.004, Loss:0.8505	Batch F1_micro score:0.997
+Epoch:[161/200], Batch:[40/76]	Batch_time:0.004, Loss:0.4461	Batch F1_micro score:0.998
+Epoch:[161/200], Batch:[50/76]	Batch_time:0.004, Loss:0.2636	Batch F1_micro score:1.000
+Epoch:[161/200], Batch:[60/76]	Batch_time:0.004, Loss:0.4980	Batch F1_micro score:0.999
+Epoch:[161/200], Batch:[70/76]	Batch_time:0.004, Loss:0.8252	Batch F1_micro score:0.997
+Epoch:[161/200], Epoch_time:0.313	Total_Loss:61.9355	Avg F1_micro score:0.996
+Epoch:[162/200], Batch:[0/76]	Batch_time:0.004, Loss:0.8174	Batch F1_micro score:0.997
+Epoch:[162/200], Batch:[10/76]	Batch_time:0.004, Loss:0.7377	Batch F1_micro score:0.996
+Epoch:[162/200], Batch:[20/76]	Batch_time:0.004, Loss:0.4673	Batch F1_micro score:0.998
+Epoch:[162/200], Batch:[30/76]	Batch_time:0.004, Loss:1.4874	Batch F1_micro score:0.995
+Epoch:[162/200], Batch:[40/76]	Batch_time:0.004, Loss:1.8174	Batch F1_micro score:0.990
+Epoch:[162/200], Batch:[50/76]	Batch_time:0.004, Loss:0.7192	Batch F1_micro score:0.998
+Epoch:[162/200], Batch:[60/76]	Batch_time:0.004, Loss:1.0044	Batch F1_micro score:0.995
+Epoch:[162/200], Batch:[70/76]	Batch_time:0.004, Loss:0.7315	Batch F1_micro score:0.997
+Epoch:[162/200], Epoch_time:0.313	Total_Loss:63.1501	Avg F1_micro score:0.996
+Epoch:[163/200], Batch:[0/76]	Batch_time:0.004, Loss:0.4410	Batch F1_micro score:0.998
+Epoch:[163/200], Batch:[10/76]	Batch_time:0.004, Loss:0.5078	Batch F1_micro score:0.998
+Epoch:[163/200], Batch:[20/76]	Batch_time:0.004, Loss:0.5354	Batch F1_micro score:0.997
+Epoch:[163/200], Batch:[30/76]	Batch_time:0.004, Loss:0.6246	Batch F1_micro score:0.997
+Epoch:[163/200], Batch:[40/76]	Batch_time:0.004, Loss:0.6972	Batch F1_micro score:0.997
+Epoch:[163/200], Batch:[50/76]	Batch_time:0.004, Loss:0.8039	Batch F1_micro score:0.997
+Epoch:[163/200], Batch:[60/76]	Batch_time:0.004, Loss:1.4079	Batch F1_micro score:0.991
+Epoch:[163/200], Batch:[70/76]	Batch_time:0.004, Loss:1.0016	Batch F1_micro score:0.994
+Epoch:[163/200], Epoch_time:0.311	Total_Loss:60.6686	Avg F1_micro score:0.996
+Epoch:[164/200], Batch:[0/76]	Batch_time:0.004, Loss:1.0404	Batch F1_micro score:0.996
+Epoch:[164/200], Batch:[10/76]	Batch_time:0.004, Loss:1.3954	Batch F1_micro score:0.991
+Epoch:[164/200], Batch:[20/76]	Batch_time:0.004, Loss:0.5049	Batch F1_micro score:0.998
+Epoch:[164/200], Batch:[30/76]	Batch_time:0.004, Loss:0.3640	Batch F1_micro score:0.999
+Epoch:[164/200], Batch:[40/76]	Batch_time:0.004, Loss:0.2709	Batch F1_micro score:0.999
+Epoch:[164/200], Batch:[50/76]	Batch_time:0.004, Loss:1.2294	Batch F1_micro score:0.993
+Epoch:[164/200], Batch:[60/76]	Batch_time:0.004, Loss:0.5083	Batch F1_micro score:0.999
+Epoch:[164/200], Batch:[70/76]	Batch_time:0.004, Loss:0.8270	Batch F1_micro score:0.995
+Epoch:[164/200], Epoch_time:0.312	Total_Loss:62.2425	Avg F1_micro score:0.996
+Epoch:[165/200], Batch:[0/76]	Batch_time:0.004, Loss:0.5741	Batch F1_micro score:0.998
+Epoch:[165/200], Batch:[10/76]	Batch_time:0.004, Loss:0.7700	Batch F1_micro score:0.995
+Epoch:[165/200], Batch:[20/76]	Batch_time:0.004, Loss:0.3258	Batch F1_micro score:0.999
+Epoch:[165/200], Batch:[30/76]	Batch_time:0.004, Loss:0.8462	Batch F1_micro score:0.995
+Epoch:[165/200], Batch:[40/76]	Batch_time:0.004, Loss:0.6550	Batch F1_micro score:0.997
+Epoch:[165/200], Batch:[50/76]	Batch_time:0.004, Loss:0.4271	Batch F1_micro score:1.000
+Epoch:[165/200], Batch:[60/76]	Batch_time:0.004, Loss:1.3598	Batch F1_micro score:0.994
+Epoch:[165/200], Batch:[70/76]	Batch_time:0.004, Loss:1.0701	Batch F1_micro score:0.995
+Epoch:[165/200], Epoch_time:0.314	Total_Loss:61.1748	Avg F1_micro score:0.996
+Epoch:[166/200], Batch:[0/76]	Batch_time:0.004, Loss:0.2839	Batch F1_micro score:1.000
+Epoch:[166/200], Batch:[10/76]	Batch_time:0.004, Loss:0.9005	Batch F1_micro score:0.995
+Epoch:[166/200], Batch:[20/76]	Batch_time:0.004, Loss:0.2198	Batch F1_micro score:1.000
+Epoch:[166/200], Batch:[30/76]	Batch_time:0.004, Loss:0.4430	Batch F1_micro score:0.998
+Epoch:[166/200], Batch:[40/76]	Batch_time:0.004, Loss:0.3179	Batch F1_micro score:0.999
+Epoch:[166/200], Batch:[50/76]	Batch_time:0.004, Loss:0.2279	Batch F1_micro score:1.000
+Epoch:[166/200], Batch:[60/76]	Batch_time:0.004, Loss:0.7240	Batch F1_micro score:0.997
+Epoch:[166/200], Batch:[70/76]	Batch_time:0.004, Loss:1.0952	Batch F1_micro score:0.994
+Epoch:[166/200], Epoch_time:0.314	Total_Loss:60.4214	Avg F1_micro score:0.996
+Epoch:[167/200], Batch:[0/76]	Batch_time:0.004, Loss:0.5655	Batch F1_micro score:0.998
+Epoch:[167/200], Batch:[10/76]	Batch_time:0.004, Loss:0.4980	Batch F1_micro score:0.998
+Epoch:[167/200], Batch:[20/76]	Batch_time:0.004, Loss:0.3069	Batch F1_micro score:0.999
+Epoch:[167/200], Batch:[30/76]	Batch_time:0.004, Loss:0.5020	Batch F1_micro score:0.999
+Epoch:[167/200], Batch:[40/76]	Batch_time:0.004, Loss:0.3697	Batch F1_micro score:0.999
+Epoch:[167/200], Batch:[50/76]	Batch_time:0.004, Loss:0.3160	Batch F1_micro score:0.999
+Epoch:[167/200], Batch:[60/76]	Batch_time:0.004, Loss:0.2617	Batch F1_micro score:1.000
+Epoch:[167/200], Batch:[70/76]	Batch_time:0.004, Loss:0.8646	Batch F1_micro score:0.997
+Epoch:[167/200], Epoch_time:0.316	Total_Loss:61.1672	Avg F1_micro score:0.996
+Epoch:[168/200], Batch:[0/76]	Batch_time:0.004, Loss:0.6183	Batch F1_micro score:0.997
+Epoch:[168/200], Batch:[10/76]	Batch_time:0.004, Loss:0.6004	Batch F1_micro score:0.998
+Epoch:[168/200], Batch:[20/76]	Batch_time:0.004, Loss:1.7611	Batch F1_micro score:0.990
+Epoch:[168/200], Batch:[30/76]	Batch_time:0.004, Loss:0.1349	Batch F1_micro score:1.000
+Epoch:[168/200], Batch:[40/76]	Batch_time:0.004, Loss:0.4550	Batch F1_micro score:0.997
+Epoch:[168/200], Batch:[50/76]	Batch_time:0.004, Loss:1.3146	Batch F1_micro score:0.994
+Epoch:[168/200], Batch:[60/76]	Batch_time:0.004, Loss:0.3495	Batch F1_micro score:0.999
+Epoch:[168/200], Batch:[70/76]	Batch_time:0.004, Loss:0.8549	Batch F1_micro score:0.996
+Epoch:[168/200], Epoch_time:0.301	Total_Loss:59.5861	Avg F1_micro score:0.996
+Epoch:[169/200], Batch:[0/76]	Batch_time:0.004, Loss:1.0116	Batch F1_micro score:0.995
+Epoch:[169/200], Batch:[10/76]	Batch_time:0.004, Loss:1.0695	Batch F1_micro score:0.996
+Epoch:[169/200], Batch:[20/76]	Batch_time:0.004, Loss:0.2431	Batch F1_micro score:1.000
+Epoch:[169/200], Batch:[30/76]	Batch_time:0.005, Loss:0.6149	Batch F1_micro score:0.998
+Epoch:[169/200], Batch:[40/76]	Batch_time:0.004, Loss:1.0418	Batch F1_micro score:0.995
+Epoch:[169/200], Batch:[50/76]	Batch_time:0.004, Loss:0.7410	Batch F1_micro score:0.996
+Epoch:[169/200], Batch:[60/76]	Batch_time:0.004, Loss:1.4730	Batch F1_micro score:0.992
+Epoch:[169/200], Batch:[70/76]	Batch_time:0.004, Loss:0.6693	Batch F1_micro score:0.998
+Epoch:[169/200], Epoch_time:0.309	Total_Loss:60.4176	Avg F1_micro score:0.996
+Epoch:[170/200], Batch:[0/76]	Batch_time:0.004, Loss:0.4757	Batch F1_micro score:0.999
+Epoch:[170/200], Batch:[10/76]	Batch_time:0.004, Loss:0.3386	Batch F1_micro score:0.999
+Epoch:[170/200], Batch:[20/76]	Batch_time:0.004, Loss:1.4132	Batch F1_micro score:0.994
+Epoch:[170/200], Batch:[30/76]	Batch_time:0.004, Loss:0.2605	Batch F1_micro score:0.999
+Epoch:[170/200], Batch:[40/76]	Batch_time:0.004, Loss:0.2539	Batch F1_micro score:1.000
+Epoch:[170/200], Batch:[50/76]	Batch_time:0.004, Loss:0.1584	Batch F1_micro score:1.000
+Epoch:[170/200], Batch:[60/76]	Batch_time:0.004, Loss:0.3923	Batch F1_micro score:1.000
+Epoch:[170/200], Batch:[70/76]	Batch_time:0.004, Loss:1.2558	Batch F1_micro score:0.992
+Epoch:[170/200], Epoch_time:0.315	Total_Loss:60.2503	Avg F1_micro score:0.996
+Epoch:[171/200], Batch:[0/76]	Batch_time:0.004, Loss:0.6226	Batch F1_micro score:0.997
+Epoch:[171/200], Batch:[10/76]	Batch_time:0.004, Loss:0.7806	Batch F1_micro score:0.995
+Epoch:[171/200], Batch:[20/76]	Batch_time:0.004, Loss:1.0422	Batch F1_micro score:0.994
+Epoch:[171/200], Batch:[30/76]	Batch_time:0.004, Loss:0.2257	Batch F1_micro score:1.000
+Epoch:[171/200], Batch:[40/76]	Batch_time:0.004, Loss:0.6358	Batch F1_micro score:0.996
+Epoch:[171/200], Batch:[50/76]	Batch_time:0.004, Loss:0.9531	Batch F1_micro score:0.993
+Epoch:[171/200], Batch:[60/76]	Batch_time:0.004, Loss:1.0420	Batch F1_micro score:0.994
+Epoch:[171/200], Batch:[70/76]	Batch_time:0.004, Loss:0.3189	Batch F1_micro score:0.999
+Epoch:[171/200], Epoch_time:0.312	Total_Loss:60.6670	Avg F1_micro score:0.996
+Epoch:[172/200], Batch:[0/76]	Batch_time:0.004, Loss:0.3418	Batch F1_micro score:0.999
+Epoch:[172/200], Batch:[10/76]	Batch_time:0.004, Loss:0.5949	Batch F1_micro score:0.998
+Epoch:[172/200], Batch:[20/76]	Batch_time:0.004, Loss:0.4627	Batch F1_micro score:0.999
+Epoch:[172/200], Batch:[30/76]	Batch_time:0.004, Loss:0.4479	Batch F1_micro score:0.999
+Epoch:[172/200], Batch:[40/76]	Batch_time:0.004, Loss:0.4469	Batch F1_micro score:0.999
+Epoch:[172/200], Batch:[50/76]	Batch_time:0.004, Loss:1.3590	Batch F1_micro score:0.993
+Epoch:[172/200], Batch:[60/76]	Batch_time:0.004, Loss:0.9733	Batch F1_micro score:0.996
+Epoch:[172/200], Batch:[70/76]	Batch_time:0.004, Loss:1.1720	Batch F1_micro score:0.994
+Epoch:[172/200], Epoch_time:0.313	Total_Loss:61.3411	Avg F1_micro score:0.996
+Epoch:[173/200], Batch:[0/76]	Batch_time:0.004, Loss:0.6225	Batch F1_micro score:0.998
+Epoch:[173/200], Batch:[10/76]	Batch_time:0.004, Loss:1.0317	Batch F1_micro score:0.994
+Epoch:[173/200], Batch:[20/76]	Batch_time:0.004, Loss:0.7739	Batch F1_micro score:0.997
+Epoch:[173/200], Batch:[30/76]	Batch_time:0.004, Loss:0.8485	Batch F1_micro score:0.995
+Epoch:[173/200], Batch:[40/76]	Batch_time:0.004, Loss:0.3345	Batch F1_micro score:0.999
+Epoch:[173/200], Batch:[50/76]	Batch_time:0.004, Loss:0.5253	Batch F1_micro score:0.998
+Epoch:[173/200], Batch:[60/76]	Batch_time:0.004, Loss:0.7807	Batch F1_micro score:0.997
+Epoch:[173/200], Batch:[70/76]	Batch_time:0.004, Loss:0.8318	Batch F1_micro score:0.996
+Epoch:[173/200], Epoch_time:0.314	Total_Loss:59.3870	Avg F1_micro score:0.996
+Epoch:[174/200], Batch:[0/76]	Batch_time:0.004, Loss:0.8600	Batch F1_micro score:0.996
+Epoch:[174/200], Batch:[10/76]	Batch_time:0.004, Loss:1.3632	Batch F1_micro score:0.993
+Epoch:[174/200], Batch:[20/76]	Batch_time:0.004, Loss:0.2668	Batch F1_micro score:0.999
+Epoch:[174/200], Batch:[30/76]	Batch_time:0.004, Loss:0.7231	Batch F1_micro score:0.998
+Epoch:[174/200], Batch:[40/76]	Batch_time:0.004, Loss:1.3021	Batch F1_micro score:0.991
+Epoch:[174/200], Batch:[50/76]	Batch_time:0.004, Loss:0.6281	Batch F1_micro score:0.997
+Epoch:[174/200], Batch:[60/76]	Batch_time:0.004, Loss:1.0988	Batch F1_micro score:0.994
+Epoch:[174/200], Batch:[70/76]	Batch_time:0.004, Loss:0.7827	Batch F1_micro score:0.997
+Epoch:[174/200], Epoch_time:0.313	Total_Loss:60.4701	Avg F1_micro score:0.996
+Epoch:[175/200], Batch:[0/76]	Batch_time:0.004, Loss:0.2222	Batch F1_micro score:1.000
+Epoch:[175/200], Batch:[10/76]	Batch_time:0.004, Loss:0.5952	Batch F1_micro score:0.998
+Epoch:[175/200], Batch:[20/76]	Batch_time:0.004, Loss:2.2911	Batch F1_micro score:0.987
+Epoch:[175/200], Batch:[30/76]	Batch_time:0.004, Loss:0.3785	Batch F1_micro score:0.999
+Epoch:[175/200], Batch:[40/76]	Batch_time:0.004, Loss:0.3885	Batch F1_micro score:0.999
+Epoch:[175/200], Batch:[50/76]	Batch_time:0.004, Loss:0.6264	Batch F1_micro score:0.997
+Epoch:[175/200], Batch:[60/76]	Batch_time:0.004, Loss:1.4378	Batch F1_micro score:0.992
+Epoch:[175/200], Batch:[70/76]	Batch_time:0.004, Loss:0.8211	Batch F1_micro score:0.996
+Epoch:[175/200], Epoch_time:0.308	Total_Loss:59.2877	Avg F1_micro score:0.996
+Epoch:[176/200], Batch:[0/76]	Batch_time:0.004, Loss:1.6371	Batch F1_micro score:0.991
+Epoch:[176/200], Batch:[10/76]	Batch_time:0.004, Loss:0.2946	Batch F1_micro score:0.999
+Epoch:[176/200], Batch:[20/76]	Batch_time:0.004, Loss:0.5186	Batch F1_micro score:0.998
+Epoch:[176/200], Batch:[30/76]	Batch_time:0.004, Loss:0.4243	Batch F1_micro score:0.999
+Epoch:[176/200], Batch:[40/76]	Batch_time:0.004, Loss:0.1659	Batch F1_micro score:1.000
+Epoch:[176/200], Batch:[50/76]	Batch_time:0.004, Loss:0.6452	Batch F1_micro score:0.998
+Epoch:[176/200], Batch:[60/76]	Batch_time:0.004, Loss:1.1276	Batch F1_micro score:0.995
+Epoch:[176/200], Batch:[70/76]	Batch_time:0.004, Loss:0.4121	Batch F1_micro score:0.999
+Epoch:[176/200], Epoch_time:0.313	Total_Loss:58.8125	Avg F1_micro score:0.996
+Epoch:[177/200], Batch:[0/76]	Batch_time:0.004, Loss:0.3598	Batch F1_micro score:0.999
+Epoch:[177/200], Batch:[10/76]	Batch_time:0.004, Loss:0.8540	Batch F1_micro score:0.995
+Epoch:[177/200], Batch:[20/76]	Batch_time:0.004, Loss:0.3108	Batch F1_micro score:1.000
+Epoch:[177/200], Batch:[30/76]	Batch_time:0.004, Loss:0.5382	Batch F1_micro score:0.998
+Epoch:[177/200], Batch:[40/76]	Batch_time:0.004, Loss:0.6544	Batch F1_micro score:0.996
+Epoch:[177/200], Batch:[50/76]	Batch_time:0.004, Loss:0.4628	Batch F1_micro score:0.999
+Epoch:[177/200], Batch:[60/76]	Batch_time:0.004, Loss:0.7182	Batch F1_micro score:0.997
+Epoch:[177/200], Batch:[70/76]	Batch_time:0.004, Loss:0.3131	Batch F1_micro score:0.999
+Epoch:[177/200], Epoch_time:0.315	Total_Loss:58.9986	Avg F1_micro score:0.996
+Epoch:[178/200], Batch:[0/76]	Batch_time:0.004, Loss:1.0248	Batch F1_micro score:0.994
+Epoch:[178/200], Batch:[10/76]	Batch_time:0.004, Loss:1.1857	Batch F1_micro score:0.994
+Epoch:[178/200], Batch:[20/76]	Batch_time:0.004, Loss:0.2947	Batch F1_micro score:1.000
+Epoch:[178/200], Batch:[30/76]	Batch_time:0.004, Loss:0.2346	Batch F1_micro score:1.000
+Epoch:[178/200], Batch:[40/76]	Batch_time:0.004, Loss:0.7501	Batch F1_micro score:0.997
+Epoch:[178/200], Batch:[50/76]	Batch_time:0.004, Loss:0.7574	Batch F1_micro score:0.996
+Epoch:[178/200], Batch:[60/76]	Batch_time:0.004, Loss:1.6470	Batch F1_micro score:0.992
+Epoch:[178/200], Batch:[70/76]	Batch_time:0.004, Loss:0.5274	Batch F1_micro score:0.998
+Epoch:[178/200], Epoch_time:0.313	Total_Loss:59.8084	Avg F1_micro score:0.996
+Epoch:[179/200], Batch:[0/76]	Batch_time:0.004, Loss:0.5462	Batch F1_micro score:0.999
+Epoch:[179/200], Batch:[10/76]	Batch_time:0.004, Loss:0.6971	Batch F1_micro score:0.996
+Epoch:[179/200], Batch:[20/76]	Batch_time:0.004, Loss:0.9596	Batch F1_micro score:0.994
+Epoch:[179/200], Batch:[30/76]	Batch_time:0.004, Loss:0.6448	Batch F1_micro score:0.996
+Epoch:[179/200], Batch:[40/76]	Batch_time:0.004, Loss:0.6821	Batch F1_micro score:0.997
+Epoch:[179/200], Batch:[50/76]	Batch_time:0.004, Loss:0.6249	Batch F1_micro score:0.998
+Epoch:[179/200], Batch:[60/76]	Batch_time:0.004, Loss:0.6638	Batch F1_micro score:0.997
+Epoch:[179/200], Batch:[70/76]	Batch_time:0.004, Loss:0.4877	Batch F1_micro score:0.998
+Epoch:[179/200], Epoch_time:0.316	Total_Loss:58.8071	Avg F1_micro score:0.996
+Epoch:[180/200], Batch:[0/76]	Batch_time:0.004, Loss:1.0128	Batch F1_micro score:0.994
+Epoch:[180/200], Batch:[10/76]	Batch_time:0.004, Loss:1.5229	Batch F1_micro score:0.991
+Epoch:[180/200], Batch:[20/76]	Batch_time:0.004, Loss:0.5974	Batch F1_micro score:0.998
+Epoch:[180/200], Batch:[30/76]	Batch_time:0.004, Loss:1.0484	Batch F1_micro score:0.995
+Epoch:[180/200], Batch:[40/76]	Batch_time:0.004, Loss:0.6565	Batch F1_micro score:0.996
+Epoch:[180/200], Batch:[50/76]	Batch_time:0.004, Loss:0.8953	Batch F1_micro score:0.994
+Epoch:[180/200], Batch:[60/76]	Batch_time:0.004, Loss:0.3304	Batch F1_micro score:0.999
+Epoch:[180/200], Batch:[70/76]	Batch_time:0.004, Loss:0.8837	Batch F1_micro score:0.997
+Epoch:[180/200], Epoch_time:0.316	Total_Loss:57.7502	Avg F1_micro score:0.996
+Epoch:[181/200], Batch:[0/76]	Batch_time:0.004, Loss:0.9430	Batch F1_micro score:0.996
+Epoch:[181/200], Batch:[10/76]	Batch_time:0.004, Loss:1.7211	Batch F1_micro score:0.991
+Epoch:[181/200], Batch:[20/76]	Batch_time:0.004, Loss:0.3490	Batch F1_micro score:0.999
+Epoch:[181/200], Batch:[30/76]	Batch_time:0.004, Loss:0.9172	Batch F1_micro score:0.994
+Epoch:[181/200], Batch:[40/76]	Batch_time:0.004, Loss:0.6339	Batch F1_micro score:0.997
+Epoch:[181/200], Batch:[50/76]	Batch_time:0.004, Loss:1.4571	Batch F1_micro score:0.993
+Epoch:[181/200], Batch:[60/76]	Batch_time:0.004, Loss:0.7040	Batch F1_micro score:0.996
+Epoch:[181/200], Batch:[70/76]	Batch_time:0.004, Loss:1.1549	Batch F1_micro score:0.993
+Epoch:[181/200], Epoch_time:0.315	Total_Loss:59.2405	Avg F1_micro score:0.996
+Epoch:[182/200], Batch:[0/76]	Batch_time:0.004, Loss:1.3727	Batch F1_micro score:0.993
+Epoch:[182/200], Batch:[10/76]	Batch_time:0.004, Loss:0.7665	Batch F1_micro score:0.998
+Epoch:[182/200], Batch:[20/76]	Batch_time:0.004, Loss:0.8783	Batch F1_micro score:0.995
+Epoch:[182/200], Batch:[30/76]	Batch_time:0.004, Loss:0.2733	Batch F1_micro score:1.000
+Epoch:[182/200], Batch:[40/76]	Batch_time:0.004, Loss:0.3594	Batch F1_micro score:0.999
+Epoch:[182/200], Batch:[50/76]	Batch_time:0.004, Loss:0.3093	Batch F1_micro score:0.999
+Epoch:[182/200], Batch:[60/76]	Batch_time:0.004, Loss:0.6020	Batch F1_micro score:0.997
+Epoch:[182/200], Batch:[70/76]	Batch_time:0.004, Loss:0.3167	Batch F1_micro score:0.999
+Epoch:[182/200], Epoch_time:0.318	Total_Loss:59.4635	Avg F1_micro score:0.996
+Epoch:[183/200], Batch:[0/76]	Batch_time:0.007, Loss:0.8361	Batch F1_micro score:0.995
+Epoch:[183/200], Batch:[10/76]	Batch_time:0.004, Loss:0.8300	Batch F1_micro score:0.994
+Epoch:[183/200], Batch:[20/76]	Batch_time:0.004, Loss:0.6065	Batch F1_micro score:0.998
+Epoch:[183/200], Batch:[30/76]	Batch_time:0.004, Loss:0.5394	Batch F1_micro score:0.998
+Epoch:[183/200], Batch:[40/76]	Batch_time:0.004, Loss:1.3404	Batch F1_micro score:0.993
+Epoch:[183/200], Batch:[50/76]	Batch_time:0.004, Loss:0.8568	Batch F1_micro score:0.995
+Epoch:[183/200], Batch:[60/76]	Batch_time:0.004, Loss:0.2582	Batch F1_micro score:1.000
+Epoch:[183/200], Batch:[70/76]	Batch_time:0.004, Loss:0.7404	Batch F1_micro score:0.997
+Epoch:[183/200], Epoch_time:0.319	Total_Loss:56.9231	Avg F1_micro score:0.996
+Epoch:[184/200], Batch:[0/76]	Batch_time:0.004, Loss:0.9496	Batch F1_micro score:0.993
+Epoch:[184/200], Batch:[10/76]	Batch_time:0.004, Loss:0.2784	Batch F1_micro score:1.000
+Epoch:[184/200], Batch:[20/76]	Batch_time:0.004, Loss:1.1174	Batch F1_micro score:0.995
+Epoch:[184/200], Batch:[30/76]	Batch_time:0.004, Loss:0.7279	Batch F1_micro score:0.996
+Epoch:[184/200], Batch:[40/76]	Batch_time:0.004, Loss:0.4232	Batch F1_micro score:0.998
+Epoch:[184/200], Batch:[50/76]	Batch_time:0.004, Loss:0.6747	Batch F1_micro score:0.997
+Epoch:[184/200], Batch:[60/76]	Batch_time:0.004, Loss:1.1342	Batch F1_micro score:0.995
+Epoch:[184/200], Batch:[70/76]	Batch_time:0.004, Loss:0.6475	Batch F1_micro score:0.997
+Epoch:[184/200], Epoch_time:0.313	Total_Loss:59.1242	Avg F1_micro score:0.996
+Epoch:[185/200], Batch:[0/76]	Batch_time:0.004, Loss:0.9590	Batch F1_micro score:0.996
+Epoch:[185/200], Batch:[10/76]	Batch_time:0.004, Loss:1.4615	Batch F1_micro score:0.994
+Epoch:[185/200], Batch:[20/76]	Batch_time:0.004, Loss:0.3857	Batch F1_micro score:0.998
+Epoch:[185/200], Batch:[30/76]	Batch_time:0.004, Loss:0.4329	Batch F1_micro score:0.998
+Epoch:[185/200], Batch:[40/76]	Batch_time:0.004, Loss:0.4580	Batch F1_micro score:0.998
+Epoch:[185/200], Batch:[50/76]	Batch_time:0.004, Loss:0.2574	Batch F1_micro score:0.999
+Epoch:[185/200], Batch:[60/76]	Batch_time:0.004, Loss:0.3217	Batch F1_micro score:0.998
+Epoch:[185/200], Batch:[70/76]	Batch_time:0.004, Loss:0.3594	Batch F1_micro score:0.998
+Epoch:[185/200], Epoch_time:0.313	Total_Loss:59.8401	Avg F1_micro score:0.996
+Epoch:[186/200], Batch:[0/76]	Batch_time:0.004, Loss:0.4755	Batch F1_micro score:0.998
+Epoch:[186/200], Batch:[10/76]	Batch_time:0.004, Loss:0.8638	Batch F1_micro score:0.997
+Epoch:[186/200], Batch:[20/76]	Batch_time:0.004, Loss:0.4991	Batch F1_micro score:0.999
+Epoch:[186/200], Batch:[30/76]	Batch_time:0.004, Loss:0.4889	Batch F1_micro score:0.998
+Epoch:[186/200], Batch:[40/76]	Batch_time:0.004, Loss:0.4218	Batch F1_micro score:0.999
+Epoch:[186/200], Batch:[50/76]	Batch_time:0.004, Loss:0.4771	Batch F1_micro score:0.998
+Epoch:[186/200], Batch:[60/76]	Batch_time:0.004, Loss:0.7399	Batch F1_micro score:0.997
+Epoch:[186/200], Batch:[70/76]	Batch_time:0.004, Loss:0.7612	Batch F1_micro score:0.997
+Epoch:[186/200], Epoch_time:0.302	Total_Loss:59.5179	Avg F1_micro score:0.996
+Epoch:[187/200], Batch:[0/76]	Batch_time:0.004, Loss:0.3343	Batch F1_micro score:0.999
+Epoch:[187/200], Batch:[10/76]	Batch_time:0.004, Loss:0.4887	Batch F1_micro score:0.998
+Epoch:[187/200], Batch:[20/76]	Batch_time:0.004, Loss:0.3745	Batch F1_micro score:0.998
+Epoch:[187/200], Batch:[30/76]	Batch_time:0.004, Loss:0.9262	Batch F1_micro score:0.996
+Epoch:[187/200], Batch:[40/76]	Batch_time:0.004, Loss:0.6226	Batch F1_micro score:0.997
+Epoch:[187/200], Batch:[50/76]	Batch_time:0.004, Loss:0.1917	Batch F1_micro score:1.000
+Epoch:[187/200], Batch:[60/76]	Batch_time:0.004, Loss:0.6410	Batch F1_micro score:0.997
+Epoch:[187/200], Batch:[70/76]	Batch_time:0.004, Loss:0.5397	Batch F1_micro score:0.998
+Epoch:[187/200], Epoch_time:0.316	Total_Loss:58.4217	Avg F1_micro score:0.996
+Epoch:[188/200], Batch:[0/76]	Batch_time:0.004, Loss:0.7267	Batch F1_micro score:0.997
+Epoch:[188/200], Batch:[10/76]	Batch_time:0.004, Loss:0.7602	Batch F1_micro score:0.996
+Epoch:[188/200], Batch:[20/76]	Batch_time:0.004, Loss:1.3446	Batch F1_micro score:0.992
+Epoch:[188/200], Batch:[30/76]	Batch_time:0.004, Loss:0.2591	Batch F1_micro score:1.000
+Epoch:[188/200], Batch:[40/76]	Batch_time:0.004, Loss:0.4491	Batch F1_micro score:0.999
+Epoch:[188/200], Batch:[50/76]	Batch_time:0.004, Loss:0.7441	Batch F1_micro score:0.996
+Epoch:[188/200], Batch:[60/76]	Batch_time:0.004, Loss:0.5364	Batch F1_micro score:0.998
+Epoch:[188/200], Batch:[70/76]	Batch_time:0.004, Loss:0.6104	Batch F1_micro score:0.998
+Epoch:[188/200], Epoch_time:0.311	Total_Loss:58.1867	Avg F1_micro score:0.996
+Epoch:[189/200], Batch:[0/76]	Batch_time:0.004, Loss:0.8169	Batch F1_micro score:0.996
+Epoch:[189/200], Batch:[10/76]	Batch_time:0.004, Loss:0.5866	Batch F1_micro score:0.997
+Epoch:[189/200], Batch:[20/76]	Batch_time:0.004, Loss:1.9264	Batch F1_micro score:0.989
+Epoch:[189/200], Batch:[30/76]	Batch_time:0.004, Loss:1.2864	Batch F1_micro score:0.994
+Epoch:[189/200], Batch:[40/76]	Batch_time:0.004, Loss:1.4070	Batch F1_micro score:0.993
+Epoch:[189/200], Batch:[50/76]	Batch_time:0.004, Loss:0.6264	Batch F1_micro score:0.998
+Epoch:[189/200], Batch:[60/76]	Batch_time:0.004, Loss:0.2950	Batch F1_micro score:0.999
+Epoch:[189/200], Batch:[70/76]	Batch_time:0.004, Loss:0.2630	Batch F1_micro score:0.999
+Epoch:[189/200], Epoch_time:0.307	Total_Loss:57.8334	Avg F1_micro score:0.996
+Epoch:[190/200], Batch:[0/76]	Batch_time:0.004, Loss:0.6268	Batch F1_micro score:0.998
+Epoch:[190/200], Batch:[10/76]	Batch_time:0.004, Loss:0.9513	Batch F1_micro score:0.995
+Epoch:[190/200], Batch:[20/76]	Batch_time:0.004, Loss:0.7646	Batch F1_micro score:0.997
+Epoch:[190/200], Batch:[30/76]	Batch_time:0.004, Loss:1.3326	Batch F1_micro score:0.992
+Epoch:[190/200], Batch:[40/76]	Batch_time:0.004, Loss:0.5556	Batch F1_micro score:0.998
+Epoch:[190/200], Batch:[50/76]	Batch_time:0.004, Loss:1.5796	Batch F1_micro score:0.993
+Epoch:[190/200], Batch:[60/76]	Batch_time:0.004, Loss:0.6102	Batch F1_micro score:0.997
+Epoch:[190/200], Batch:[70/76]	Batch_time:0.004, Loss:0.3103	Batch F1_micro score:1.000
+Epoch:[190/200], Epoch_time:0.313	Total_Loss:59.6899	Avg F1_micro score:0.996
+Epoch:[191/200], Batch:[0/76]	Batch_time:0.004, Loss:0.4959	Batch F1_micro score:0.998
+Epoch:[191/200], Batch:[10/76]	Batch_time:0.004, Loss:0.3410	Batch F1_micro score:0.999
+Epoch:[191/200], Batch:[20/76]	Batch_time:0.004, Loss:1.2934	Batch F1_micro score:0.993
+Epoch:[191/200], Batch:[30/76]	Batch_time:0.004, Loss:0.2001	Batch F1_micro score:1.000
+Epoch:[191/200], Batch:[40/76]	Batch_time:0.004, Loss:0.7078	Batch F1_micro score:0.997
+Epoch:[191/200], Batch:[50/76]	Batch_time:0.004, Loss:0.3487	Batch F1_micro score:0.998
+Epoch:[191/200], Batch:[60/76]	Batch_time:0.004, Loss:1.2897	Batch F1_micro score:0.993
+Epoch:[191/200], Batch:[70/76]	Batch_time:0.005, Loss:0.1564	Batch F1_micro score:1.000
+Epoch:[191/200], Epoch_time:0.315	Total_Loss:58.6325	Avg F1_micro score:0.996
+Epoch:[192/200], Batch:[0/76]	Batch_time:0.004, Loss:1.0570	Batch F1_micro score:0.991
+Epoch:[192/200], Batch:[10/76]	Batch_time:0.004, Loss:1.6643	Batch F1_micro score:0.992
+Epoch:[192/200], Batch:[20/76]	Batch_time:0.004, Loss:0.7894	Batch F1_micro score:0.996
+Epoch:[192/200], Batch:[30/76]	Batch_time:0.004, Loss:0.4900	Batch F1_micro score:0.998
+Epoch:[192/200], Batch:[40/76]	Batch_time:0.004, Loss:0.4749	Batch F1_micro score:0.999
+Epoch:[192/200], Batch:[50/76]	Batch_time:0.004, Loss:0.4502	Batch F1_micro score:0.998
+Epoch:[192/200], Batch:[60/76]	Batch_time:0.004, Loss:0.1815	Batch F1_micro score:1.000
+Epoch:[192/200], Batch:[70/76]	Batch_time:0.004, Loss:1.0654	Batch F1_micro score:0.995
+Epoch:[192/200], Epoch_time:0.314	Total_Loss:58.0499	Avg F1_micro score:0.996
+Epoch:[193/200], Batch:[0/76]	Batch_time:0.004, Loss:0.5407	Batch F1_micro score:0.998
+Epoch:[193/200], Batch:[10/76]	Batch_time:0.004, Loss:0.7181	Batch F1_micro score:0.997
+Epoch:[193/200], Batch:[20/76]	Batch_time:0.004, Loss:0.3623	Batch F1_micro score:0.999
+Epoch:[193/200], Batch:[30/76]	Batch_time:0.004, Loss:0.2602	Batch F1_micro score:1.000
+Epoch:[193/200], Batch:[40/76]	Batch_time:0.004, Loss:0.1935	Batch F1_micro score:1.000
+Epoch:[193/200], Batch:[50/76]	Batch_time:0.004, Loss:1.4631	Batch F1_micro score:0.992
+Epoch:[193/200], Batch:[60/76]	Batch_time:0.004, Loss:1.1117	Batch F1_micro score:0.995
+Epoch:[193/200], Batch:[70/76]	Batch_time:0.004, Loss:0.9880	Batch F1_micro score:0.995
+Epoch:[193/200], Epoch_time:0.315	Total_Loss:57.7733	Avg F1_micro score:0.996
+Epoch:[194/200], Batch:[0/76]	Batch_time:0.004, Loss:1.1048	Batch F1_micro score:0.995
+Epoch:[194/200], Batch:[10/76]	Batch_time:0.004, Loss:0.1838	Batch F1_micro score:1.000
+Epoch:[194/200], Batch:[20/76]	Batch_time:0.004, Loss:0.8364	Batch F1_micro score:0.996
+Epoch:[194/200], Batch:[30/76]	Batch_time:0.004, Loss:0.8119	Batch F1_micro score:0.996
+Epoch:[194/200], Batch:[40/76]	Batch_time:0.004, Loss:0.2735	Batch F1_micro score:0.999
+Epoch:[194/200], Batch:[50/76]	Batch_time:0.004, Loss:0.7652	Batch F1_micro score:0.997
+Epoch:[194/200], Batch:[60/76]	Batch_time:0.004, Loss:0.5569	Batch F1_micro score:0.998
+Epoch:[194/200], Batch:[70/76]	Batch_time:0.004, Loss:0.9820	Batch F1_micro score:0.997
+Epoch:[194/200], Epoch_time:0.313	Total_Loss:57.4918	Avg F1_micro score:0.996
+Epoch:[195/200], Batch:[0/76]	Batch_time:0.004, Loss:0.8728	Batch F1_micro score:0.995
+Epoch:[195/200], Batch:[10/76]	Batch_time:0.004, Loss:1.0929	Batch F1_micro score:0.995
+Epoch:[195/200], Batch:[20/76]	Batch_time:0.004, Loss:0.6650	Batch F1_micro score:0.997
+Epoch:[195/200], Batch:[30/76]	Batch_time:0.004, Loss:0.6042	Batch F1_micro score:0.997
+Epoch:[195/200], Batch:[40/76]	Batch_time:0.004, Loss:1.1042	Batch F1_micro score:0.993
+Epoch:[195/200], Batch:[50/76]	Batch_time:0.004, Loss:0.6076	Batch F1_micro score:0.997
+Epoch:[195/200], Batch:[60/76]	Batch_time:0.004, Loss:0.8626	Batch F1_micro score:0.996
+Epoch:[195/200], Batch:[70/76]	Batch_time:0.004, Loss:0.5275	Batch F1_micro score:0.998
+Epoch:[195/200], Epoch_time:0.315	Total_Loss:57.2710	Avg F1_micro score:0.996
+Epoch:[196/200], Batch:[0/76]	Batch_time:0.004, Loss:0.9550	Batch F1_micro score:0.996
+Epoch:[196/200], Batch:[10/76]	Batch_time:0.004, Loss:0.9382	Batch F1_micro score:0.995
+Epoch:[196/200], Batch:[20/76]	Batch_time:0.004, Loss:1.0549	Batch F1_micro score:0.994
+Epoch:[196/200], Batch:[30/76]	Batch_time:0.004, Loss:0.5987	Batch F1_micro score:0.998
+Epoch:[196/200], Batch:[40/76]	Batch_time:0.004, Loss:0.7299	Batch F1_micro score:0.995
+Epoch:[196/200], Batch:[50/76]	Batch_time:0.004, Loss:1.0055	Batch F1_micro score:0.995
+Epoch:[196/200], Batch:[60/76]	Batch_time:0.004, Loss:0.9078	Batch F1_micro score:0.995
+Epoch:[196/200], Batch:[70/76]	Batch_time:0.004, Loss:0.9319	Batch F1_micro score:0.996
+Epoch:[196/200], Epoch_time:0.311	Total_Loss:59.1402	Avg F1_micro score:0.996
+Epoch:[197/200], Batch:[0/76]	Batch_time:0.004, Loss:0.5727	Batch F1_micro score:0.996
+Epoch:[197/200], Batch:[10/76]	Batch_time:0.004, Loss:0.6183	Batch F1_micro score:0.997
+Epoch:[197/200], Batch:[20/76]	Batch_time:0.004, Loss:0.7060	Batch F1_micro score:0.997
+Epoch:[197/200], Batch:[30/76]	Batch_time:0.004, Loss:0.8395	Batch F1_micro score:0.996
+Epoch:[197/200], Batch:[40/76]	Batch_time:0.004, Loss:0.2792	Batch F1_micro score:1.000
+Epoch:[197/200], Batch:[50/76]	Batch_time:0.004, Loss:0.6766	Batch F1_micro score:0.997
+Epoch:[197/200], Batch:[60/76]	Batch_time:0.004, Loss:0.5293	Batch F1_micro score:0.999
+Epoch:[197/200], Batch:[70/76]	Batch_time:0.004, Loss:1.2378	Batch F1_micro score:0.994
+Epoch:[197/200], Epoch_time:0.315	Total_Loss:58.6562	Avg F1_micro score:0.996
+Epoch:[198/200], Batch:[0/76]	Batch_time:0.004, Loss:0.6471	Batch F1_micro score:0.997
+Epoch:[198/200], Batch:[10/76]	Batch_time:0.004, Loss:0.1336	Batch F1_micro score:1.000
+Epoch:[198/200], Batch:[20/76]	Batch_time:0.004, Loss:0.4375	Batch F1_micro score:0.998
+Epoch:[198/200], Batch:[30/76]	Batch_time:0.004, Loss:0.4006	Batch F1_micro score:0.998
+Epoch:[198/200], Batch:[40/76]	Batch_time:0.004, Loss:0.7453	Batch F1_micro score:0.998
+Epoch:[198/200], Batch:[50/76]	Batch_time:0.004, Loss:0.7878	Batch F1_micro score:0.996
+Epoch:[198/200], Batch:[60/76]	Batch_time:0.004, Loss:0.7220	Batch F1_micro score:0.997
+Epoch:[198/200], Batch:[70/76]	Batch_time:0.004, Loss:0.5232	Batch F1_micro score:0.997
+Epoch:[198/200], Epoch_time:0.312	Total_Loss:57.2401	Avg F1_micro score:0.996
+Epoch:[199/200], Batch:[0/76]	Batch_time:0.004, Loss:0.7164	Batch F1_micro score:0.995
+Epoch:[199/200], Batch:[10/76]	Batch_time:0.004, Loss:1.1592	Batch F1_micro score:0.995
+Epoch:[199/200], Batch:[20/76]	Batch_time:0.004, Loss:0.6185	Batch F1_micro score:0.997
+Epoch:[199/200], Batch:[30/76]	Batch_time:0.004, Loss:1.3385	Batch F1_micro score:0.992
+Epoch:[199/200], Batch:[40/76]	Batch_time:0.004, Loss:0.9699	Batch F1_micro score:0.996
+Epoch:[199/200], Batch:[50/76]	Batch_time:0.004, Loss:0.9527	Batch F1_micro score:0.995
+Epoch:[199/200], Batch:[60/76]	Batch_time:0.004, Loss:0.2982	Batch F1_micro score:1.000
+Epoch:[199/200], Batch:[70/76]	Batch_time:0.004, Loss:0.1674	Batch F1_micro score:1.000
+Epoch:[199/200], Epoch_time:0.312	Total_Loss:58.8401	Avg F1_micro score:0.996
+Epoch:[200/200], Batch:[0/76]	Batch_time:0.004, Loss:0.9265	Batch F1_micro score:0.996
+Epoch:[200/200], Batch:[10/76]	Batch_time:0.004, Loss:1.1805	Batch F1_micro score:0.994
+Epoch:[200/200], Batch:[20/76]	Batch_time:0.004, Loss:0.5634	Batch F1_micro score:0.998
+Epoch:[200/200], Batch:[30/76]	Batch_time:0.004, Loss:1.1163	Batch F1_micro score:0.993
+Epoch:[200/200], Batch:[40/76]	Batch_time:0.004, Loss:0.4786	Batch F1_micro score:0.999
+Epoch:[200/200], Batch:[50/76]	Batch_time:0.004, Loss:0.6988	Batch F1_micro score:0.997
+Epoch:[200/200], Batch:[60/76]	Batch_time:0.004, Loss:0.6668	Batch F1_micro score:0.996
+Epoch:[200/200], Batch:[70/76]	Batch_time:0.004, Loss:1.8458	Batch F1_micro score:0.990
+Epoch:[200/200], Epoch_time:0.313	Total_Loss:57.9757	Avg F1_micro score:0.996
+Test micro F1 accuracy: 0.971

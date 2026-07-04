@@ -17,8 +17,8 @@ processed/
 *.pth
 *.ckpt
 
-# === 本次复现的运行输出（nohup 日志 + 训练结果目录；作者原有 log 已 tracked 不受影响）===
-logs/
+# === 本次复现的运行输出（训练结果目录；作者原有 log 已 tracked 不受影响）===
+# 注意：nohup 训练日志 logs/ 需要提交，故不再忽略
 FMLGLN_*/log/*_2026-*
 
 # === python ===

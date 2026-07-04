@@ -141,7 +141,7 @@ def main():
 
     # record classification results
     result_file = open(os.path.join(log_dir, "result.txt"), 'w')
-    result_file.write(np.array2string(test_accuracy))
+    result_file.write(str(test_accuracy))
     result_file.close()
 
 

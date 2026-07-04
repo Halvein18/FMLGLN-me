@@ -84,8 +84,8 @@ def load_data(prefix, normalize=True):
             prefix              string, directory containing the above graph related files
             normalize           bool, whether or not to normalize the node features
     '''
-    adj_full = scipy.sparse.load_npz('{}/adj_full.npz'.format(prefix)).astype(np.int)
-    adj_train = scipy.sparse.load_npz('{}/adj_train.npz'.format(prefix)).astype(np.int)
+    adj_full = scipy.sparse.load_npz('{}/adj_full.npz'.format(prefix)).astype(np.int64)
+    adj_train = scipy.sparse.load_npz('{}/adj_train.npz'.format(prefix)).astype(np.int64)
     feats = np.load('{}/feats.npy'.format(prefix))
     class_map = json.load(open('{}/class_map.json'.format(prefix)))
     class_map = {int(k): v for k, v in class_map.items()}

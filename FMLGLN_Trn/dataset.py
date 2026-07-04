@@ -1,6 +1,5 @@
 # coding:utf-8
 import torch
-import torchvision
 import torch.utils.data as data
 import numpy as np
 import os

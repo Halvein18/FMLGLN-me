@@ -55,13 +55,23 @@
 
 ## 代码改动清单
 
-（暂无，仅新增 `.gitignore`、`worklog.md`，未改源码）
+| 文件 | 改动 | 为什么 |
+|------|------|--------|
+| `FMLGLN_Trn/utils.py:87-88` | `.astype(np.int)` → `.astype(np.int64)` | numpy 2.x 删除 `np.int` 别名 |
+| `FMLGLN_Trn/dataset.py:3` | 删除 `import torchvision` | 未使用的残留导入，环境没装 torchvision |
+| `FMLGLN_Trn/model.py:62` | `micro_score.item()` → `float(micro_score)` | sklearn 1.9 的 f1_score 返回 Python float，无 `.item()` |
+| `FMLGLN_Trn/main.py:144` | `np.array2string(test_accuracy)` → `str(test_accuracy)` | test_accuracy 是 float，array2string 需数组 |
+
+（均为新旧库版本兼容修复，不改动算法逻辑）
 
 ---
 
 ## 训练记录
 
-（暂无，按用户要求暂不跑实验）
+| Run | 数据集 | 关键 config | 测试 Micro-F1 | 论文/作者 | 备注 |
+|-----|--------|------------|:----:|:----:|------|
+| 2026-07-04_17-09-05 | PPI | BN=T, lr=0.01, wd=1e-4, ep=200, bs=128, seed=123 | **0.971** | 0.970 / 0.97038 | ✅ 达标；每 epoch 0.3s，全程约 90s（RTX 5090）。此 run 的 result.txt 因写入 bug 为空，F1 从日志 predict 行读出 |
+| 2026-07-04_17-11-11 | PPI | 同上 | **0.97105** | 0.970 | ✅ 修 result.txt 写入后干净重跑，`log/ppi_2026-07-04_17-11-11/result.txt` = 0.9710489553363024 |
 
 ---
 
@@ -69,7 +79,8 @@
 
 1. [x] 软链 `/home/ps/Desktop/DataSet -> /DATA/FMLGLN/DataSet` 已建。
 2. [x] **PPI 已补齐 5/5**（Drive 拷贝绕过配额）。
-3. [ ] 改 `utils.py` 的 `np.int` → `np.int64`（跑前必做）。
-4. [ ] flickr 若跑 FMLGLN_Trn，需处理缺失的 adj_train.npz（patch load_data 使其可选，因 Trn 不用它）。
+3. [x] 改 `utils.py` 的 `np.int` → `np.int64`（+ 另 3 处兼容修复，见代码改动清单）。
+4. [x] **PPI 跑通并达标（0.971）**。
+5. [ ] flickr 若跑 FMLGLN_Trn，需处理缺失的 adj_train.npz（patch load_data 使其可选，因 Trn 不用它）。
 5. [ ] 先跑 `FMLGLN_Trn` PPI（对标 0.970）；再 Flickr（对标 0.509）。
 6. [ ] 通过后再铺开 reddit/yelp/amazon；最后处理 papers100M（需装 PyG/ogb）。

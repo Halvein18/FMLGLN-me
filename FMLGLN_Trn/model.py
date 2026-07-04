@@ -59,7 +59,7 @@ class GNN():
                 used_time = time.time() - start_time
                 batch_time.append(used_time)
                 losses.append(loss.item())
-                F1_micro.append(micro_score.item())
+                F1_micro.append(float(micro_score))
 
                 if i % self.args.print_freq == 0:
                     print(('Epoch:[{}/{}], Batch:[{}/{}]\t'

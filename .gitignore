@@ -18,6 +18,10 @@ processed/
 *.pth
 *.ckpt
 
+# === 本次复现的运行输出（nohup 日志 + 训练结果目录；作者原有 log 已 tracked 不受影响）===
+logs/
+FMLGLN_*/log/*_2026-*
+
 # === python ===
 __pycache__/
 *.pyc
